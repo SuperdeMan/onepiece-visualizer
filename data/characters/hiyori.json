@@ -1,0 +1,24 @@
+{
+  "id": "hiyori",
+  "name": "光月日和",
+  "nameEn": "Kozuki Hiyori",
+  "aliases": [
+    "光月日和",
+    "Kozuki Hiyori",
+    "hiyori"
+  ],
+  "factions": [
+    "faction-14"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "光月御田之女，桃之助的妹妹。",
+  "bio": "光月日和（Kozuki Hiyori）光月御田之女，桃之助的妹妹。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月桃之助、光月御田、光月时等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/hiyori.webp"
+}

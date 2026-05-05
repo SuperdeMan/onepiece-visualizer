@@ -1,0 +1,25 @@
+{
+  "id": "mars",
+  "name": "玛卡斯·玛斯圣",
+  "nameEn": "Marcus Mars",
+  "aliases": [
+    "玛卡斯·玛斯圣",
+    "Mars",
+    "mars",
+    "Marcus Mars"
+  ],
+  "factions": [
+    "faction-16"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "egghead",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 10,
+  "description": "五老星之一，环境武神。",
+  "bio": "玛卡斯·玛斯圣（Mars）五老星之一，环境武神。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与伊姆、杰加尔西亚·萨坦圣、托普曼·沃丘利圣、赞巴龙·V·纳斯寿郎圣等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/mars.webp"
+}

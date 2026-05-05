@@ -1,0 +1,28 @@
+{
+  "id": "jozu",
+  "name": "乔兹",
+  "nameEn": "Jozu",
+  "aliases": [
+    "乔兹",
+    "Jozu",
+    "jozu"
+  ],
+  "factions": [
+    "faction-03"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "闪亮果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "marineford",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "白胡子海贼团第三队队长，“钻石”乔兹。",
+  "bio": "乔兹（Jozu）白胡子海贼团第三队队长，“钻石”乔兹。罗格镇/东海篇是其图谱登场切片，所属线索集中在白胡子海贼团，未记录恶魔果实能力。在关系网络中，与爱德华·纽盖特、马尔科、波特卡斯·D·艾斯、以藏等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/jozu.webp"
+}

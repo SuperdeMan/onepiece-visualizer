@@ -1,0 +1,26 @@
+{
+  "id": "oden",
+  "name": "光月御田",
+  "nameEn": "Kozuki Oden",
+  "aliases": [
+    "光月御田",
+    "Oden",
+    "oden",
+    "Kouzuki Oden",
+    "Kozuki Oden"
+  ],
+  "factions": [
+    "faction-14"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 10,
+  "description": "和之国九里大名，先后随白胡子与罗杰出海。",
+  "bio": "光月御田（Oden）和之国九里大名，先后随白胡子与罗杰出海。罗格镇/东海篇是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与哥尔·D·罗杰、爱德华·纽盖特、光月时、光月桃之助等形成同船、恋慕、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/oden.webp"
+}

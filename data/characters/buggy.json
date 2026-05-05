@@ -1,0 +1,28 @@
+{
+  "id": "buggy",
+  "name": "巴基",
+  "nameEn": "Buggy",
+  "aliases": [
+    "巴基",
+    "Buggy",
+    "buggy"
+  ],
+  "factions": [
+    "faction-07"
+  ],
+  "bounty": 3189000000,
+  "fruit": {
+    "name": "四分五裂果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "新四皇，十字工会表面上的首领。",
+  "bio": "巴基曾是罗杰海贼团见习船员，后来以意外和声望叠加成为新四皇，并在十字工会中站到聚光灯下。他与香克斯有旧识与竞争关系，也与鹰眼、克洛克达尔形成微妙同盟。图谱中，巴基是喜剧性与世界格局交错的节点，连接罗杰遗产、七武海余波和新四皇秩序。",
+  "avatar": "/avatars/buggy.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "cavendish",
+  "name": "卡文迪许",
+  "nameEn": "Cavendish",
+  "aliases": [
+    "卡文迪许",
+    "Cavendish",
+    "cavendish"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "俊美海贼团船长，草帽大船团成员。",
+  "bio": "卡文迪许是俊美海贼团船长，也是草帽大船团成员之一。他在德雷斯罗萨篇与巴托洛米奥、老蔡、雷欧等人共同成为路飞阵营的外部力量。图谱中，卡文迪许连接竞技场、德雷斯罗萨反抗阵营和大船团体系，体现路飞人格魅力对独立海贼的吸引。",
+  "avatar": "/avatars/cavendish.webp"
+}

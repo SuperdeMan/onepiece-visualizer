@@ -1,0 +1,28 @@
+{
+  "id": "hawkins",
+  "name": "巴兹尔·霍金斯",
+  "nameEn": "Basil Hawkins",
+  "aliases": [
+    "巴兹尔·霍金斯",
+    "Basil Hawkins",
+    "hawkins"
+  ],
+  "factions": [
+    "faction-11"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "稻草果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "unknown",
+  "importance": 5,
+  "description": "超新星之一，稻草果实能力者。",
+  "bio": "巴兹尔·霍金斯（Basil Hawkins）超新星之一，稻草果实能力者。香波地诸岛是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、烬、奎因、杰克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/hawkins.webp"
+}

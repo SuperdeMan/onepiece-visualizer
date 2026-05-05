@@ -1,0 +1,4454 @@
+[
+  {
+    "source": "luffy",
+    "target": "zoro",
+    "type": "crew",
+    "label": "船员 / 副船长",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "nami",
+    "type": "crew",
+    "label": "航海士",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "usopp",
+    "type": "crew",
+    "label": "狙击手",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "sanji",
+    "type": "crew",
+    "label": "厨师",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "chopper",
+    "type": "crew",
+    "label": "船医",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "luffy",
+    "target": "robin",
+    "type": "crew",
+    "label": "考古学家",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "luffy",
+    "target": "franky",
+    "type": "crew",
+    "label": "船匠",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "luffy",
+    "target": "brook",
+    "type": "crew",
+    "label": "音乐家",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "luffy",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "舵手",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "luffy",
+    "target": "vivi",
+    "type": "ally",
+    "label": "永远的伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "zoro",
+    "target": "sanji",
+    "type": "rival",
+    "label": "欢喜冤家",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "shanks",
+    "type": "ally",
+    "label": "憧憬对象/救命恩人",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "ace",
+    "type": "family",
+    "label": "结拜兄弟",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "luffy",
+    "target": "sabo",
+    "type": "family",
+    "label": "结拜兄弟",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "luffy",
+    "target": "garp",
+    "type": "family",
+    "label": "亲生爷爷",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "luffy",
+    "target": "dragon",
+    "type": "family",
+    "label": "亲生父亲",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "hancock",
+    "type": "ally",
+    "label": "被其深深爱慕",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "luffy",
+    "target": "law",
+    "type": "ally",
+    "label": "海贼同盟",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "kid",
+    "type": "rival",
+    "label": "同世代竞争对手",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "rayleigh",
+    "type": "ally",
+    "label": "霸气师父",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "koby",
+    "type": "rival",
+    "label": "朋友/劲敌",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "smoker",
+    "type": "enemy",
+    "label": "亦敌亦友/追捕者",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "roger",
+    "target": "rayleigh",
+    "type": "crew",
+    "label": "右腕/副船长",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "roger",
+    "target": "oden",
+    "type": "crew",
+    "label": "以极大魅力挖角的伙伴",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "roger",
+    "target": "shanks",
+    "type": "crew",
+    "label": "见习生/草帽传承者",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "roger",
+    "target": "buggy",
+    "type": "crew",
+    "label": "见习生",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "roger",
+    "target": "whitebeard",
+    "type": "rival",
+    "label": "一生的宿敌与挚友",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "roger",
+    "target": "garp",
+    "type": "rival",
+    "label": "数度交锋的宿敌",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "whitebeard",
+    "target": "ace",
+    "type": "crew",
+    "label": "干爹",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "whitebeard",
+    "target": "marco",
+    "type": "crew",
+    "label": "视为亲儿",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "whitebeard",
+    "target": "jozu",
+    "type": "crew",
+    "label": "信任的队长",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "whitebeard",
+    "target": "oden",
+    "type": "crew",
+    "label": "曾结拜为兄弟",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "whitebeard",
+    "target": "blackbeard",
+    "type": "enemy",
+    "label": "叛徒/杀父仇人",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "ace",
+    "target": "blackbeard",
+    "type": "enemy",
+    "label": "宿敌(顶上战争导火索)",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "akainu",
+    "target": "ace",
+    "type": "enemy",
+    "label": "直接杀害",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "whitebeard",
+    "type": "enemy",
+    "label": "顶上战争死斗",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "buggy",
+    "target": "mihawk",
+    "type": "ally",
+    "label": "名义上的手下(实际合作)",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "buggy",
+    "target": "crocodile",
+    "type": "ally",
+    "label": "名义上的手下(实际债主)",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "buggy",
+    "target": "shanks",
+    "type": "rival",
+    "label": "同门师兄弟/欢喜冤家",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "zoro",
+    "target": "mihawk",
+    "type": "rival",
+    "label": "亦师亦敌",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "garp",
+    "target": "sengoku",
+    "type": "ally",
+    "label": "一生挚友/战友",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "aokiji",
+    "type": "enemy",
+    "label": "元帅之争/理念决裂",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "kizaru",
+    "type": "ally",
+    "label": "同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "garp",
+    "target": "koby",
+    "type": "ally",
+    "label": "得意门生",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "akainu",
+    "target": "fujitora",
+    "type": "rival",
+    "label": "理念相左",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "dragon",
+    "target": "sabo",
+    "type": "crew",
+    "label": "器重的二把手",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "dragon",
+    "target": "ivankov",
+    "type": "crew",
+    "label": "信赖的军队长",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "dragon",
+    "target": "kuma",
+    "type": "ally",
+    "label": "同志/挚交",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "bonney",
+    "target": "kuma",
+    "type": "family",
+    "label": "挚爱的养父",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "bonney",
+    "type": "ally",
+    "label": "共患难的盟友",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "crocodile",
+    "type": "enemy",
+    "label": "击败(阿拉巴斯坦)",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "luffy",
+    "target": "doflamingo",
+    "type": "enemy",
+    "label": "击败(德雷斯罗萨)",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "law",
+    "target": "doflamingo",
+    "type": "enemy",
+    "label": "手刃恩人之血仇",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "law",
+    "target": "bepo",
+    "type": "crew",
+    "label": "绝对信任的伙伴",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kid",
+    "target": "killer",
+    "type": "crew",
+    "label": "出生入死的发小",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "kaido",
+    "type": "enemy",
+    "label": "将其拉下神坛(和之国)",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "luffy",
+    "target": "bigmom",
+    "type": "enemy",
+    "label": "大闹其地盘",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "luffy",
+    "target": "blackbeard",
+    "type": "enemy",
+    "label": "黑白对称的宿命之敌",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "luffy",
+    "target": "lucci",
+    "type": "enemy",
+    "label": "死斗(司法岛)",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "robin",
+    "target": "spandam",
+    "type": "enemy",
+    "label": "极其痛恨的仇人",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "imu",
+    "target": "saturn",
+    "type": "ally",
+    "label": "直属主子",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "imu",
+    "target": "mars",
+    "type": "ally",
+    "label": "直属主子",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "imu",
+    "target": "warcury",
+    "type": "ally",
+    "label": "直属主子",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "imu",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "直属主子",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "imu",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "直属主子",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "imu",
+    "target": "cobra",
+    "type": "enemy",
+    "label": "将其杀害",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "saturn",
+    "target": "kuma",
+    "type": "enemy",
+    "label": "将其改造并奴役",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "kong",
+    "target": "sengoku",
+    "type": "ally",
+    "label": "上级",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "lucci",
+    "target": "kaku",
+    "type": "crew",
+    "label": "最信赖的同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "spandam",
+    "target": "lucci",
+    "type": "ally",
+    "label": "曾将其视为棋子",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kaido",
+    "target": "bigmom",
+    "type": "ally",
+    "label": "曾同属洛克斯海贼团",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "shanks",
+    "target": "blackbeard",
+    "type": "enemy",
+    "label": "伤痕的结怨",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "bigmom",
+    "target": "katakuri",
+    "type": "family",
+    "label": "亲子",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "luffy",
+    "target": "katakuri",
+    "type": "rival",
+    "label": "值得尊敬的对手",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "kaido",
+    "target": "king",
+    "type": "crew",
+    "label": "被其拯救并效忠",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "yamato",
+    "type": "enemy",
+    "label": "理念不合的父女",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "shanks",
+    "target": "beckman",
+    "type": "crew",
+    "label": "最信赖的副手",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "shanks",
+    "target": "yasopp",
+    "type": "crew",
+    "label": "得力干将",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "usopp",
+    "target": "yasopp",
+    "type": "family",
+    "label": "崇拜的父亲",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "imu",
+    "target": "vivi",
+    "type": "enemy",
+    "label": "特别关注其存在",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "cobra",
+    "target": "vivi",
+    "type": "family",
+    "label": "父女",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "neptune",
+    "target": "shirahoshi",
+    "type": "family",
+    "label": "父女",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "riku",
+    "target": "viola",
+    "type": "family",
+    "label": "父女",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "rebecca",
+    "type": "family",
+    "label": "祖孙",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "luffy",
+    "target": "shirahoshi",
+    "type": "ally",
+    "label": "誓言的约定",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "luffy",
+    "target": "rebecca",
+    "type": "ally",
+    "label": "救命恩人/盟友",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "wapol",
+    "target": "vivi",
+    "type": "enemy",
+    "label": "曾恶意欺辱",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "wapol",
+    "target": "chopper",
+    "type": "enemy",
+    "label": "深恶痛绝的旧王",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "blackbeard",
+    "target": "shiryu",
+    "type": "crew",
+    "label": "船长与麾下剑士",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "shiryu",
+    "target": "aokiji",
+    "type": "ally",
+    "label": "同为黑胡子海贼团干部",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "shiryu",
+    "target": "garp",
+    "type": "enemy",
+    "label": "在蜂巢岛重创其",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "kaido",
+    "target": "moria",
+    "type": "enemy",
+    "label": "曾经在新世界的宿敌",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "luffy",
+    "target": "moria",
+    "type": "enemy",
+    "label": "击败(恐怖三桅帆船)",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "jinbe",
+    "target": "moria",
+    "type": "enemy",
+    "label": "前同僚(王下七武海)/顶上战争交手",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "doflamingo",
+    "target": "moria",
+    "type": "enemy",
+    "label": "顶上战争受命抹杀其",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "blackbeard",
+    "target": "moria",
+    "type": "enemy",
+    "label": "在其地盘发生冲突/剥夺手下能力",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "sabo",
+    "target": "ace",
+    "type": "family",
+    "label": "结拜兄弟",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "roger",
+    "target": "ace",
+    "type": "family",
+    "label": "亲生父子",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "garp",
+    "target": "ace",
+    "type": "family",
+    "label": "将其代为抚养长大",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "marco",
+    "target": "ace",
+    "type": "crew",
+    "label": "同生共死战友",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "jinbe",
+    "target": "ace",
+    "type": "ally",
+    "label": "大战五天五夜后成挚友",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "ace",
+    "target": "shanks",
+    "type": "ally",
+    "label": "曾特意登门拜访道谢",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "ace",
+    "target": "yamato",
+    "type": "ally",
+    "label": "在和之国结下深厚友谊",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "smoker",
+    "target": "ace",
+    "type": "rival",
+    "label": "阿拉巴斯坦短暂交手",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "buggy",
+    "target": "ace",
+    "type": "ally",
+    "label": "曾误入其船开宴会",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "aokiji",
+    "target": "ace",
+    "type": "enemy",
+    "label": "顶上战争短暂交锋",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "zoro",
+    "target": "kuina",
+    "type": "rival",
+    "label": "童年剑术对手与誓言源头",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "zoro",
+    "target": "tashigi",
+    "type": "rival",
+    "label": "外貌相似引发的剑士纠葛",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "sanji",
+    "target": "zeff",
+    "type": "mentor",
+    "label": "料理与骑士道的恩师",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "usopp",
+    "target": "kaya",
+    "type": "ally",
+    "label": "西罗布村时期的重要友人",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "nami",
+    "target": "arlong",
+    "type": "enemy",
+    "label": "可可亚西村压迫者与被压迫者",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "chopper",
+    "target": "hiriluk",
+    "type": "family",
+    "label": "精神上的父子",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "chopper",
+    "target": "kureha",
+    "type": "mentor",
+    "label": "医学导师",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "law",
+    "target": "corazon",
+    "type": "mentor",
+    "label": "改变罗命运的恩人",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "sanji",
+    "target": "pudding",
+    "type": "lover",
+    "label": "万国篇情感纠葛",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "momonosuke",
+    "target": "hiyori",
+    "type": "family",
+    "label": "光月兄妹",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "toki",
+    "type": "lover",
+    "label": "夫妻",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "momonosuke",
+    "type": "family",
+    "label": "父子",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "hiyori",
+    "type": "family",
+    "label": "父女",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "orochi",
+    "type": "ally",
+    "label": "和之国长期统治同盟",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "momonosuke",
+    "type": "enemy",
+    "label": "光月家与百兽的核心敌对",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "bigmom",
+    "target": "pudding",
+    "type": "family",
+    "label": "母女",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "neptune",
+    "target": "fisher-tiger",
+    "type": "ally",
+    "label": "鱼人族解放与王国关联",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "jinbe",
+    "target": "fisher-tiger",
+    "type": "mentor",
+    "label": "太阳海贼团的继承关系",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "koala",
+    "target": "fisher-tiger",
+    "type": "ally",
+    "label": "被太阳海贼团保护的少女",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "zoro",
+    "target": "nami",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "zoro",
+    "target": "usopp",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "zoro",
+    "target": "sanji",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "zoro",
+    "target": "chopper",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "zoro",
+    "target": "robin",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "zoro",
+    "target": "franky",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "zoro",
+    "target": "brook",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "zoro",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "nami",
+    "target": "usopp",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "nami",
+    "target": "sanji",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "nami",
+    "target": "chopper",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "nami",
+    "target": "robin",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "nami",
+    "target": "franky",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "nami",
+    "target": "brook",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "nami",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "usopp",
+    "target": "sanji",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "usopp",
+    "target": "chopper",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "usopp",
+    "target": "robin",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "usopp",
+    "target": "franky",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "usopp",
+    "target": "brook",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "usopp",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sanji",
+    "target": "chopper",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "sanji",
+    "target": "robin",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "sanji",
+    "target": "franky",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "sanji",
+    "target": "brook",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "sanji",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "chopper",
+    "target": "robin",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "chopper",
+    "target": "franky",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "chopper",
+    "target": "brook",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "chopper",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "robin",
+    "target": "franky",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "robin",
+    "target": "brook",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "robin",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "franky",
+    "target": "brook",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "franky",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "brook",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "草帽一伙同船伙伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "rayleigh",
+    "target": "oden",
+    "type": "crew",
+    "label": "罗杰海贼团成员",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "rayleigh",
+    "target": "shanks",
+    "type": "crew",
+    "label": "罗杰海贼团成员",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "rayleigh",
+    "target": "buggy",
+    "type": "crew",
+    "label": "罗杰海贼团成员",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "oden",
+    "target": "shanks",
+    "type": "crew",
+    "label": "罗杰海贼团成员",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "buggy",
+    "type": "crew",
+    "label": "罗杰海贼团成员",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "shanks",
+    "target": "buggy",
+    "type": "crew",
+    "label": "罗杰海贼团成员",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "whitebeard",
+    "target": "izo",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "marco",
+    "target": "jozu",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "marco",
+    "target": "izo",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "marco",
+    "target": "oden",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "jozu",
+    "target": "ace",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "jozu",
+    "target": "izo",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "jozu",
+    "target": "oden",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "ace",
+    "target": "izo",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "ace",
+    "target": "oden",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "izo",
+    "target": "oden",
+    "type": "crew",
+    "label": "白胡子海贼团同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "beckman",
+    "target": "yasopp",
+    "type": "crew",
+    "label": "红发海贼团同伴",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "akainu",
+    "target": "aokiji",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "fujitora",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "akainu",
+    "target": "greenbull",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "akainu",
+    "target": "garp",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "sengoku",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "smoker",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "akainu",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "aokiji",
+    "target": "kizaru",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "aokiji",
+    "target": "fujitora",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "aokiji",
+    "target": "greenbull",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "aokiji",
+    "target": "garp",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "aokiji",
+    "target": "sengoku",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "aokiji",
+    "target": "smoker",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "aokiji",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "aokiji",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "aokiji",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "aokiji",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "kizaru",
+    "target": "fujitora",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "kizaru",
+    "target": "greenbull",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kizaru",
+    "target": "garp",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kizaru",
+    "target": "sengoku",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "kizaru",
+    "target": "smoker",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kizaru",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kizaru",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kizaru",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kizaru",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "fujitora",
+    "target": "greenbull",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "fujitora",
+    "target": "garp",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "fujitora",
+    "target": "sengoku",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "fujitora",
+    "target": "smoker",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "fujitora",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "fujitora",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "fujitora",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "fujitora",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "greenbull",
+    "target": "garp",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "greenbull",
+    "target": "sengoku",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "greenbull",
+    "target": "smoker",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "greenbull",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "greenbull",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "greenbull",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "greenbull",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "garp",
+    "target": "smoker",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "garp",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "garp",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "garp",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sengoku",
+    "target": "smoker",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sengoku",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sengoku",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sengoku",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "smoker",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "smoker",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "smoker",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "smoker",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "tashigi",
+    "target": "koby",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "tashigi",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "tashigi",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "koby",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "koby",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "helmeppo",
+    "target": "kong",
+    "type": "ally",
+    "label": "海军体系同僚",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "dragon",
+    "target": "kuma",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "dragon",
+    "target": "koala",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sabo",
+    "target": "ivankov",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sabo",
+    "target": "kuma",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "sabo",
+    "target": "koala",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "ivankov",
+    "target": "kuma",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "ivankov",
+    "target": "koala",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "kuma",
+    "target": "koala",
+    "type": "crew",
+    "label": "革命军同伴",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "saturn",
+    "target": "mars",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "saturn",
+    "target": "warcury",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "saturn",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "saturn",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "mars",
+    "target": "warcury",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "mars",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "mars",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "warcury",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "warcury",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "nusjuro",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "世界政府最高权力体系",
+    "sinceArc": "egghead"
+  },
+  {
+    "source": "lucci",
+    "target": "kaku",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "lucci",
+    "target": "kalifa",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "lucci",
+    "target": "blueno",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "lucci",
+    "target": "jabra",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kaku",
+    "target": "kalifa",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kaku",
+    "target": "blueno",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kaku",
+    "target": "jabra",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kaku",
+    "target": "spandam",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kalifa",
+    "target": "blueno",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kalifa",
+    "target": "jabra",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "kalifa",
+    "target": "spandam",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "blueno",
+    "target": "jabra",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "blueno",
+    "target": "spandam",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "jabra",
+    "target": "spandam",
+    "type": "ally",
+    "label": "CP机关相关成员",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "vivi",
+    "target": "cobra",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "vivi",
+    "target": "pell",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "vivi",
+    "target": "igaram",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "vivi",
+    "target": "kohza",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "cobra",
+    "target": "pell",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "cobra",
+    "target": "igaram",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "cobra",
+    "target": "kohza",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "pell",
+    "target": "igaram",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "pell",
+    "target": "kohza",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "igaram",
+    "target": "kohza",
+    "type": "ally",
+    "label": "阿拉巴斯坦王国阵营",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "crocodile",
+    "target": "mr-1-daz-bones",
+    "type": "ally",
+    "label": "巴洛克工作社相关成员",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "crocodile",
+    "target": "mr-2-bon-clay",
+    "type": "ally",
+    "label": "巴洛克工作社相关成员",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "crocodile",
+    "target": "mr-3-galdino",
+    "type": "ally",
+    "label": "巴洛克工作社相关成员",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "mr-1-daz-bones",
+    "target": "mr-2-bon-clay",
+    "type": "ally",
+    "label": "巴洛克工作社相关成员",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "mr-1-daz-bones",
+    "target": "mr-3-galdino",
+    "type": "ally",
+    "label": "巴洛克工作社相关成员",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "mr-3-galdino",
+    "type": "ally",
+    "label": "巴洛克工作社相关成员",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "doflamingo",
+    "target": "vergo",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "doflamingo",
+    "target": "monet",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "doflamingo",
+    "target": "sugar",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "doflamingo",
+    "target": "senor-pink",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "doflamingo",
+    "target": "trebol",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "doflamingo",
+    "target": "pica",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "doflamingo",
+    "target": "diamante",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "doflamingo",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "vergo",
+    "target": "monet",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "vergo",
+    "target": "sugar",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "vergo",
+    "target": "senor-pink",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "vergo",
+    "target": "trebol",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "vergo",
+    "target": "pica",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "vergo",
+    "target": "diamante",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "vergo",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "monet",
+    "target": "sugar",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "monet",
+    "target": "senor-pink",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "monet",
+    "target": "trebol",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "monet",
+    "target": "pica",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "monet",
+    "target": "diamante",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "monet",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "sugar",
+    "target": "senor-pink",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "sugar",
+    "target": "trebol",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "sugar",
+    "target": "pica",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "sugar",
+    "target": "diamante",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "sugar",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "senor-pink",
+    "target": "trebol",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "senor-pink",
+    "target": "pica",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "senor-pink",
+    "target": "diamante",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "senor-pink",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "trebol",
+    "target": "pica",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "trebol",
+    "target": "diamante",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "trebol",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "pica",
+    "target": "diamante",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "pica",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "diamante",
+    "target": "corazon",
+    "type": "ally",
+    "label": "唐吉诃德家族相关成员",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "viola",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "rebecca",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "kyros",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "leo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "cavendish",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "riku",
+    "target": "sai",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "viola",
+    "target": "rebecca",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "viola",
+    "target": "kyros",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "viola",
+    "target": "leo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "viola",
+    "target": "cavendish",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "viola",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "viola",
+    "target": "sai",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "rebecca",
+    "target": "kyros",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "rebecca",
+    "target": "leo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "rebecca",
+    "target": "cavendish",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "rebecca",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "rebecca",
+    "target": "sai",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "kyros",
+    "target": "leo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "kyros",
+    "target": "cavendish",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "kyros",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "kyros",
+    "target": "sai",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "leo",
+    "target": "cavendish",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "leo",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "leo",
+    "target": "sai",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "cavendish",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "cavendish",
+    "target": "sai",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "bartolomeo",
+    "target": "sai",
+    "type": "ally",
+    "label": "德雷斯罗萨解放同盟",
+    "sinceArc": "dressrosa"
+  },
+  {
+    "source": "bigmom",
+    "target": "perospero",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "bigmom",
+    "target": "cracker",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "bigmom",
+    "target": "smoothie",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "bigmom",
+    "target": "oven",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "bigmom",
+    "target": "daifuku",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "katakuri",
+    "target": "perospero",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "katakuri",
+    "target": "cracker",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "katakuri",
+    "target": "smoothie",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "katakuri",
+    "target": "oven",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "katakuri",
+    "target": "daifuku",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "katakuri",
+    "target": "pudding",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "perospero",
+    "target": "cracker",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "perospero",
+    "target": "smoothie",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "perospero",
+    "target": "oven",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "perospero",
+    "target": "daifuku",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "perospero",
+    "target": "pudding",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "cracker",
+    "target": "smoothie",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "cracker",
+    "target": "oven",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "cracker",
+    "target": "daifuku",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "cracker",
+    "target": "pudding",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "smoothie",
+    "target": "oven",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "smoothie",
+    "target": "daifuku",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "smoothie",
+    "target": "pudding",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "oven",
+    "target": "daifuku",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "oven",
+    "target": "pudding",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "daifuku",
+    "target": "pudding",
+    "type": "family",
+    "label": "夏洛特家族成员",
+    "sinceArc": "whole-cake"
+  },
+  {
+    "source": "kaido",
+    "target": "king",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "queen",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "jack",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "x-drake",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "apoo",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kaido",
+    "target": "hawkins",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "king",
+    "target": "queen",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "king",
+    "target": "jack",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "king",
+    "target": "x-drake",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "king",
+    "target": "apoo",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "king",
+    "target": "hawkins",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "king",
+    "target": "orochi",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "queen",
+    "target": "jack",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "queen",
+    "target": "x-drake",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "queen",
+    "target": "apoo",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "queen",
+    "target": "hawkins",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "queen",
+    "target": "orochi",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "jack",
+    "target": "x-drake",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "jack",
+    "target": "apoo",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "jack",
+    "target": "hawkins",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "jack",
+    "target": "orochi",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "x-drake",
+    "target": "apoo",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "x-drake",
+    "target": "hawkins",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "x-drake",
+    "target": "orochi",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "apoo",
+    "target": "hawkins",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "apoo",
+    "target": "orochi",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hawkins",
+    "target": "orochi",
+    "type": "ally",
+    "label": "百兽海贼团及和之国盟友",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "hiyori",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "toki",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "kanjuro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "raizo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "oden",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "hiyori",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "toki",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "kanjuro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "raizo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "momonosuke",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "toki",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "kanjuro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "raizo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "hiyori",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "kanjuro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "raizo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "toki",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "kanjuro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "raizo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kinemon",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kanjuro",
+    "target": "raizo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kanjuro",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kanjuro",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kanjuro",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kanjuro",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kanjuro",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kanjuro",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "raizo",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "raizo",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "raizo",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "raizo",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "raizo",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "raizo",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "inuarashi",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "inuarashi",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "inuarashi",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "inuarashi",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "inuarashi",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "nekomamushi",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "nekomamushi",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "nekomamushi",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "nekomamushi",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "ashura-doji",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "ashura-doji",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "ashura-doji",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "denjiro",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "denjiro",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "kawamatsu",
+    "target": "izo",
+    "type": "ally",
+    "label": "光月家与赤鞘阵营",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "blackbeard",
+    "target": "aokiji",
+    "type": "crew",
+    "label": "黑胡子海贼团相关成员",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "shiryu",
+    "target": "aokiji",
+    "type": "crew",
+    "label": "黑胡子海贼团相关成员",
+    "sinceArc": "marineford"
+  },
+  {
+    "source": "arlong",
+    "target": "hatchan",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "arlong",
+    "target": "hody-jones",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "arlong",
+    "target": "fisher-tiger",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "arlong",
+    "target": "jinbe",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "hatchan",
+    "target": "hody-jones",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "hatchan",
+    "target": "fisher-tiger",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "hatchan",
+    "target": "jinbe",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "hody-jones",
+    "target": "fisher-tiger",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "hody-jones",
+    "target": "jinbe",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "fisher-tiger",
+    "target": "jinbe",
+    "type": "ally",
+    "label": "鱼人族与太阳海贼团相关人物",
+    "sinceArc": "fishman-island"
+  },
+  {
+    "source": "moria",
+    "target": "perona",
+    "type": "ally",
+    "label": "恐怖三桅帆船相关成员",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "moria",
+    "target": "hogback",
+    "type": "ally",
+    "label": "恐怖三桅帆船相关成员",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "perona",
+    "target": "hogback",
+    "type": "ally",
+    "label": "恐怖三桅帆船相关成员",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "enel",
+    "target": "wyper",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "enel",
+    "target": "gan-fall",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "enel",
+    "target": "noland",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "enel",
+    "target": "kalgara",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "wyper",
+    "target": "gan-fall",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "wyper",
+    "target": "noland",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "wyper",
+    "target": "kalgara",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "gan-fall",
+    "target": "noland",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "gan-fall",
+    "target": "kalgara",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "noland",
+    "target": "kalgara",
+    "type": "ally",
+    "label": "空岛篇核心关联人物",
+    "sinceArc": "skypiea"
+  },
+  {
+    "source": "law",
+    "target": "kid",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "law",
+    "target": "killer",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "law",
+    "target": "bonney",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "law",
+    "target": "bege",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "law",
+    "target": "x-drake",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "law",
+    "target": "apoo",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "law",
+    "target": "hawkins",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kid",
+    "target": "killer",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kid",
+    "target": "bonney",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kid",
+    "target": "bege",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kid",
+    "target": "x-drake",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kid",
+    "target": "apoo",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "kid",
+    "target": "hawkins",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "killer",
+    "target": "bonney",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "killer",
+    "target": "bege",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "killer",
+    "target": "x-drake",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "killer",
+    "target": "apoo",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "killer",
+    "target": "hawkins",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "bonney",
+    "target": "bege",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "bonney",
+    "target": "x-drake",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "bonney",
+    "target": "apoo",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "bonney",
+    "target": "hawkins",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "bege",
+    "target": "x-drake",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "bege",
+    "target": "apoo",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "bege",
+    "target": "hawkins",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "x-drake",
+    "target": "apoo",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "x-drake",
+    "target": "hawkins",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "apoo",
+    "target": "hawkins",
+    "type": "rival",
+    "label": "最恶世代同期竞争者",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "alvida",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "kuro",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "don-krieg",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "arlong",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "alvida",
+    "target": "kuro",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "alvida",
+    "target": "don-krieg",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "alvida",
+    "target": "arlong",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "kuro",
+    "target": "don-krieg",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "kuro",
+    "target": "arlong",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "don-krieg",
+    "target": "arlong",
+    "type": "enemy",
+    "label": "东海篇直接敌对",
+    "sinceArc": "romance-dawn"
+  },
+  {
+    "source": "luffy",
+    "target": "camie",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "hatchan",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "luffy",
+    "target": "duval",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "camie",
+    "target": "hatchan",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "camie",
+    "target": "duval",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "camie",
+    "target": "rayleigh",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "hatchan",
+    "target": "duval",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "hatchan",
+    "target": "rayleigh",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "duval",
+    "target": "rayleigh",
+    "type": "ally",
+    "label": "香波地群岛协同行动",
+    "sinceArc": "sabaody"
+  },
+  {
+    "source": "franky",
+    "target": "tom",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "franky",
+    "target": "iceburg",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "franky",
+    "target": "paulie",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "franky",
+    "target": "kokoro",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "tom",
+    "target": "iceburg",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "tom",
+    "target": "paulie",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "tom",
+    "target": "kokoro",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "iceburg",
+    "target": "paulie",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "iceburg",
+    "target": "kokoro",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "paulie",
+    "target": "kokoro",
+    "type": "ally",
+    "label": "水之都造船师关联",
+    "sinceArc": "enies-lobby"
+  },
+  {
+    "source": "luffy",
+    "target": "smoker",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "luffy",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "luffy",
+    "target": "caesar-clown",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "luffy",
+    "target": "monet",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "luffy",
+    "target": "vergo",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "luffy",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "luffy",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "law",
+    "target": "smoker",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "law",
+    "target": "tashigi",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "law",
+    "target": "caesar-clown",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "law",
+    "target": "monet",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "law",
+    "target": "vergo",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "law",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "law",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "smoker",
+    "target": "caesar-clown",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "smoker",
+    "target": "monet",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "smoker",
+    "target": "vergo",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "smoker",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "smoker",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "tashigi",
+    "target": "caesar-clown",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "tashigi",
+    "target": "monet",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "tashigi",
+    "target": "vergo",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "tashigi",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "tashigi",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "caesar-clown",
+    "target": "monet",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "caesar-clown",
+    "target": "vergo",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "caesar-clown",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "caesar-clown",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "monet",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "monet",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "vergo",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "vergo",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "庞克哈萨德事件关联",
+    "sinceArc": "punk-hazard"
+  },
+  {
+    "source": "inuarashi",
+    "target": "carrot",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "inuarashi",
+    "target": "pedro",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "nekomamushi",
+    "target": "carrot",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "nekomamushi",
+    "target": "pedro",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "carrot",
+    "target": "pedro",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "carrot",
+    "target": "raizo",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "carrot",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "pedro",
+    "target": "raizo",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "pedro",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "佐乌与毛皮族关联",
+    "sinceArc": "zou"
+  },
+  {
+    "source": "zoro",
+    "target": "ryuma",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "zoro",
+    "target": "moria",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "zoro",
+    "target": "perona",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "zoro",
+    "target": "hogback",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "zoro",
+    "target": "brook",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "ryuma",
+    "target": "moria",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "ryuma",
+    "target": "perona",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "ryuma",
+    "target": "hogback",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "ryuma",
+    "target": "brook",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "moria",
+    "target": "brook",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "perona",
+    "target": "brook",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "hogback",
+    "target": "brook",
+    "type": "ally",
+    "label": "恐怖三桅帆船事件关联",
+    "sinceArc": "thriller-bark"
+  },
+  {
+    "source": "luffy",
+    "target": "ace",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "luffy",
+    "target": "tama",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "luffy",
+    "target": "yamato",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "ace",
+    "target": "tama",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "ace",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "tama",
+    "target": "yamato",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "tama",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "yamato",
+    "target": "momonosuke",
+    "type": "ally",
+    "label": "和之国承诺与继承关联",
+    "sinceArc": "wano"
+  },
+  {
+    "source": "chopper",
+    "target": "hiriluk",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "chopper",
+    "target": "kureha",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "chopper",
+    "target": "dalton",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "chopper",
+    "target": "wapol",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "hiriluk",
+    "target": "kureha",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "hiriluk",
+    "target": "dalton",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "hiriluk",
+    "target": "wapol",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "kureha",
+    "target": "dalton",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "kureha",
+    "target": "wapol",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  },
+  {
+    "source": "dalton",
+    "target": "wapol",
+    "type": "ally",
+    "label": "磁鼓岛事件关联",
+    "sinceArc": "alabasta"
+  }
+]

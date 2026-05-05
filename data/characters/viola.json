@@ -1,0 +1,28 @@
+{
+  "id": "viola",
+  "name": "维奥莱特",
+  "nameEn": "Viola",
+  "aliases": [
+    "维奥莱特",
+    "Viola",
+    "viola"
+  ],
+  "factions": [
+    "faction-20"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "瞪瞪果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "力库王之女，瞪瞪果实能力者，曾被迫加入唐吉诃德家族。",
+  "bio": "维奥莱特（Viola）力库王之女，瞪瞪果实能力者，曾被迫加入唐吉诃德家族。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、蕾贝卡、居鲁士、雷欧等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/viola.webp"
+}

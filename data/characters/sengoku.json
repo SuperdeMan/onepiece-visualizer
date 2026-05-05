@@ -1,0 +1,28 @@
+{
+  "id": "sengoku",
+  "name": "战国",
+  "nameEn": "Sengoku",
+  "aliases": [
+    "战国",
+    "Sengoku",
+    "sengoku"
+  ],
+  "factions": [
+    "faction-02"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "人人果实·幻兽种·大佛形态",
+    "type": "zoan-mythical",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "marineford",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 10,
+  "description": "前海军元帅，“智将”。",
+  "bio": "战国（Sengoku）前海军元帅，“智将”。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙奇·D·卡普、空、萨卡斯基 (赤犬)、库赞 (青雉)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/sengoku.webp"
+}

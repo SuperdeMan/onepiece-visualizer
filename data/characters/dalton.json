@@ -1,0 +1,28 @@
+{
+  "id": "dalton",
+  "name": "多尔顿",
+  "nameEn": "Dalton",
+  "aliases": [
+    "多尔顿",
+    "Dalton",
+    "dalton"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "牛牛果实·野牛形态",
+    "type": "zoan",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "磁鼓王国守护者，后来成为樱花王国国王。",
+  "bio": "多尔顿是磁鼓王国的守护者，后来成为樱花王国国王。他与乔巴、希鲁鲁克、库蕾哈、瓦波尔等人共同构成磁鼓岛事件的核心人物网络。图谱中，多尔顿代表被压迫国家中仍坚持责任感的守护者，是乔巴故乡线里从旧王权走向新秩序的关键节点。",
+  "avatar": "/avatars/dalton.webp"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "katakuri",
+  "name": "夏洛特·卡塔库栗",
+  "nameEn": "Charlotte Katakuri",
+  "aliases": [
+    "夏洛特·卡塔库栗",
+    "Katakuri",
+    "katakuri",
+    "Charlotte Katakuri"
+  ],
+  "factions": [
+    "faction-12"
+  ],
+  "bounty": 1057000000,
+  "fruit": {
+    "name": "糯糯果实",
+    "type": "paramecia",
+    "awakened": true
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "whole-cake",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "大妈海贼团甜点三将星之首。",
+  "bio": "夏洛特·卡塔库栗（Katakuri）大妈海贼团甜点三将星之首。罗格镇/东海篇是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、蒙其·D·魯夫、夏洛特·佩罗斯佩罗、夏洛特·克力架等形成家族、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/katakuri.webp"
+}

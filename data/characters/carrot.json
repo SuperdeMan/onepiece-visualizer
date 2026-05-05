@@ -1,0 +1,24 @@
+{
+  "id": "carrot",
+  "name": "加洛特",
+  "nameEn": "Carrot",
+  "aliases": [
+    "加洛特",
+    "Carrot",
+    "carrot"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "zou",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "毛皮族少女，曾随草帽一伙前往万国。",
+  "bio": "加洛特是毛皮族少女，来自佐乌，曾随草帽一伙前往万国并参与关键行动。她与犬岚、猫蝮蛇、佩德洛、雷藏、锦卫门等佐乌阵营人物关系紧密。图谱中，加洛特连接毛皮族、光月阵营和草帽临时同盟，也承载了佩德洛牺牲后继续看向未来的情感线。",
+  "avatar": "/avatars/carrot.webp"
+}

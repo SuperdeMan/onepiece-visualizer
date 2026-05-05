@@ -1,0 +1,29 @@
+{
+  "id": "kid",
+  "name": "尤斯塔斯·基德",
+  "nameEn": "Eustass Kid",
+  "aliases": [
+    "尤斯塔斯·基德",
+    "Kid",
+    "kid",
+    "Eustass Kid"
+  ],
+  "factions": [
+    "faction-09"
+  ],
+  "bounty": 3000000000,
+  "fruit": {
+    "name": "磁磁果实",
+    "type": "paramecia",
+    "awakened": true
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "unknown",
+  "importance": 9,
+  "description": "基德海贼团船长，磁磁果实能力者。",
+  "bio": "尤斯塔斯·基德（Kid）基德海贼团船长，磁磁果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在基德海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、基拉、特拉法尔加·D·瓦铁尔·罗、乔艾莉·波妮等形成对手、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/kid.webp"
+}

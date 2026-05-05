@@ -1,0 +1,28 @@
+{
+  "id": "blueno",
+  "name": "布鲁诺",
+  "nameEn": "Blueno",
+  "aliases": [
+    "布鲁诺",
+    "Blueno",
+    "blueno"
+  ],
+  "factions": [
+    "faction-17"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "门门果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "enies-lobby",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "CP9成员，门门果实能力者。",
+  "bio": "布鲁诺是CP9成员，门门果实能力者，曾在司法岛相关事件中阻挡草帽一伙。他与路奇、卡库、卡莉法、加布拉、斯潘达姆等人共同构成世界政府谍报机关的行动网络。图谱中，布鲁诺连接司法岛篇的政府阵营与罗宾救援线，是CP体系的实战型节点。",
+  "avatar": "/avatars/blueno.webp"
+}

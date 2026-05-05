@@ -1,0 +1,24 @@
+{
+  "id": "hody-jones",
+  "name": "霍迪·琼斯",
+  "nameEn": "Hody Jones",
+  "aliases": [
+    "霍迪·琼斯",
+    "Hody Jones",
+    "hody-jones"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "fishman-island",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "新鱼人海贼团首领，鱼人岛篇主要敌人。",
+  "bio": "霍迪·琼斯（Hody Jones）新鱼人海贼团首领，鱼人岛篇主要敌人。鱼人岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与阿龙、小八、费舍尔·泰格、甚平等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/hody-jones.webp"
+}

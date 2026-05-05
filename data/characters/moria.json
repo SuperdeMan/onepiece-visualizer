@@ -1,0 +1,29 @@
+{
+  "id": "moria",
+  "name": "月光·莫利亚",
+  "nameEn": "Gecko Moria",
+  "aliases": [
+    "月光·莫利亚",
+    "Moria",
+    "moria",
+    "Gecko Moria"
+  ],
+  "factions": [
+    "faction-13"
+  ],
+  "bounty": 320000000,
+  "fruit": {
+    "name": "影影果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "thriller-bark",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "前王下七武海，恐怖三桅帆船的主人。",
+  "bio": "月光·莫利亚（Moria）前王下七武海，恐怖三桅帆船的主人。罗格镇/东海篇是其图谱登场切片，所属线索集中在王下七武海，未记录恶魔果实能力。在关系网络中，与凯多、蒙其·D·魯夫、甚平、唐吉诃德·多弗朗明哥等形成敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/moria.webp"
+}

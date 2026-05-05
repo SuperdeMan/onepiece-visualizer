@@ -1,0 +1,30 @@
+{
+  "id": "zoro",
+  "name": "罗罗诺亚·索隆",
+  "nameEn": "Roronoa Zoro",
+  "aliases": [
+    "罗罗诺亚·索隆",
+    "索隆",
+    "海贼猎人",
+    "Roronoa Zoro",
+    "Zoro",
+    "zoro"
+  ],
+  "factions": [
+    "faction-01"
+  ],
+  "bounty": 1111000000,
+  "fruit": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "东方蓝西摩志基村",
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "草帽海贼团剑士及副船长，三刀流剑客，梦想是成为世界第一大剑豪。",
+  "bio": "羅羅亞·索隆（Roronoa Zoro）草帽海贼团剑士及副船长，三刀流剑客，梦想是成为世界第一大剑豪。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、賓什莫克·香吉士、乔拉可尔·米霍克、古伊娜等形成同船、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/zoro.webp"
+}

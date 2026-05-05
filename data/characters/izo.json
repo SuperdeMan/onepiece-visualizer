@@ -1,0 +1,26 @@
+{
+  "id": "izo",
+  "name": "以藏",
+  "nameEn": "Izou",
+  "aliases": [
+    "以藏",
+    "Izo",
+    "izo",
+    "Izou"
+  ],
+  "factions": [
+    "faction-03",
+    "faction-14"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 5,
+  "description": "白胡子海贼团队长之一，出身和之国。",
+  "bio": "以藏（Izo）白胡子海贼团队长之一，出身和之国。和之国是其图谱登场切片，所属线索集中在白胡子海贼团、和之国，未记录恶魔果实能力。在关系网络中，与爱德华·纽盖特、马尔科、乔兹、波特卡斯·D·艾斯等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/izo.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "bepo",
+  "name": "贝波",
+  "nameEn": "Bepo",
+  "aliases": [
+    "贝波",
+    "Bepo",
+    "bepo"
+  ],
+  "factions": [
+    "faction-08"
+  ],
+  "bounty": 500,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "红心海贼团航海士，会武术的毛皮族白熊。",
+  "bio": "贝波是红心海贼团成员，作为毛皮族白熊与航海士陪伴特拉法尔加·罗行动。他与罗的船员关系是红心海贼团最稳定的连接之一，也让罗的个人线索与佐乌、毛皮族世界产生轻微呼应。图谱中，贝波虽不是核心强者，却是罗阵营情感和团队感的重要节点。",
+  "avatar": "/avatars/bepo.webp"
+}

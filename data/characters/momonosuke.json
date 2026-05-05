@@ -1,0 +1,28 @@
+{
+  "id": "momonosuke",
+  "name": "光月桃之助",
+  "nameEn": "Kozuki Momonosuke",
+  "aliases": [
+    "光月桃之助",
+    "Kozuki Momonosuke",
+    "momonosuke"
+  ],
+  "factions": [
+    "faction-14"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "人造鱼鱼果实·幻兽种·青龙形态",
+    "type": "zoan-mythical",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "punk-hazard",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "光月御田之子，和之国篇核心人物。",
+  "bio": "光月桃之助（Kozuki Momonosuke）光月御田之子，和之国篇核心人物。庞克哈萨德是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月日和、光月御田、凯多等形成家族、敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/momonosuke.webp"
+}

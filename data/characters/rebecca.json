@@ -1,0 +1,24 @@
+{
+  "id": "rebecca",
+  "name": "蕾贝卡",
+  "nameEn": "Rebecca",
+  "aliases": [
+    "蕾贝卡",
+    "Rebecca",
+    "rebecca"
+  ],
+  "factions": [
+    "faction-20"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "德雷斯罗萨王国王女，居鲁士的女儿，竞技场的“不败之女”。",
+  "bio": "蕾贝卡（Rebecca）德雷斯罗萨王国王女，居鲁士的女儿，竞技场的“不败之女”。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、蒙其·D·魯夫、维奥莱特、居鲁士等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/rebecca.webp"
+}

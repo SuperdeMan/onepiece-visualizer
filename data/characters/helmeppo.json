@@ -1,0 +1,24 @@
+{
+  "id": "helmeppo",
+  "name": "贝鲁梅伯",
+  "nameEn": "Helmeppo",
+  "aliases": [
+    "贝鲁梅伯",
+    "Helmeppo",
+    "helmeppo"
+  ],
+  "factions": [
+    "faction-02"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "海军成员，早期与克比一同接受卡普训练。",
+  "bio": "贝鲁梅伯（Helmeppo）海军成员，早期与克比一同接受卡普训练。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)、一生 (藤虎)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/helmeppo.webp"
+}

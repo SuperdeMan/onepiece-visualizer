@@ -1,0 +1,29 @@
+{
+  "id": "lucci",
+  "name": "罗布·路奇",
+  "nameEn": "Rob Lucci",
+  "aliases": [
+    "罗布·路奇",
+    "Lucci",
+    "lucci",
+    "Rob Lucci"
+  ],
+  "factions": [
+    "faction-17"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "猫猫果实·豹形态",
+    "type": "zoan",
+    "awakened": true
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "enies-lobby",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "世界政府直属秘密最高谍报机关CP0特工，曾是CP9的最强战力。",
+  "bio": "罗布·路奇（Lucci）世界政府直属秘密最高谍报机关CP0特工，曾是CP9的最强战力。罗格镇/东海篇是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、卡库、斯潘达姆、卡莉法等形成敌对、同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/lucci.webp"
+}

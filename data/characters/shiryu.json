@@ -1,0 +1,28 @@
+{
+  "id": "shiryu",
+  "name": "希留",
+  "nameEn": "Shiryu",
+  "aliases": [
+    "希留",
+    "Shiryu",
+    "shiryu"
+  ],
+  "factions": [
+    "faction-10"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "透明果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "marineford",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "黑胡子海贼团二号船船长，“雨之希留”。",
+  "bio": "希留（Shiryu）黑胡子海贼团二号船船长，“雨之希留”。罗格镇/东海篇是其图谱登场切片，所属线索集中在黑胡子海贼团，未记录恶魔果实能力。在关系网络中，与马歇尔·D·蒂奇、库赞 (青雉)、蒙奇·D·卡普等形成同船、同盟、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/shiryu.webp"
+}

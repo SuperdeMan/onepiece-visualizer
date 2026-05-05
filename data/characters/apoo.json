@@ -1,0 +1,28 @@
+{
+  "id": "apoo",
+  "name": "斯库拉奇曼·阿普",
+  "nameEn": "Scratchmen Apoo",
+  "aliases": [
+    "斯库拉奇曼·阿普",
+    "Scratchmen Apoo",
+    "apoo"
+  ],
+  "factions": [
+    "faction-11"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "音音果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "超新星之一，和之国篇与百兽海贼团有关。",
+  "bio": "斯库拉奇曼·阿普是最恶世代成员之一，以音乐和声音能力制造战斗优势。香波地诸岛时期，他与路飞、罗、基德、波妮、贝基等人同台登场，后来在和之国篇与百兽海贼团相关联。图谱中，阿普主要连接超新星竞争网络和凯多阵营，是新生代海贼在强权下周旋的代表。",
+  "avatar": "/avatars/apoo.webp"
+}

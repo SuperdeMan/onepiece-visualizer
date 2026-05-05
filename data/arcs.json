@@ -1,0 +1,92 @@
+[
+  {
+    "id": "romance-dawn",
+    "name": "罗格镇/东海篇",
+    "order": 1,
+    "chapters": "1-100"
+  },
+  {
+    "id": "alabasta",
+    "name": "阿拉巴斯坦",
+    "order": 2,
+    "chapters": "101-216"
+  },
+  {
+    "id": "skypiea",
+    "name": "空岛",
+    "order": 3,
+    "chapters": "217-302"
+  },
+  {
+    "id": "enies-lobby",
+    "name": "司法岛（含 Water 7）",
+    "order": 4,
+    "chapters": "303-441"
+  },
+  {
+    "id": "thriller-bark",
+    "name": "恐怖三桅帆船",
+    "order": 5,
+    "chapters": "442-489"
+  },
+  {
+    "id": "sabaody",
+    "name": "香波地诸岛",
+    "order": 6,
+    "chapters": "490-513"
+  },
+  {
+    "id": "marineford",
+    "name": "顶上战争（含女儿岛/推进城）",
+    "order": 7,
+    "chapters": "514-580"
+  },
+  {
+    "id": "fishman-island",
+    "name": "鱼人岛",
+    "order": 8,
+    "chapters": "581-653"
+  },
+  {
+    "id": "punk-hazard",
+    "name": "庞克哈萨德",
+    "order": 9,
+    "chapters": "654-699"
+  },
+  {
+    "id": "dressrosa",
+    "name": "德雷斯罗萨",
+    "order": 10,
+    "chapters": "700-801"
+  },
+  {
+    "id": "zou",
+    "name": "佐乌",
+    "order": 11,
+    "chapters": "802-824"
+  },
+  {
+    "id": "whole-cake",
+    "name": "全蛋岛",
+    "order": 12,
+    "chapters": "825-902"
+  },
+  {
+    "id": "wano",
+    "name": "和之国",
+    "order": 13,
+    "chapters": "903-1057"
+  },
+  {
+    "id": "egghead",
+    "name": "蛋头岛",
+    "order": 14,
+    "chapters": "1058-1126"
+  },
+  {
+    "id": "elbaf",
+    "name": "艾尔巴夫",
+    "order": 15,
+    "chapters": "1127+"
+  }
+]

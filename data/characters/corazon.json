@@ -1,0 +1,29 @@
+{
+  "id": "corazon",
+  "name": "柯拉松",
+  "nameEn": "Donquixote Rosinante",
+  "aliases": [
+    "柯拉松",
+    "Corazon",
+    "corazon",
+    "Donquixote Rosinante"
+  ],
+  "factions": [
+    "faction-20"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "寂静果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 7,
+  "description": "堂吉诃德·罗西南迪，特拉法尔加·罗的重要恩人。",
+  "bio": "柯拉松，本名罗西南迪，是多弗朗明哥的弟弟，也是特拉法尔加·罗生命中最重要的恩人之一。他的牺牲改变了罗的命运，并将罗与唐吉诃德家族的仇恨深深绑定。图谱中，柯拉松连接罗、多弗朗明哥和德雷斯罗萨篇的情感根源，是沉默却极有重量的导师型节点。",
+  "avatar": "/avatars/corazon.webp"
+}

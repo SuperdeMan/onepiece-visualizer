@@ -1,0 +1,28 @@
+{
+  "id": "oven",
+  "name": "夏洛特·欧文",
+  "nameEn": "Charlotte Oven",
+  "aliases": [
+    "夏洛特·欧文",
+    "Charlotte Oven",
+    "oven"
+  ],
+  "factions": [
+    "faction-12"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "热热果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "whole-cake",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "夏洛特家族成员，热热果实能力者。",
+  "bio": "夏洛特·欧文（Charlotte Oven）夏洛特家族成员，热热果实能力者。全蛋岛是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、夏洛特·卡塔库栗、夏洛特·佩罗斯佩罗、夏洛特·克力架等形成家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/oven.webp"
+}

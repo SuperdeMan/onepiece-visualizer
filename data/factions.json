@@ -1,0 +1,102 @@
+[
+  {
+    "id": "faction-01",
+    "name": "草帽海贼团",
+    "color": "#ef4444"
+  },
+  {
+    "id": "faction-02",
+    "name": "海军",
+    "color": "#3b82f6"
+  },
+  {
+    "id": "faction-03",
+    "name": "白胡子海贼团",
+    "color": "#06b6d4"
+  },
+  {
+    "id": "faction-04",
+    "name": "罗杰海贼团",
+    "color": "#eab308"
+  },
+  {
+    "id": "faction-05",
+    "name": "红发海贼团",
+    "color": "#991b1b"
+  },
+  {
+    "id": "faction-06",
+    "name": "革命军",
+    "color": "#22c55e"
+  },
+  {
+    "id": "faction-07",
+    "name": "十字工会",
+    "color": "#f97316"
+  },
+  {
+    "id": "faction-08",
+    "name": "红心海贼团",
+    "color": "#14b8a6"
+  },
+  {
+    "id": "faction-09",
+    "name": "基德海贼团",
+    "color": "#9f1239"
+  },
+  {
+    "id": "faction-10",
+    "name": "黑胡子海贼团",
+    "color": "#374151"
+  },
+  {
+    "id": "faction-11",
+    "name": "百兽海贼团",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "faction-12",
+    "name": "大妈海贼团",
+    "color": "#ec4899"
+  },
+  {
+    "id": "faction-13",
+    "name": "王下七武海",
+    "color": "#ea580c"
+  },
+  {
+    "id": "faction-14",
+    "name": "和之国",
+    "color": "#10b981"
+  },
+  {
+    "id": "faction-15",
+    "name": "未知/其他",
+    "color": "#9ca3af"
+  },
+  {
+    "id": "faction-16",
+    "name": "世界政府",
+    "color": "#d1d5db"
+  },
+  {
+    "id": "faction-17",
+    "name": "CP9 / CP0",
+    "color": "#1f2937"
+  },
+  {
+    "id": "faction-18",
+    "name": "阿拉巴斯坦王国",
+    "color": "#fde047"
+  },
+  {
+    "id": "faction-19",
+    "name": "龙宫王国",
+    "color": "#38bdf8"
+  },
+  {
+    "id": "faction-20",
+    "name": "德雷斯罗萨",
+    "color": "#f43f5e"
+  }
+]

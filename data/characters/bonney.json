@@ -1,0 +1,29 @@
+{
+  "id": "bonney",
+  "name": "乔艾莉·波妮",
+  "nameEn": "Jewelry Bonney",
+  "aliases": [
+    "乔艾莉·波妮",
+    "Bonney",
+    "bonney",
+    "Jewelry Bonney"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": 320000000,
+  "fruit": {
+    "name": "岁岁果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "波妮海贼团船长，岁岁果实能力者，大熊的养女。",
+  "bio": "乔艾莉·波妮是最恶世代成员之一，也是与巴索罗缪·大熊关系极深的人物。她的岁岁果实能力和身世线索，使她在蛋头岛篇与贝加庞克、五老星和世界政府产生强烈关联。图谱中，波妮连接超新星、大熊家族线和蛋头岛真相，是后期剧情的重要情感核心。",
+  "avatar": "/avatars/bonney.webp"
+}

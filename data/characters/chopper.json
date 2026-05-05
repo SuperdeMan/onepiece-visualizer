@@ -1,0 +1,35 @@
+{
+  "id": "chopper",
+  "name": "多尼多尼·乔巴",
+  "nameEn": "Tony Tony Chopper",
+  "aliases": [
+    "乔老大 (チョニキ",
+    "Choniki",
+    "Chobro)",
+    "乔巴卫门 (チョッパえもん",
+    "Choppaemon",
+    "Chopperemon)",
+    "托尼托尼·乔巴",
+    "Chopper",
+    "chopper",
+    "Tony Tony Chopper"
+  ],
+  "factions": [
+    "faction-01"
+  ],
+  "bounty": 10050,
+  "fruit": {
+    "name": "人人果实",
+    "type": "zoan",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": "樱花王国",
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "草帽海贼团船医，吃了人人果实的驯鹿。",
+  "bio": "托尼托尼·乔巴是草帽海贼团船医，吃下人人果实的驯鹿。他的成长受到希鲁鲁克和库蕾哈深刻影响，也在草帽团中承担医疗与伙伴支援职责。图谱中，乔巴连接路飞一伙的船员网络、磁鼓岛人物和草帽团情感核心，是团队中善良、专业与勇气并重的角色。",
+  "avatar": "/avatars/chopper.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "tom",
+  "name": "汤姆",
+  "nameEn": "Tom",
+  "aliases": [
+    "汤姆",
+    "Tom",
+    "tom"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "enies-lobby",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 6,
+  "description": "传奇船匠，罗杰海贼团船只奥罗·杰克逊号建造者。",
+  "bio": "汤姆（Tom）传奇船匠，罗杰海贼团船只奥罗·杰克逊号建造者。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、艾斯巴古、包利、可可罗等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/tom.webp"
+}

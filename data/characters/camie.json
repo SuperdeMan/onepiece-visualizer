@@ -1,0 +1,24 @@
+{
+  "id": "camie",
+  "name": "凯米",
+  "nameEn": "Camie",
+  "aliases": [
+    "凯米",
+    "Camie",
+    "camie"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "人鱼少女，香波地与鱼人岛篇的重要友人。",
+  "bio": "凯米是人鱼少女，在香波地群岛与鱼人岛相关篇章中成为草帽一伙的重要朋友。她与小八、迪巴鲁、雷利等人物一起推动路飞一行接触天龙人压迫与鱼人族现实。图谱中，凯米不是战斗核心，却是连接人鱼世界、香波地事件和草帽团友谊网络的温柔节点。",
+  "avatar": "/avatars/camie.webp"
+}

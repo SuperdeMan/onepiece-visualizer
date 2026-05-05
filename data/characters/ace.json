@@ -1,0 +1,29 @@
+{
+  "id": "ace",
+  "name": "波特卡斯·D·艾斯",
+  "nameEn": "Portgas D. Ace",
+  "aliases": [
+    "波特卡斯·D·艾斯",
+    "Ace",
+    "ace",
+    "Portgas D. Ace"
+  ],
+  "factions": [
+    "faction-03"
+  ],
+  "bounty": 550000000,
+  "fruit": {
+    "name": "烧烧果实",
+    "type": "logia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 8,
+  "description": "路飞与萨博的结拜兄弟，“火拳”艾斯。",
+  "bio": "波特卡斯·D·艾斯是路飞与萨博的结拜兄弟，以“火拳”之名活跃于伟大航路。他曾加入白胡子海贼团，并在与黑胡子的冲突中被卷入顶上战争。关系图中，他连接着路飞、萨博、白胡子、马尔科、甚平、香克斯与海军阵营，是家族羁绊、海贼传承和时代冲突交汇的关键人物。",
+  "avatar": "/avatars/ace.webp"
+}

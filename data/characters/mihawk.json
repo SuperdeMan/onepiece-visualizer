@@ -1,0 +1,25 @@
+{
+  "id": "mihawk",
+  "name": "乔拉可尔·米霍克",
+  "nameEn": "Dracule Mihawk",
+  "aliases": [
+    "乔拉可尔·米霍克",
+    "Mihawk",
+    "mihawk",
+    "Dracule Mihawk"
+  ],
+  "factions": [
+    "faction-07"
+  ],
+  "bounty": 3590000000,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 10,
+  "description": "“鹰眼”，世界第一大剑豪。",
+  "bio": "乔拉可尔·米霍克（Mihawk）“鹰眼”，世界第一大剑豪。罗格镇/东海篇是其图谱登场切片，所属线索集中在十字工会，未记录恶魔果实能力。在关系网络中，与巴基、羅羅亞·索隆等形成同盟、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/mihawk.webp"
+}

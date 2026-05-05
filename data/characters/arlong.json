@@ -1,0 +1,24 @@
+{
+  "id": "arlong",
+  "name": "阿龙",
+  "nameEn": "Arlong",
+  "aliases": [
+    "阿龙",
+    "Arlong",
+    "arlong"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": 20000000,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "阿龙一伙首领，娜美故乡可可亚西村的主要压迫者。",
+  "bio": "阿龙是鱼人海贼阿龙一伙的首领，也是娜美故乡可可亚西村的压迫者。他与娜美的敌对关系推动了草帽团早期最重要的伙伴篇章之一，并与小八、甚平、费舍尔·泰格、霍迪·琼斯等鱼人角色形成历史脉络。图谱中，阿龙连接东海篇、鱼人族矛盾和娜美的个人成长。",
+  "avatar": "/avatars/arlong.webp"
+}

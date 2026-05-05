@@ -1,0 +1,28 @@
+{
+  "id": "bege",
+  "name": "卡彭·贝基",
+  "nameEn": "Capone Bege",
+  "aliases": [
+    "卡彭·贝基",
+    "Capone Bege",
+    "bege"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "坚城果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "超新星之一，万国篇与草帽一伙短暂合作。",
+  "bio": "卡彭·贝基是最恶世代成员之一，兼具海贼船长与黑帮首领气质。万国篇中，他曾与草帽一伙短暂合作，对夏洛特家族的局势产生影响。图谱中，贝基连接超新星竞争网络、BIG MOM势力和临时同盟关系，体现新世界中利益合作与背叛并存的生存方式。",
+  "avatar": "/avatars/bege.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "fisher-tiger",
+  "name": "费舍尔·泰格",
+  "nameEn": "Fisher Tiger",
+  "aliases": [
+    "费舍尔·泰格",
+    "Fisher Tiger",
+    "fisher-tiger"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "fishman-island",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 7,
+  "description": "太阳海贼团创始人，鱼人族解放象征。",
+  "bio": "费舍尔·泰格（Fisher Tiger）太阳海贼团创始人，鱼人族解放象征。鱼人岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与尼普顿、甚平、克尔拉、阿龙等形成同盟、师徒关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/fisher-tiger.webp"
+}

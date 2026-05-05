@@ -1,0 +1,25 @@
+{
+  "id": "beckman",
+  "name": "本·贝克曼",
+  "nameEn": "Benn Beckman",
+  "aliases": [
+    "本·贝克曼",
+    "Beckman",
+    "beckman",
+    "Benn Beckman"
+  ],
+  "factions": [
+    "faction-05"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "红发海贼团副船长，智商极高。",
+  "bio": "本·贝克曼是红发海贼团副船长，以沉稳判断力和强大战斗力著称。他与香克斯、耶稣布同属红发阵营，是四皇势力内部最核心的支柱之一。图谱中，贝克曼通过红发海贼团连接路飞的启蒙、罗杰海贼团的余波以及新世界顶级势力格局。",
+  "avatar": "/avatars/beckman.webp"
+}

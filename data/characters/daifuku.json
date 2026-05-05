@@ -1,0 +1,28 @@
+{
+  "id": "daifuku",
+  "name": "夏洛特·大福",
+  "nameEn": "Charlotte Daifuku",
+  "aliases": [
+    "夏洛特·大福",
+    "Charlotte Daifuku",
+    "daifuku"
+  ],
+  "factions": [
+    "faction-12"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "蒸腾果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "whole-cake",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "夏洛特家族成员，蒸腾魔人能力者。",
+  "bio": "夏洛特·大福是夏洛特家族成员，拥有蒸腾魔人相关能力，是BIG MOM海贼团的重要战斗人员。他与卡塔库栗、克力架、斯慕吉、佩罗斯佩罗、布琳等同属万国亲族网络。图谱中，大福强化了夏洛特家族的群像结构，体现BIG MOM势力以血缘组织战力的特点。",
+  "avatar": "/avatars/daifuku.webp"
+}

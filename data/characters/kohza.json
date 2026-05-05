@@ -1,0 +1,25 @@
+{
+  "id": "kohza",
+  "name": "寇沙",
+  "nameEn": "Koza",
+  "aliases": [
+    "寇沙",
+    "Kohza",
+    "kohza",
+    "Koza"
+  ],
+  "factions": [
+    "faction-18"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 4,
+  "description": "阿拉巴斯坦反叛军首领，薇薇的童年伙伴。",
+  "bio": "寇沙（Kohza）阿拉巴斯坦反叛军首领，薇薇的童年伙伴。阿拉巴斯坦是其图谱登场切片，所属线索集中在阿拉巴斯坦王国，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、奈菲鲁塔莉·寇布拉、贝尔、伊卡莱姆等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/kohza.webp"
+}

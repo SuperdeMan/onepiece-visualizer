@@ -1,0 +1,28 @@
+{
+  "id": "bartolomeo",
+  "name": "巴托洛米奥",
+  "nameEn": "Bartolomeo",
+  "aliases": [
+    "巴托洛米奥",
+    "Bartolomeo",
+    "bartolomeo"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "屏障果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "unknown",
+  "importance": 6,
+  "description": "草帽大船团成员，路飞的狂热崇拜者。",
+  "bio": "巴托洛米奥是草帽大船团成员，也是路飞的狂热崇拜者。他在德雷斯罗萨篇与卡文迪许、老蔡、雷欧等人共同站到草帽一方，构成路飞影响力向外扩张的重要证明。图谱中，巴托洛米奥既是同盟节点，也是草帽团声望的放大器，连接德雷斯罗萨事件与大船团体系。",
+  "avatar": "/avatars/bartolomeo.webp"
+}

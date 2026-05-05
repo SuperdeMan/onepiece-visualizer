@@ -1,0 +1,24 @@
+{
+  "id": "denjiro",
+  "name": "传次郎",
+  "nameEn": "Denjiro",
+  "aliases": [
+    "传次郎",
+    "Denjiro",
+    "denjiro"
+  ],
+  "factions": [
+    "faction-14"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "赤鞘九侠之一，长期潜伏等待复仇。",
+  "bio": "传次郎是赤鞘九侠之一，长期潜伏等待复仇时机，是光月阵营极具忍耐力和执行力的武士。他与御田、锦卫门、桃之助、日和、阿修罗童子、河松等人共同承接和之国的反抗线。图谱中，传次郎连接旧臣伪装、复仇计划和最终反攻，是和之国篇的隐忍型节点。",
+  "avatar": "/avatars/denjiro.webp"
+}

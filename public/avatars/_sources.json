@@ -1,0 +1,1202 @@
+{
+  "ace": {
+    "kind": "fandom-pageimage",
+    "title": "Portgas D. Ace",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4f/Portgas_D._Ace_Anime_Infobox.png/revision/latest?cb=20240629132600",
+    "sourceWidth": 678,
+    "sourceHeight": 1132,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "akainu": {
+    "kind": "fandom-pageimage",
+    "title": "Sakazuki",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Sakazuki_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20220829052511",
+    "sourceWidth": 1920,
+    "sourceHeight": 3204,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "alvida": {
+    "kind": "fandom-pageimage",
+    "title": "Alvida",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Alvida_Anime_Infobox.png/revision/latest?cb=20221116234952",
+    "sourceWidth": 1783,
+    "sourceHeight": 3091,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "aokiji": {
+    "kind": "fandom-pageimage",
+    "title": "Kuzan",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Kuzan_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240811021341",
+    "sourceWidth": 762,
+    "sourceHeight": 935,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "apoo": {
+    "kind": "fandom-pageimage",
+    "title": "Scratchmen Apoo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d0/Scratchmen_Apoo_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210426143015",
+    "sourceWidth": 992,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "arlong": {
+    "kind": "fandom-pageimage",
+    "title": "Arlong",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/01/Arlong_Anime_Infobox.png/revision/latest?cb=20230403145629",
+    "sourceWidth": 815,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "ashura-doji": {
+    "kind": "fandom-pageimage",
+    "title": "Ashura Doji",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/44/Ashura_Doji_Anime_Infobox.png/revision/latest?cb=20191201102956",
+    "sourceWidth": 1126,
+    "sourceHeight": 946,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "bartolomeo": {
+    "kind": "fandom-pageimage",
+    "title": "Bartolomeo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/eb/Bartolomeo_Anime_Infobox.png/revision/latest?cb=20221027202808",
+    "sourceWidth": 948,
+    "sourceHeight": 2155,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "beckman": {
+    "kind": "fandom-pageimage",
+    "title": "Benn Beckman",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/12/Benn_Beckman_Anime_Infobox.png/revision/latest?cb=20240623091906",
+    "sourceWidth": 1212,
+    "sourceHeight": 1048,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "bege": {
+    "kind": "fandom-pageimage",
+    "title": "Capone Bege",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/99/Capone_Bege_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20160911163015",
+    "sourceWidth": 1280,
+    "sourceHeight": 2092,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "bepo": {
+    "kind": "fandom-pageimage",
+    "title": "Bepo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Bepo_Anime_Infobox.png/revision/latest?cb=20231210123641",
+    "sourceWidth": 698,
+    "sourceHeight": 1066,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "bigmom": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Linlin",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Charlotte_Linlin_Anime_Infobox.png/revision/latest?cb=20180423150804",
+    "sourceWidth": 1153,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "blackbeard": {
+    "kind": "fandom-pageimage",
+    "title": "Marshall D. Teach",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/ff/Marshall_D._Teach_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240128044952",
+    "sourceWidth": 1920,
+    "sourceHeight": 2185,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "blueno": {
+    "kind": "fandom-pageimage",
+    "title": "Blueno",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Blueno_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240915021752",
+    "sourceWidth": 1450,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "bonney": {
+    "kind": "fandom-pageimage",
+    "title": "Jewelry Bonney",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Jewelry_Bonney_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230123001318",
+    "sourceWidth": 1913,
+    "sourceHeight": 2875,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "brook": {
+    "kind": "fandom-pageimage",
+    "title": "Brook",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/41/Brook_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20161016160925",
+    "sourceWidth": 898,
+    "sourceHeight": 2095,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "buggy": {
+    "kind": "fandom-pageimage",
+    "title": "Buggy",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f7/Buggy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240813025900",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "caesar-clown": {
+    "kind": "fandom-pageimage",
+    "title": "Caesar Clown",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a6/Caesar_Clown_Anime_Infobox.png/revision/latest?cb=20221101011307",
+    "sourceWidth": 1633,
+    "sourceHeight": 2002,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "camie": {
+    "kind": "fandom-pageimage",
+    "title": "Camie",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Camie_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20130912213617",
+    "sourceWidth": 1186,
+    "sourceHeight": 2112,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "carrot": {
+    "kind": "fandom-pageimage",
+    "title": "Carrot",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e2/Carrot_Anime_Infobox.png/revision/latest?cb=20180826142459",
+    "sourceWidth": 331,
+    "sourceHeight": 878,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "cavendish": {
+    "kind": "fandom-pageimage",
+    "title": "Cavendish",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a1/Cavendish_Anime_Infobox.png/revision/latest?cb=20140224010824",
+    "sourceWidth": 1280,
+    "sourceHeight": 2485,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "chopper": {
+    "kind": "fandom-pageimage",
+    "title": "Tony Tony Chopper",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Tony_Tony_Chopper_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240720150824",
+    "sourceWidth": 544,
+    "sourceHeight": 697,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "cobra": {
+    "kind": "fandom-pageimage",
+    "title": "Nefertari Cobra",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7f/Nefertari_Cobra_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20170219154108",
+    "sourceWidth": 1561,
+    "sourceHeight": 1838,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "corazon": {
+    "kind": "fandom-pageimage",
+    "title": "Donquixote Rosinante",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/71/Donquixote_Rosinante_Anime_Infobox.png/revision/latest?cb=20150802160734",
+    "sourceWidth": 1280,
+    "sourceHeight": 1897,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "cracker": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Cracker",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/64/Charlotte_Cracker_Anime_Infobox.png/revision/latest?cb=20170730021804",
+    "sourceWidth": 1920,
+    "sourceHeight": 3220,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "crocodile": {
+    "kind": "fandom-pageimage",
+    "title": "Crocodile",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fd/Crocodile_Anime_Infobox.png/revision/latest?cb=20230125235528",
+    "sourceWidth": 1635,
+    "sourceHeight": 2055,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "daifuku": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Daifuku",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Charlotte_Daifuku_Anime_Infobox.png/revision/latest?cb=20230215154338",
+    "sourceWidth": 848,
+    "sourceHeight": 1065,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "dalton": {
+    "kind": "fandom-pageimage",
+    "title": "Dalton",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/07/Dalton_Anime_Infobox.png/revision/latest?cb=20230101225126",
+    "sourceWidth": 1035,
+    "sourceHeight": 1067,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "denjiro": {
+    "kind": "fandom-pageimage",
+    "title": "Denjiro",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Denjiro_Anime_Infobox.png/revision/latest?cb=20210718045127",
+    "sourceWidth": 915,
+    "sourceHeight": 1420,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "diamante": {
+    "kind": "fandom-pageimage",
+    "title": "Diamante",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/72/Diamante_Anime_Infobox.png/revision/latest?cb=20151011043134",
+    "sourceWidth": 1636,
+    "sourceHeight": 2124,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "doflamingo": {
+    "kind": "fandom-pageimage",
+    "title": "Donquixote Doflamingo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Donquixote_Doflamingo_Anime_Infobox.png/revision/latest?cb=20231017082245",
+    "sourceWidth": 930,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "don-krieg": {
+    "kind": "fandom-pageimage",
+    "title": "Krieg",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Krieg_Anime_Infobox.png/revision/latest?cb=20230123170612",
+    "sourceWidth": 1610,
+    "sourceHeight": 2021,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "dragon": {
+    "kind": "fandom-pageimage",
+    "title": "Monkey D. Dragon",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Monkey_D._Dragon_Anime_Infobox.png/revision/latest?cb=20250621010227",
+    "sourceWidth": 741,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "duval": {
+    "kind": "fandom-pageimage",
+    "title": "Duval",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/86/Duval_Anime_Infobox.png/revision/latest?cb=20230707025409",
+    "sourceWidth": 1300,
+    "sourceHeight": 976,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "enel": {
+    "kind": "fandom-pageimage",
+    "title": "Enel",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Enel_Anime_Infobox.png/revision/latest?cb=20230520213625",
+    "sourceWidth": 1125,
+    "sourceHeight": 1051,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "fisher-tiger": {
+    "kind": "fandom-pageimage",
+    "title": "Fisher Tiger",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c5/Fisher_Tiger_Anime_Infobox.png/revision/latest?cb=20230214162116",
+    "sourceWidth": 1293,
+    "sourceHeight": 1604,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "franky": {
+    "kind": "fandom-pageimage",
+    "title": "Franky",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8c/Franky_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20241110020715",
+    "sourceWidth": 1039,
+    "sourceHeight": 1028,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "fujitora": {
+    "kind": "fandom-pageimage",
+    "title": "Issho",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Issho_Anime_Infobox.png/revision/latest?cb=20220718140829",
+    "sourceWidth": 1210,
+    "sourceHeight": 1966,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "gan-fall": {
+    "kind": "fandom-pageimage",
+    "title": "Gan Fall",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Gan_Fall_Anime_Infobox.png/revision/latest?cb=20221111195904",
+    "sourceWidth": 768,
+    "sourceHeight": 1079,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "garp": {
+    "kind": "fandom-pageimage",
+    "title": "Monkey D. Garp",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Monkey_D._Garp_Anime_Infobox.png/revision/latest?cb=20230207160645",
+    "sourceWidth": 1060,
+    "sourceHeight": 1029,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "greenbull": {
+    "kind": "fandom-pageimage",
+    "title": "Aramaki",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/05/Aramaki_Anime_Infobox.png/revision/latest?cb=20240930142146",
+    "sourceWidth": 578,
+    "sourceHeight": 991,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "hancock": {
+    "kind": "fandom-pageimage",
+    "title": "Boa Hancock",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f0/Boa_Hancock_Anime_Infobox.png/revision/latest?cb=20230126022456",
+    "sourceWidth": 1000,
+    "sourceHeight": 2062,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "hatchan": {
+    "kind": "fandom-pageimage",
+    "title": "Hatchan",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Hatchan_Anime_Infobox.png/revision/latest?cb=20221003174139",
+    "sourceWidth": 655,
+    "sourceHeight": 1082,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "hawkins": {
+    "kind": "fandom-pageimage",
+    "title": "Basil Hawkins",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f8/Basil_Hawkins_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230906163534",
+    "sourceWidth": 1870,
+    "sourceHeight": 1588,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "helmeppo": {
+    "kind": "fandom-pageimage",
+    "title": "Helmeppo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Helmeppo_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230723204723",
+    "sourceWidth": 828,
+    "sourceHeight": 1560,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "hiriluk": {
+    "kind": "fandom-pageimage",
+    "title": "Hiriluk",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c0/Hiriluk_Anime_Infobox.png/revision/latest?cb=20190519083444",
+    "sourceWidth": 1584,
+    "sourceHeight": 2936,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "hiyori": {
+    "kind": "fandom-pageimage",
+    "title": "Kouzuki Hiyori",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/97/Kouzuki_Hiyori_Anime_Infobox.png/revision/latest?cb=20200811195812",
+    "sourceWidth": 1632,
+    "sourceHeight": 2084,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "hody-jones": {
+    "kind": "fandom-pageimage",
+    "title": "Hody Jones",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f3/Hody_Jones_Anime_Infobox.png/revision/latest?cb=20230609234039",
+    "sourceWidth": 984,
+    "sourceHeight": 1047,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "hogback": {
+    "kind": "fandom-pageimage",
+    "title": "Hogback",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Hogback_Anime_Infobox.png/revision/latest?cb=20240720150902",
+    "sourceWidth": 969,
+    "sourceHeight": 930,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "iceburg": {
+    "kind": "fandom-pageimage",
+    "title": "Iceburg",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/00/Iceburg_Anime_Infobox.png/revision/latest?cb=20230620131854",
+    "sourceWidth": 775,
+    "sourceHeight": 956,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "igaram": {
+    "kind": "fandom-pageimage",
+    "title": "Igaram",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Igaram_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190625115148",
+    "sourceWidth": 650,
+    "sourceHeight": 680,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "imu": {
+    "kind": "fandom-pageimage",
+    "title": "Imu Face Silhouette",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Imu_Face_Silhouette.png/revision/latest?cb=20240908022207",
+    "sourceWidth": 1677,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T15:23:00.709274+00:00"
+  },
+  "inuarashi": {
+    "kind": "fandom-pageimage",
+    "title": "Inuarashi",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9f/Inuarashi_Anime_Infobox.png/revision/latest?cb=20250516022630",
+    "sourceWidth": 1920,
+    "sourceHeight": 3036,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "ivankov": {
+    "kind": "fandom-pageimage",
+    "title": "Emporio Ivankov",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Emporio_Ivankov_Anime_Infobox.png/revision/latest?cb=20180624120810",
+    "sourceWidth": 427,
+    "sourceHeight": 653,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "izo": {
+    "kind": "fandom-pageimage",
+    "title": "Izou",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/81/Izou_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210919035558",
+    "sourceWidth": 830,
+    "sourceHeight": 1305,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "jabra": {
+    "kind": "fandom-pageimage",
+    "title": "Jabra",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/12/Jabra_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240915021445",
+    "sourceWidth": 584,
+    "sourceHeight": 742,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "jack": {
+    "kind": "fandom-pageimage",
+    "title": "Jack",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3f/Jack_Anime_Infobox.png/revision/latest?cb=20161009223938",
+    "sourceWidth": 1280,
+    "sourceHeight": 1622,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "jinbe": {
+    "kind": "fandom-pageimage",
+    "title": "Jinbe",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/81/Jinbe_Anime_Infobox.png/revision/latest?cb=20170521201349",
+    "sourceWidth": 994,
+    "sourceHeight": 1268,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "jozu": {
+    "kind": "fandom-pageimage",
+    "title": "Jozu",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/61/Jozu_Anime_Infobox.png/revision/latest?cb=20220702104233",
+    "sourceWidth": 1178,
+    "sourceHeight": 1030,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "jupiter": {
+    "kind": "fandom-pageimage",
+    "title": "Shepherd Ju Peter",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b6/Shepherd_Ju_Peter_Anime_Infobox.png/revision/latest?cb=20230308192302",
+    "sourceWidth": 414,
+    "sourceHeight": 793,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "kaido": {
+    "kind": "fandom-pageimage",
+    "title": "Kaidou",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Kaidou_Anime_Infobox.png/revision/latest?cb=20231102015517",
+    "sourceWidth": 985,
+    "sourceHeight": 1020,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kaku": {
+    "kind": "fandom-pageimage",
+    "title": "Kaku",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Kaku_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221127204534",
+    "sourceWidth": 1520,
+    "sourceHeight": 2273,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kalgara": {
+    "kind": "fandom-pageimage",
+    "title": "Kalgara",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Kalgara_Anime_Infobox.png/revision/latest?cb=20260419014810",
+    "sourceWidth": 430,
+    "sourceHeight": 788,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kalifa": {
+    "kind": "fandom-pageimage",
+    "title": "Kalifa",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b3/Kalifa_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240915021516",
+    "sourceWidth": 453,
+    "sourceHeight": 994,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "kanjuro": {
+    "kind": "fandom-pageimage",
+    "title": "Kurozumi Kanjuro",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Kurozumi_Kanjuro_Anime_Infobox.png/revision/latest?cb=20150503144042",
+    "sourceWidth": 1179,
+    "sourceHeight": 1060,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "katakuri": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Katakuri",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2e/Charlotte_Katakuri_Anime_Infobox.png/revision/latest?cb=20230204155539",
+    "sourceWidth": 649,
+    "sourceHeight": 973,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kawamatsu": {
+    "kind": "fandom-pageimage",
+    "title": "Kawamatsu",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5e/Kawamatsu_Anime_Infobox.png/revision/latest?cb=20201215013006",
+    "sourceWidth": 1730,
+    "sourceHeight": 1440,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kaya": {
+    "kind": "fandom-pageimage",
+    "title": "Kaya Anime Pre Timeskip Infobox",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/da/Kaya_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20130710070622",
+    "sourceWidth": 1144,
+    "sourceHeight": 2412,
+    "downloadedAt": "2026-05-04T15:20:33.429923+00:00"
+  },
+  "kid": {
+    "kind": "fandom-pageimage",
+    "title": "Eustass Kid",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/47/Eustass_Kid_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240505021859",
+    "sourceWidth": 844,
+    "sourceHeight": 1004,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "killer": {
+    "kind": "fandom-pageimage",
+    "title": "Killer",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/70/Killer_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210815025653",
+    "sourceWidth": 727,
+    "sourceHeight": 768,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kinemon": {
+    "kind": "fandom-pageimage",
+    "title": "Kin'emon",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ec/Kin%27emon_Anime_Infobox.png/revision/latest?cb=20191124100115",
+    "sourceWidth": 583,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "king": {
+    "kind": "fandom-pageimage",
+    "title": "King",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/King_Anime_Infobox.png/revision/latest?cb=20230423142631",
+    "sourceWidth": 541,
+    "sourceHeight": 901,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kizaru": {
+    "kind": "fandom-pageimage",
+    "title": "Borsalino",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Borsalino_Anime_Infobox.png/revision/latest?cb=20190603023753",
+    "sourceWidth": 1187,
+    "sourceHeight": 2395,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "koala": {
+    "kind": "fandom-pageimage",
+    "title": "Koala",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Koala_Anime_Infobox.png/revision/latest?cb=20140928211728",
+    "sourceWidth": 1248,
+    "sourceHeight": 2022,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "koby": {
+    "kind": "fandom-pageimage",
+    "title": "Koby",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b8/Koby_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20241114130518",
+    "sourceWidth": 1585,
+    "sourceHeight": 2113,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kohza": {
+    "kind": "fandom-pageimage",
+    "title": "Koza",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Koza_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20171228110510",
+    "sourceWidth": 761,
+    "sourceHeight": 980,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kokoro": {
+    "kind": "fandom-pageimage",
+    "title": "Kokoro",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cc/Kokoro_Anime_Infobox.png/revision/latest?cb=20250318233550",
+    "sourceWidth": 711,
+    "sourceHeight": 1029,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kong": {
+    "kind": "fandom-pageimage",
+    "title": "Kong",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6b/Kong_Anime_Infobox.png/revision/latest?cb=20220920203131",
+    "sourceWidth": 1920,
+    "sourceHeight": 2025,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kuina": {
+    "kind": "fandom-pageimage",
+    "title": "Shimotsuki Kuina",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Shimotsuki_Kuina_Anime_Infobox.png/revision/latest?cb=20241110050028",
+    "sourceWidth": 564,
+    "sourceHeight": 889,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kuma": {
+    "kind": "fandom-pageimage",
+    "title": "Bartholomew Kuma",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Bartholomew_Kuma_Anime_Infobox.png/revision/latest?cb=20221012030835",
+    "sourceWidth": 636,
+    "sourceHeight": 1069,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "kureha": {
+    "kind": "fandom-pageimage",
+    "title": "Kureha",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Kureha_Anime_Infobox.png/revision/latest?cb=20150819163116",
+    "sourceWidth": 758,
+    "sourceHeight": 1524,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "kuro": {
+    "kind": "fandom-pageimage",
+    "title": "Kuro",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Kuro_Anime_Infobox.png/revision/latest?cb=20231006042805",
+    "sourceWidth": 333,
+    "sourceHeight": 528,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "kyros": {
+    "kind": "fandom-pageimage",
+    "title": "Kyros",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Kyros_Anime_Infobox.png/revision/latest?cb=20221018190117",
+    "sourceWidth": 1920,
+    "sourceHeight": 4196,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "law": {
+    "kind": "fandom-pageimage",
+    "title": "Trafalgar D. Water Law",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Trafalgar_D._Water_Law_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230124163510",
+    "sourceWidth": 752,
+    "sourceHeight": 1694,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "leo": {
+    "kind": "fandom-pageimage",
+    "title": "Leo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Leo_Anime_Infobox.png/revision/latest?cb=20200422024534",
+    "sourceWidth": 275,
+    "sourceHeight": 391,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "lucci": {
+    "kind": "fandom-pageimage",
+    "title": "Rob Lucci",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Rob_Lucci_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230102052113",
+    "sourceWidth": 1170,
+    "sourceHeight": 2178,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "luffy": {
+    "kind": "fandom-pageimage",
+    "title": "Monkey D. Luffy",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240306200817",
+    "sourceWidth": 686,
+    "sourceHeight": 1435,
+    "downloadedAt": "2026-05-04T10:42:24.367292+00:00"
+  },
+  "marco": {
+    "kind": "fandom-pageimage",
+    "title": "Marco",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2c/Marco_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221010015200",
+    "sourceWidth": 1141,
+    "sourceHeight": 3186,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "mars": {
+    "kind": "fandom-pageimage",
+    "title": "Marcus Mars",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ea/Marcus_Mars_Anime_Infobox.png/revision/latest?cb=20230617153420",
+    "sourceWidth": 569,
+    "sourceHeight": 1031,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "mihawk": {
+    "kind": "fandom-pageimage",
+    "title": "Dracule Mihawk",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bf/Dracule_Mihawk_Anime_Infobox.png/revision/latest?cb=20151222105910",
+    "sourceWidth": 1328,
+    "sourceHeight": 2064,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "momonosuke": {
+    "kind": "fandom-pageimage",
+    "title": "Kouzuki Momonosuke",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Kouzuki_Momonosuke_Anime_Infobox.png/revision/latest?cb=20240904123638",
+    "sourceWidth": 828,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "monet": {
+    "kind": "fandom-pageimage",
+    "title": "Monet",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/98/Monet_Anime_Infobox.png/revision/latest?cb=20140616000310",
+    "sourceWidth": 1280,
+    "sourceHeight": 1993,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "moria": {
+    "kind": "fandom-pageimage",
+    "title": "Gecko Moria",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Gecko_Moria_Anime_Infobox.png/revision/latest?cb=20181127062446",
+    "sourceWidth": 1359,
+    "sourceHeight": 1304,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "mr-1-daz-bones": {
+    "kind": "fandom-pageimage",
+    "title": "Daz Bonez",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e9/Daz_Bonez_Anime_Infobox.png/revision/latest?cb=20221102004113",
+    "sourceWidth": 684,
+    "sourceHeight": 1467,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "mr-2-bon-clay": {
+    "kind": "fandom-pageimage",
+    "title": "Bentham",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Bentham_Anime_Infobox.png/revision/latest?cb=20160929070742",
+    "sourceWidth": 1640,
+    "sourceHeight": 2920,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "mr-3-galdino": {
+    "kind": "fandom-pageimage",
+    "title": "Galdino",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/13/Galdino_Anime_Infobox.png/revision/latest?cb=20221003165116",
+    "sourceWidth": 370,
+    "sourceHeight": 478,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "nami": {
+    "kind": "fandom-pageimage",
+    "title": "Nami",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/68/Nami_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20260315214841",
+    "sourceWidth": 1146,
+    "sourceHeight": 1920,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "nekomamushi": {
+    "kind": "fandom-pageimage",
+    "title": "Nekomamushi",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Nekomamushi_Anime_Infobox.png/revision/latest?cb=20220419121421",
+    "sourceWidth": 786,
+    "sourceHeight": 726,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "neptune": {
+    "kind": "fandom-pageimage",
+    "title": "Neptune",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/40/Neptune_Anime_Infobox.png/revision/latest?cb=20131206042454",
+    "sourceWidth": 1182,
+    "sourceHeight": 1420,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "noland": {
+    "kind": "fandom-pageimage",
+    "title": "Mont Blanc Noland",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/27/Mont_Blanc_Noland_Anime_Infobox.png/revision/latest?cb=20230806162218",
+    "sourceWidth": 622,
+    "sourceHeight": 514,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "nusjuro": {
+    "kind": "fandom-pageimage",
+    "title": "Ethanbaron V. Nusjuro",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e0/Ethanbaron_V._Nusjuro_Anime_Infobox.png/revision/latest?cb=20230308192359",
+    "sourceWidth": 750,
+    "sourceHeight": 1067,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "oden": {
+    "kind": "fandom-pageimage",
+    "title": "Kouzuki Oden",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7a/Kouzuki_Oden_Anime_Infobox.png/revision/latest?cb=20210425071747",
+    "sourceWidth": 1060,
+    "sourceHeight": 1044,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "orochi": {
+    "kind": "fandom-pageimage",
+    "title": "Kurozumi Orochi",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Kurozumi_Orochi_Anime_Infobox.png/revision/latest?cb=20230911061118",
+    "sourceWidth": 1785,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "oven": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Oven",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f0/Charlotte_Oven_Anime_Infobox.png/revision/latest?cb=20181028111159",
+    "sourceWidth": 402,
+    "sourceHeight": 769,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "paulie": {
+    "kind": "fandom-pageimage",
+    "title": "Paulie",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Paulie_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20251102160614",
+    "sourceWidth": 1304,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "pedro": {
+    "kind": "fandom-pageimage",
+    "title": "Pedro",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Pedro_Anime_Infobox.png/revision/latest?cb=20170423080015",
+    "sourceWidth": 580,
+    "sourceHeight": 720,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "pell": {
+    "kind": "fandom-pageimage",
+    "title": "Pell",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Pell_Anime_Infobox.png/revision/latest?cb=20240903112506",
+    "sourceWidth": 836,
+    "sourceHeight": 998,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "perona": {
+    "kind": "fandom-pageimage",
+    "title": "Perona",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Perona_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221124200121",
+    "sourceWidth": 1408,
+    "sourceHeight": 2416,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "perospero": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Perospero",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Charlotte_Perospero_Anime_Infobox.png/revision/latest?cb=20211101122146",
+    "sourceWidth": 832,
+    "sourceHeight": 1078,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "pica": {
+    "kind": "fandom-pageimage",
+    "title": "Pica",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Pica_Anime_Infobox.png/revision/latest?cb=20221117040111",
+    "sourceWidth": 1920,
+    "sourceHeight": 2067,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "pudding": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Pudding",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/60/Charlotte_Pudding_Anime_Infobox.png/revision/latest?cb=20250106015531",
+    "sourceWidth": 522,
+    "sourceHeight": 1001,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "queen": {
+    "kind": "fandom-pageimage",
+    "title": "Queen",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/52/Queen_Anime_Infobox.png/revision/latest?cb=20200920174728",
+    "sourceWidth": 826,
+    "sourceHeight": 754,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "raizo": {
+    "kind": "fandom-pageimage",
+    "title": "Raizo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/23/Raizo_Anime_Infobox.png/revision/latest?cb=20161218152812",
+    "sourceWidth": 1920,
+    "sourceHeight": 2339,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "rayleigh": {
+    "kind": "fandom-pageimage",
+    "title": "Silvers Rayleigh",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b1/Silvers_Rayleigh_Anime_Infobox.png/revision/latest?cb=20230601221758",
+    "sourceWidth": 824,
+    "sourceHeight": 1573,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "rebecca": {
+    "kind": "fandom-pageimage",
+    "title": "Rebecca",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f6/Rebecca_Anime_Infobox.png/revision/latest?cb=20190519094508",
+    "sourceWidth": 1543,
+    "sourceHeight": 3211,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "riku": {
+    "kind": "fandom-pageimage",
+    "title": "Riku Doldo III",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/48/Riku_Doldo_III_Anime_Infobox.png/revision/latest?cb=20230114034249",
+    "sourceWidth": 927,
+    "sourceHeight": 1765,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "robin": {
+    "kind": "fandom-pageimage",
+    "title": "Nico Robin",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bc/Nico_Robin_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190202051257",
+    "sourceWidth": 700,
+    "sourceHeight": 1360,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "roger": {
+    "kind": "fandom-pageimage",
+    "title": "Gol D. Roger",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/24/Gol_D._Roger_Anime_Infobox.png/revision/latest?cb=20230612100153",
+    "sourceWidth": 1188,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "ryuma": {
+    "kind": "fandom-pageimage",
+    "title": "Ryuma (Zombie)",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cf/Ryuma_%28Zombie%29_Anime_Infobox.png/revision/latest?cb=20221128045101",
+    "sourceWidth": 1901,
+    "sourceHeight": 2058,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "sabo": {
+    "kind": "fandom-pageimage",
+    "title": "Sabo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c2/Sabo_Anime_Infobox.png/revision/latest?cb=20230804035141",
+    "sourceWidth": 1390,
+    "sourceHeight": 2102,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "sai": {
+    "kind": "fandom-pageimage",
+    "title": "Sai",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/db/Sai_Anime_Infobox.png/revision/latest?cb=20230301234122",
+    "sourceWidth": 1747,
+    "sourceHeight": 1053,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "sanji": {
+    "kind": "fandom-pageimage",
+    "title": "Sanji",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b6/Sanji_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240122012744",
+    "sourceWidth": 968,
+    "sourceHeight": 2898,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "saturn": {
+    "kind": "fandom-pageimage",
+    "title": "Jaygarcia Saturn",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ae/Jaygarcia_Saturn_Anime_Infobox.png/revision/latest?cb=20250409120617",
+    "sourceWidth": 832,
+    "sourceHeight": 1013,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "sengoku": {
+    "kind": "fandom-pageimage",
+    "title": "Sengoku",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/24/Sengoku_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210208064630",
+    "sourceWidth": 770,
+    "sourceHeight": 1063,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "senor-pink": {
+    "kind": "fandom-pageimage",
+    "title": "Senor Pink",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/48/Senor_Pink_Anime_Infobox.png/revision/latest?cb=20241014120619",
+    "sourceWidth": 916,
+    "sourceHeight": 1066,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "shanks": {
+    "kind": "fandom-pageimage",
+    "title": "Shanks",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/66/Shanks_Anime_Infobox.png/revision/latest?cb=20240829145447",
+    "sourceWidth": 586,
+    "sourceHeight": 841,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "shirahoshi": {
+    "kind": "fandom-pageimage",
+    "title": "Shirahoshi",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Shirahoshi_Anime_Infobox.png/revision/latest?cb=20240814220909",
+    "sourceWidth": 1879,
+    "sourceHeight": 1756,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "shiryu": {
+    "kind": "fandom-pageimage",
+    "title": "Shiryu",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Shiryu_Anime_Infobox.png/revision/latest?cb=20240728020909",
+    "sourceWidth": 974,
+    "sourceHeight": 1041,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "smoker": {
+    "kind": "fandom-pageimage",
+    "title": "Smoker",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Smoker_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221101011905",
+    "sourceWidth": 1650,
+    "sourceHeight": 2158,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "smoothie": {
+    "kind": "fandom-pageimage",
+    "title": "Charlotte Smoothie",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c5/Charlotte_Smoothie_Anime_Infobox.png/revision/latest?cb=20180423150946",
+    "sourceWidth": 798,
+    "sourceHeight": 1866,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "spandam": {
+    "kind": "fandom-pageimage",
+    "title": "Spandam",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Spandam_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230913231907",
+    "sourceWidth": 682,
+    "sourceHeight": 845,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "sugar": {
+    "kind": "fandom-pageimage",
+    "title": "Sugar",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e9/Sugar_Anime_Infobox.png/revision/latest?cb=20141005232110",
+    "sourceWidth": 404,
+    "sourceHeight": 674,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "tama": {
+    "kind": "fandom-pageimage",
+    "title": "Kurozumi Tama",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Kurozumi_Tama_Anime_Infobox.png/revision/latest?cb=20210210051806",
+    "sourceWidth": 554,
+    "sourceHeight": 1078,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "tashigi": {
+    "kind": "fandom-pageimage",
+    "title": "Tashigi",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1e/Tashigi_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20251127120726",
+    "sourceWidth": 1210,
+    "sourceHeight": 1851,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "toki": {
+    "kind": "fandom-pageimage",
+    "title": "Kouzuki Toki",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Kouzuki_Toki_Anime_Infobox.png/revision/latest?cb=20240923154828",
+    "sourceWidth": 745,
+    "sourceHeight": 1912,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "tom": {
+    "kind": "fandom-pageimage",
+    "title": "Tom",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Tom_Anime_Infobox.png/revision/latest?cb=20210404151116",
+    "sourceWidth": 515,
+    "sourceHeight": 480,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "trebol": {
+    "kind": "fandom-pageimage",
+    "title": "Trebol",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Trebol_Anime_Infobox.png/revision/latest?cb=20221117040446",
+    "sourceWidth": 1566,
+    "sourceHeight": 1061,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "usopp": {
+    "kind": "fandom-pageimage",
+    "title": "Usopp",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/35/Usopp_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221127233827",
+    "sourceWidth": 1704,
+    "sourceHeight": 3168,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "vergo": {
+    "kind": "fandom-pageimage",
+    "title": "Vergo",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cf/Vergo_Anime_Infobox.png/revision/latest?cb=20230101232239",
+    "sourceWidth": 1185,
+    "sourceHeight": 2695,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "viola": {
+    "kind": "fandom-pageimage",
+    "title": "Viola",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Viola_Anime_Infobox.png/revision/latest?cb=20221027021751",
+    "sourceWidth": 1914,
+    "sourceHeight": 3059,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "vivi": {
+    "kind": "fandom-pageimage",
+    "title": "Nefertari Vivi",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Nefertari_Vivi_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190505023647",
+    "sourceWidth": 736,
+    "sourceHeight": 2016,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  },
+  "wapol": {
+    "kind": "fandom-pageimage",
+    "title": "Wapol",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/33/Wapol_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190519090502",
+    "sourceWidth": 1920,
+    "sourceHeight": 2143,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "warcury": {
+    "kind": "fandom-pageimage",
+    "title": "Topman Warcury",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Topman_Warcury_Anime_Infobox.png/revision/latest?cb=20250914161645",
+    "sourceWidth": 1029,
+    "sourceHeight": 806,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "whitebeard": {
+    "kind": "fandom-pageimage",
+    "title": "Edward Newgate",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b7/Edward_Newgate_Anime_Infobox.png/revision/latest?cb=20220926165737",
+    "sourceWidth": 1920,
+    "sourceHeight": 1900,
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+  },
+  "wyper": {
+    "kind": "fandom-pageimage",
+    "title": "Wyper Anime Pre Timeskip Infobox",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a6/Wyper_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221123062252",
+    "sourceWidth": 1175,
+    "sourceHeight": 2001,
+    "downloadedAt": "2026-05-04T15:20:33.429923+00:00"
+  },
+  "x-drake": {
+    "kind": "fandom-pageimage",
+    "title": "X Drake",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/04/X_Drake_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20200209080003",
+    "sourceWidth": 640,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+  },
+  "yamato": {
+    "kind": "fandom-pageimage",
+    "title": "Yamato",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bd/Yamato_Anime_Infobox.png/revision/latest?cb=20260126165014",
+    "sourceWidth": 1059,
+    "sourceHeight": 1575,
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+  },
+  "yasopp": {
+    "kind": "fandom-pageimage",
+    "title": "Yasopp",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/15/Yasopp_Anime_Infobox.png/revision/latest?cb=20240623091749",
+    "sourceWidth": 775,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+  },
+  "zeff": {
+    "kind": "fandom-pageimage",
+    "title": "Zeff",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d9/Zeff_Anime_Infobox.png/revision/latest?cb=20230617083525",
+    "sourceWidth": 722,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+  },
+  "zoro": {
+    "kind": "fandom-pageimage",
+    "title": "Roronoa Zoro",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/52/Roronoa_Zoro_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20241029161719",
+    "sourceWidth": 901,
+    "sourceHeight": 2397,
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+  }
+}

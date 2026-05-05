@@ -1,0 +1,29 @@
+{
+  "id": "akainu",
+  "name": "萨卡斯基 (赤犬)",
+  "nameEn": "Sakazuki",
+  "aliases": [
+    "萨卡斯基 (赤犬)",
+    "Akainu",
+    "akainu",
+    "Sakazuki"
+  ],
+  "factions": [
+    "faction-02"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "岩浆果实",
+    "type": "logia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "marineford",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 10,
+  "description": "现任海军元帅，岩浆果实能力者。",
+  "bio": "萨卡斯基，又称赤犬，是坚持绝对正义的海军元帅，也是岩浆果实能力者。他与艾斯、白胡子等海贼有直接敌对关系，并与青雉、黄猿、藤虎、绿牛等海军高层构成权力核心。图谱中，他代表海军强硬路线，连接顶上战争、海军内部竞争和新世界秩序的重压。",
+  "avatar": "/avatars/akainu.webp"
+}

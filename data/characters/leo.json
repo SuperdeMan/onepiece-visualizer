@@ -1,0 +1,28 @@
+{
+  "id": "leo",
+  "name": "雷欧",
+  "nameEn": "Leo",
+  "aliases": [
+    "雷欧",
+    "Leo",
+    "leo"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "缝缝果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "咚塔塔族战士，草帽大船团成员。",
+  "bio": "雷欧（Leo）咚塔塔族战士，草帽大船团成员。德雷斯罗萨是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与力库王、维奥莱特、蕾贝卡、居鲁士等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/leo.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "hiriluk",
+  "name": "希鲁鲁克",
+  "nameEn": "Hiriluk",
+  "aliases": [
+    "希鲁鲁克",
+    "Hiriluk",
+    "hiriluk"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 6,
+  "description": "磁鼓岛医生，乔巴精神上的父亲。",
+  "bio": "希鲁鲁克（Hiriluk）磁鼓岛医生，乔巴精神上的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与托尼托尼·乔巴、库蕾哈、多尔顿、瓦波尔等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/hiriluk.webp"
+}

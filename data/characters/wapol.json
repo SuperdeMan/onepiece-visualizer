@@ -1,0 +1,28 @@
+{
+  "id": "wapol",
+  "name": "瓦波尔",
+  "nameEn": "Wapol",
+  "aliases": [
+    "瓦波尔",
+    "Wapol",
+    "wapol"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "吞吞果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "原磁鼓王国国王，吞吞果实能力者，现为邪恶黑磁鼓王国国王。",
+  "bio": "瓦波尔（Wapol）原磁鼓王国国王，吞吞果实能力者，现为邪恶黑磁鼓王国国王。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、托尼托尼·乔巴、希鲁鲁克、库蕾哈等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/wapol.webp"
+}

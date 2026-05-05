@@ -1,0 +1,25 @@
+{
+  "id": "cobra",
+  "name": "奈菲鲁塔莉·寇布拉",
+  "nameEn": "Nefertari Cobra",
+  "aliases": [
+    "奈菲鲁塔莉·寇布拉",
+    "Cobra",
+    "cobra",
+    "Nefertari Cobra"
+  ],
+  "factions": [
+    "faction-18"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 6,
+  "description": "阿拉巴斯坦王国第12代国王，薇薇的父亲，爱民如子。",
+  "bio": "奈菲鲁塔莉·寇布拉是阿拉巴斯坦国王，也是薇薇的父亲。他以爱民形象支撑阿拉巴斯坦线，并在世界政府与伊姆相关的后期谜团中占据关键位置。图谱中，寇布拉连接薇薇、阿拉巴斯坦王国、伊姆与世界政府秘密，是从地方王权通往世界真相的重要桥梁。",
+  "avatar": "/avatars/cobra.webp"
+}

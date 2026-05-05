@@ -1,0 +1,28 @@
+{
+  "id": "enel",
+  "name": "艾尼路",
+  "nameEn": "Enel",
+  "aliases": [
+    "艾尼路",
+    "Enel",
+    "enel"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "响雷果实",
+    "type": "logia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "skypiea",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "空岛篇主要敌人，自称神的响雷果实能力者。",
+  "bio": "艾尼路（Enel）空岛篇主要敌人，自称神的响雷果实能力者。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与韦柏、甘·福尔、蒙布朗·诺兰度、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/enel.webp"
+}

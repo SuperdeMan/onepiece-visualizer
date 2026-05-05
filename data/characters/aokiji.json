@@ -1,0 +1,29 @@
+{
+  "id": "aokiji",
+  "name": "库赞 (青雉)",
+  "nameEn": "Kuzan",
+  "aliases": [
+    "库赞 (青雉)",
+    "Aokiji",
+    "aokiji",
+    "Kuzan"
+  ],
+  "factions": [
+    "faction-10"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "冰冻果实",
+    "type": "logia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "enies-lobby",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 10,
+  "description": "前海军大将，现隶属黑胡子海贼团。",
+  "bio": "库赞，又称青雉，曾是海军大将，后来离开海军并与黑胡子海贼团产生关联。他与赤犬的理念冲突直接体现海军内部正义观的分裂，也与卡普、斯摩格、黄猿等海军人物存在复杂联系。图谱中，青雉既属于旧海军秩序，又游离于新世界暗流之间，是立场最耐人寻味的强者之一。",
+  "avatar": "/avatars/aokiji.webp"
+}

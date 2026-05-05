@@ -1,0 +1,25 @@
+{
+  "id": "nami",
+  "name": "娜美",
+  "nameEn": "Nami",
+  "aliases": [
+    "娜美",
+    "小贼猫",
+    "Nami",
+    "nami"
+  ],
+  "factions": [
+    "faction-01"
+  ],
+  "bounty": 366000000,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "草帽海贼团航海士，梦想是画出全世界的航海图。",
+  "bio": "娜美（Nami）草帽海贼团航海士，梦想是画出全世界的航海图。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、阿龙、羅羅亞·索隆、騙人布等形成同船、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/nami.webp"
+}

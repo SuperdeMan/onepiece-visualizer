@@ -1,0 +1,28 @@
+{
+  "id": "yamato",
+  "name": "大和",
+  "nameEn": "Yamato",
+  "aliases": [
+    "大和",
+    "Yamato",
+    "yamato"
+  ],
+  "factions": [
+    "faction-14"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "犬犬果实·幻兽种·大口真神形态",
+    "type": "zoan-mythical",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "凯多之女，自称光月御田。",
+  "bio": "大和（Yamato）凯多之女，自称光月御田。罗格镇/东海篇是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与凯多、波特卡斯·D·艾斯、蒙其·D·魯夫、玉儿等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/yamato.webp"
+}

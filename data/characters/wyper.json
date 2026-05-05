@@ -1,0 +1,24 @@
+{
+  "id": "wyper",
+  "name": "韦柏",
+  "nameEn": "Wyper",
+  "aliases": [
+    "韦柏",
+    "Wyper",
+    "wyper"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "skypiea",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "香迪亚战士，继承祖先夺回故土的意志。",
+  "bio": "韦柏（Wyper）香迪亚战士，继承祖先夺回故土的意志。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与艾尼路、甘·福尔、蒙布朗·诺兰度、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/wyper.webp"
+}

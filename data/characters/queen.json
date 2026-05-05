@@ -1,0 +1,28 @@
+{
+  "id": "queen",
+  "name": "奎因",
+  "nameEn": "Queen",
+  "aliases": [
+    "奎因",
+    "Queen",
+    "queen"
+  ],
+  "factions": [
+    "faction-11"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "龙龙果实·古代种·腕龙形态",
+    "type": "zoan-ancient",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "百兽海贼团大看板之一，疫灾奎因。",
+  "bio": "奎因（Queen）百兽海贼团大看板之一，疫灾奎因。和之国是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、烬、杰克、X·德雷克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/queen.webp"
+}

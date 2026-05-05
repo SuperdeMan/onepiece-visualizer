@@ -1,0 +1,29 @@
+{
+  "id": "whitebeard",
+  "name": "爱德华·纽盖特",
+  "nameEn": "Edward Newgate",
+  "aliases": [
+    "爱德华·纽盖特",
+    "Whitebeard",
+    "whitebeard",
+    "Edward Newgate"
+  ],
+  "factions": [
+    "faction-03"
+  ],
+  "bounty": 5046000000,
+  "fruit": {
+    "name": "震震果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "skypiea",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 10,
+  "description": "白胡子海贼团船长，前四皇，“世界最强男”。",
+  "bio": "爱德华·纽盖特（Whitebeard）白胡子海贼团船长，前四皇，“世界最强男”。罗格镇/东海篇是其图谱登场切片，所属线索集中在白胡子海贼团，未记录恶魔果实能力。在关系网络中，与哥尔·D·罗杰、波特卡斯·D·艾斯、马尔科、乔兹等形成对手、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/whitebeard.webp"
+}

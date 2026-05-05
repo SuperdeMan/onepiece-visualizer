@@ -1,0 +1,29 @@
+{
+  "id": "bigmom",
+  "name": "夏洛特·玲玲",
+  "nameEn": "Charlotte Linlin",
+  "aliases": [
+    "夏洛特·玲玲",
+    "Bigmom",
+    "bigmom",
+    "Charlotte Linlin"
+  ],
+  "factions": [
+    "faction-12"
+  ],
+  "bounty": 4388000000,
+  "fruit": {
+    "name": "魂魂果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "fishman-island",
+  "lastArc": null,
+  "status": "unknown",
+  "importance": 10,
+  "description": "大妈海贼团船长，前四皇，“BIG MOM”。",
+  "bio": "夏洛特·玲玲，又称BIG MOM，是前四皇之一，也是夏洛特家族和大妈海贼团的中心。她与卡塔库栗、布琳、克力架、大福等子女构成庞大家族网络，并与路飞、凯多等人发生重大冲突或同盟。图谱中，她代表以血缘、婚姻和恐惧维系的新世界皇帝势力。",
+  "avatar": "/avatars/bigmom.webp"
+}

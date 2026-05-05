@@ -1,0 +1,25 @@
+{
+  "id": "don-krieg",
+  "name": "克利克",
+  "nameEn": "Krieg",
+  "aliases": [
+    "克利克",
+    "Don Krieg",
+    "don-krieg",
+    "Krieg"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": 17000000,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "东海克利克海贼舰队首领，以武器和数量压制敌人。",
+  "bio": "克利克（Don Krieg）东海克利克海贼舰队首领，以武器和数量压制敌人。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、亚尔丽塔、克洛、阿龙等形成敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/don-krieg.webp"
+}

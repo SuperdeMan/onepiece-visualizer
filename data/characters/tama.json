@@ -1,0 +1,29 @@
+{
+  "id": "tama",
+  "name": "玉儿",
+  "nameEn": "Kurozumi Tama",
+  "aliases": [
+    "玉儿",
+    "Tama",
+    "tama",
+    "Kurozumi Tama"
+  ],
+  "factions": [
+    "faction-14"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "团子果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "和之国少女，团子能力在讨伐百兽中发挥关键作用。",
+  "bio": "玉儿（Tama）和之国少女，团子能力在讨伐百兽中发挥关键作用。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、波特卡斯·D·艾斯、大和、光月桃之助等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/tama.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "kalgara",
+  "name": "卡尔葛拉",
+  "nameEn": "Kalgara",
+  "aliases": [
+    "卡尔葛拉",
+    "Kalgara",
+    "kalgara"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "skypiea",
+  "lastArc": null,
+  "status": "dead",
+  "importance": 5,
+  "description": "香迪亚大战士，与诺兰度结下跨时代友情。",
+  "bio": "卡尔葛拉（Kalgara）香迪亚大战士，与诺兰度结下跨时代友情。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与艾尼路、韦柏、甘·福尔、蒙布朗·诺兰度等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/kalgara.webp"
+}

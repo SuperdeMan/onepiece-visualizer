@@ -1,0 +1,28 @@
+{
+  "id": "senor-pink",
+  "name": "赛尼奥尔·皮克",
+  "nameEn": "Senor Pink",
+  "aliases": [
+    "赛尼奥尔·皮克",
+    "Senor Pink",
+    "senor-pink"
+  ],
+  "factions": [
+    "faction-20"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "游游果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "唐吉诃德家族干部，与弗兰奇激战。",
+  "bio": "赛尼奥尔·皮克（Senor Pink）唐吉诃德家族干部，与弗兰奇激战。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、莫奈、砂糖等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/senor-pink.webp"
+}

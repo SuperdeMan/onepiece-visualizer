@@ -1,0 +1,24 @@
+{
+  "id": "kuro",
+  "name": "克洛",
+  "nameEn": "Kuro",
+  "aliases": [
+    "克洛",
+    "Kuro",
+    "kuro"
+  ],
+  "factions": [
+    "faction-15"
+  ],
+  "bounty": 16000000,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 5,
+  "description": "黑猫海贼团前船长，以管家身份潜伏在西罗布村。",
+  "bio": "克洛（Kuro）黑猫海贼团前船长，以管家身份潜伏在西罗布村。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、亚尔丽塔、克利克、阿龙等形成敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/kuro.webp"
+}

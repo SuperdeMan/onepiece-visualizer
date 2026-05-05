@@ -1,0 +1,28 @@
+{
+  "id": "king",
+  "name": "烬",
+  "nameEn": "King",
+  "aliases": [
+    "烬",
+    "King",
+    "king"
+  ],
+  "factions": [
+    "faction-11"
+  ],
+  "bounty": 1390000000,
+  "fruit": {
+    "name": "龙龙果实·古代种·无齿翼龙形态",
+    "type": "zoan-ancient",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "百兽海贼团大看板之首，“炎灾”烬。",
+  "bio": "烬（King）百兽海贼团大看板之首，“炎灾”烬。罗格镇/东海篇是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、奎因、杰克、X·德雷克等形成同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/king.webp"
+}

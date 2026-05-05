@@ -1,0 +1,24 @@
+{
+  "id": "tashigi",
+  "name": "达斯琪",
+  "nameEn": "Tashigi",
+  "aliases": [
+    "达斯琪",
+    "Tashigi",
+    "tashigi"
+  ],
+  "factions": [
+    "faction-02"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "海军剑士，长期与斯摩格共同行动。",
+  "bio": "达斯琪（Tashigi）海军剑士，长期与斯摩格共同行动。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与羅羅亞·索隆、萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)等形成对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
+  "avatar": "/avatars/tashigi.webp"
+}

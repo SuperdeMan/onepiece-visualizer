@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build",
+    "dev": "vite --port=3000 --host=127.0.0.1",
+    "build": "npm run check:index && vite build",
     "preview": "vite preview",
-    "clean": "rimraf dist",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
     "lint": "tsc --noEmit",
     "validate": "tsx scripts/validate-data.ts",
     "build:data": "tsx scripts/build-data.ts",
@@ -21,30 +21,31 @@
     "new:character": "tsx scripts/character-scaffold.ts",
     "add:relation": "tsx scripts/relation-editor.ts",
     "check:budget": "tsx scripts/build-budget.ts",
-    "seed:missing-data": "tsx scripts/seed-missing-data.ts"
+    "seed:missing-data": "tsx scripts/seed-missing-data.ts",
+    "test": "tsx --test scripts/*.test.ts",
+    "check:index": "tsx scripts/build-data.ts --check",
+    "check": "npm run lint && npm run validate && npm test && npm run build && npm run check:budget"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.30.1",
-    "@tailwindcss/vite": "^4.1.14",
-    "@vitejs/plugin-react": "^5.0.4",
-    "clsx": "^2.1.1",
     "d3": "^7.9.0",
     "lucide-react": "^0.546.0",
-    "motion": "^12.23.24",
-    "react": "^19.0.1",
-    "react-dom": "^19.0.1",
-    "tailwind-merge": "^3.5.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.0",
     "@types/d3": "^7.4.3",
-    "@types/node": "^22.14.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "autoprefixer": "^10.4.21",
-    "rimraf": "^6.0.1",
-    "tailwindcss": "^4.1.14",
+    "@types/node": "^22.19.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.3.5",
     "tsx": "^4.21.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.3"
+    "typescript": "~6.0.0",
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
   }
 }

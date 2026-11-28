@@ -1,325 +1,123 @@
+import { forwardRef, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from 'react';
 import * as d3 from 'd3';
-import { useEffect, useRef, useState } from 'react';
-import { CharacterNode, FACTION_COLORS, RelationshipLink } from '../data';
-import { getGraphPerformanceProfile } from '../lib/graphPerformance';
+import type { Character, Relation } from '../lib/schema';
+import { FACTION_COLORS } from '../data';
+import { relationshipStyles } from '../lib/atlas';
 
-interface D3Node extends CharacterNode, d3.SimulationNodeDatum {
-  x?: number;
-  y?: number;
-  fx?: number | null;
-  fy?: number | null;
+interface Point extends d3.SimulationNodeDatum { id: string; faction: string; size: number; x: number; y: number; }
+interface Edge extends d3.SimulationLinkDatum<Point> { source: Point; target: Point; curve: number; }
+export interface GraphCamera { fit(): void; zoom(factor: number): void; focus(id: string): void; }
+interface Props { nodes: Character[]; links: Relation[]; selected: string | null; historical: boolean; onSelect(id: string): void; }
+const factionNames = Object.keys(FACTION_COLORS);
+function anchor(faction: string) {
+  const i = factionNames.indexOf(faction);
+  if (i < 1) return [0, 0];
+  const angle = i * 2.39996, distance = 110 + 49 * Math.sqrt(i);
+  return [Math.cos(angle) * distance * 1.4, Math.sin(angle) * distance];
 }
+function seed(id: string) { return Array.from(id).reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 17); }
+function radius(n: Character) { return 6 + n.importance * 1.65; }
 
-interface D3Link extends d3.SimulationLinkDatum<D3Node> {
-  source: string | D3Node;
-  target: string | D3Node;
-  label: string;
-  type: RelationshipLink['type'];
-}
+const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph({nodes, links, selected, historical, onSelect}, ref) {
+  const svg = useRef<SVGSVGElement>(null), layer = useRef<SVGGElement>(null);
+  const points = useRef(new Map<string, Point>()), live = useRef<Point[]>([]);
+  const simulation = useRef<d3.Simulation<Point, Edge> | null>(null);
+  const zoom = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
+  const camera = useRef(d3.zoomIdentity), size = useRef({w: 0,h: 0});
+  const didFit = useRef(false), detailLevel = useRef(false);
+  const [portraits, setPortraits] = useState<Set<string>>(new Set());
+  const [hover, setHover] = useState<string | null>(null);
+  const focused = selected ?? hover;
+  const neighbours = new Set<string>(focused ? [focused] : []);
+  if (focused) for (const e of links) { if (e.source===focused) neighbours.add(e.target); if(e.target===focused) neighbours.add(e.source); }
+  const renderState = useRef({ nodes, selected });
+  useLayoutEffect(() => { renderState.current = {nodes, selected}; }, [nodes,selected]);
 
-interface NetworkGraphProps {
-  nodes: CharacterNode[];
-  links: RelationshipLink[];
-  onNodeClick: (node: CharacterNode | null) => void;
-}
+  function refreshPortraits() {
+    const {w,h}=size.current, t=camera.current;
+    const priority = [...renderState.current.nodes].sort((a,b)=>b.importance-a.importance || a.id.localeCompare(b.id));
+    const eligible = priority.filter(n=>{const p=points.current.get(n.id); if(!p)return false;
+      const x=t.applyX(p.x), y=t.applyY(p.y);return x>=-30&&x<=w+30&&y>=-30&&y<=h+30;});
+    const limit = live.current.length<=55 || t.k>=1.35 ? 150 : (w<600?18:36);
+    const next = new Set(eligible.slice(0,limit).map(n=>n.id));
+    if(renderState.current.selected) next.add(renderState.current.selected);
+    const rich = t.k >= 1.35;
+    const levelChanged = rich !== detailLevel.current; detailLevel.current = rich;
+    setPortraits(old=>!levelChanged && old.size===next.size && [...next].every(id=>old.has(id)) ? old : next);
+  }
+  function transform(t: d3.ZoomTransform) {
+    if (svg.current && zoom.current) d3.select(svg.current).call(zoom.current.transform,t);
+  }
+  function fit() {
+    const {w,h}=size.current, list=live.current;
+    if(!list.length || !w || !h) return;
+    const left=d3.min(list,p=>p.x-p.size)!,right=d3.max(list,p=>p.x+p.size)!;
+    const top=d3.min(list,p=>p.y-p.size)!,bottom=d3.max(list,p=>p.y+p.size)!;
+    const k=Math.max(.18,Math.min(1.55,(w-45)/Math.max(right-left,1),(h-90)/Math.max(bottom-top,1)));
+    transform(d3.zoomIdentity.translate(w/2,h/2+8).scale(k).translate(-(left+right)/2,-(top+bottom)/2));
+  }
+  useImperativeHandle(ref,()=>({fit,zoom(factor){ if(svg.current && zoom.current) d3.select(svg.current).call(zoom.current.scaleBy,factor); },
+    focus(id){ const p=points.current.get(id),{w,h}=size.current;if(p)transform(d3.zoomIdentity.translate(w/2,h/2).scale(Math.max(1.25,camera.current.k)).translate(-p.x,-p.y)); }
+  }));
 
-const LINK_COLORS: Record<RelationshipLink['type'], string> = {
-  crew: '#3b82f6',
-  family: '#a855f7',
-  ally: '#22c55e',
-  enemy: '#ef4444',
-  rival: '#f59e0b',
-  mentor: '#06b6d4',
-  lover: '#ec4899',
-  compatriot: '#9ca3af',
-};
+  useLayoutEffect(()=>{
+    const el=svg.current!;
+    const behavior=d3.zoom<SVGSVGElement,unknown>().scaleExtent([.15,4]).on('zoom',event=>{
+      camera.current=event.transform;layer.current?.setAttribute('transform',event.transform.toString());
+    }).on('end',refreshPortraits);
+    zoom.current=behavior;d3.select(el).call(behavior).on('dblclick.zoom',null);
+    const resize=()=>{const prev=size.current;const w=el.clientWidth,h=el.clientHeight;size.current={w,h};
+      if(!prev.w){fit();}else if(w && h){const t=camera.current;transform(d3.zoomIdentity.translate(t.x+(w-prev.w)/2,t.y+(h-prev.h)/2).scale(t.k));} };
+    resize();const observer=new ResizeObserver(resize);observer.observe(el);
+    return ()=>{observer.disconnect();d3.select(el).on('.zoom',null);zoom.current=null;};
+  },[]);
 
-function getNodeColor(node: CharacterNode) {
-  const currentFaction = node.factions[node.factions.length - 1];
-  return FACTION_COLORS[currentFaction] ?? '#9ca3af';
-}
-
-export default function NetworkGraph({ nodes: graphNodes, links: graphLinks, onNodeClick }: NetworkGraphProps) {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const svgRef = useRef<SVGSVGElement>(null);
-  const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
-
-  useEffect(() => {
-    const observeWidth = () => {
-      if (containerRef.current) {
-        const nextDimensions = {
-          width: containerRef.current.clientWidth,
-          height: containerRef.current.clientHeight,
-        };
-
-        setDimensions((currentDimensions) => {
-          if (
-            currentDimensions.width === nextDimensions.width &&
-            currentDimensions.height === nextDimensions.height
-          ) {
-            return currentDimensions;
-          }
-
-          return nextDimensions;
-        });
-      }
-    };
-
-    observeWidth();
-
-    const resizeObserver = new ResizeObserver(observeWidth);
-    if (containerRef.current) {
-      resizeObserver.observe(containerRef.current);
-    }
-
-    return () => resizeObserver.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (dimensions.width === 0 || dimensions.height === 0 || !svgRef.current) return;
-
-    const svg = d3.select(svgRef.current);
-    svg.selectAll('*').remove();
-
-    const width = dimensions.width;
-    const height = dimensions.height;
-    const nodes: D3Node[] = graphNodes.map((node) => ({ ...node }));
-    const links: D3Link[] = graphLinks.map((link) => ({ ...link }));
-    const g = svg.append('g');
-    const defs = svg.append('defs');
-    const performanceProfile = getGraphPerformanceProfile({
-      nodeCount: nodes.length,
-      linkCount: links.length,
+  useLayoutEffect(()=>{
+    const el=svg.current!, cache=points.current;
+    const list=nodes.map(n=>{
+      const faction=n.factions.at(-1)??'', [x,y]=anchor(faction);
+      let p=cache.get(n.id);
+      if(!p){const angle=seed(n.id)*.01;p={id:n.id,faction,size:radius(n),x:x+Math.cos(angle)*65,y:y+Math.sin(angle)*65};cache.set(n.id,p);}
+      p.faction=faction;p.size=radius(n);return p;
     });
-
-    if (performanceProfile.enableNodeShadow) {
-      const filter = defs.append('filter')
-        .attr('id', 'drop-shadow')
-        .attr('height', '150%')
-        .attr('width', '150%');
-
-      filter.append('feDropShadow')
-        .attr('dx', '0')
-        .attr('dy', '4')
-        .attr('stdDeviation', '4')
-        .attr('flood-opacity', '0.3')
-        .attr('flood-color', '#000');
-    }
-
-    if (nodes.length === 0) return;
-
-    const simulation = d3.forceSimulation(nodes)
-      .stop()
-      .alphaDecay(performanceProfile.alphaDecay)
-      .velocityDecay(performanceProfile.velocityDecay)
-      .force('link', d3.forceLink<D3Node, D3Link>(links).id((node) => node.id).distance(performanceProfile.linkDistance))
-      .force('charge', d3.forceManyBody().strength(performanceProfile.chargeStrength).distanceMax(performanceProfile.chargeDistanceMax))
-      .force('center', d3.forceCenter(width / 2, height / 2))
-      .force('collide', d3.forceCollide<D3Node>().radius((node) => node.importance * 3 + 20));
-
-    const link = g.append('g')
-      .attr('class', 'links')
-      .selectAll('line')
-      .data(links)
-      .enter().append('line')
-      .attr('stroke-width', 1)
-      .attr('stroke', (link) => LINK_COLORS[link.type])
-      .attr('stroke-opacity', 0.4);
-
-    const linkLabel = performanceProfile.showLinkLabels
-      ? g.append('g')
-        .selectAll('text')
-        .data(links)
-        .enter().append('text')
-        .attr('class', 'link-label')
-        .attr('fill', '#64748b')
-        .attr('font-size', '10px')
-        .attr('font-weight', 'bold')
-        .style('text-transform', 'uppercase')
-        .attr('letter-spacing', '0.05em')
-        .attr('text-anchor', 'middle')
-        .attr('dy', -5)
-        .text((link) => link.label)
-        .style('pointer-events', 'none')
-        .style('opacity', 0.6)
-      : null;
-
-    const node = g.append('g')
-      .attr('class', 'nodes')
-      .selectAll<SVGGElement, D3Node>('g')
-      .data(nodes)
-      .enter().append('g')
-      .style('cursor', 'pointer')
-      .call(d3.drag<SVGGElement, D3Node>()
-        .on('start', dragstarted)
-        .on('drag', dragged)
-        .on('end', dragended));
-
-    const linkedByIndex: Record<string, boolean> = {};
-    links.forEach((link) => {
-      const source = link.source as D3Node;
-      const target = link.target as D3Node;
-      linkedByIndex[`${source.id},${target.id}`] = true;
-      linkedByIndex[`${target.id},${source.id}`] = true;
-    });
-
-    function isConnected(a: D3Node, b: D3Node) {
-      return a.id === b.id || linkedByIndex[`${a.id},${b.id}`];
-    }
-
-    node.append('circle')
-      .attr('r', (node) => node.importance * 3 + 8)
-      .attr('fill', 'transparent')
-      .attr('stroke', (node) => getNodeColor(node))
-      .attr('stroke-width', 2)
-      .style('filter', performanceProfile.enableNodeShadow ? 'url(#drop-shadow)' : 'none')
-      .on('mouseover', function (_event, hovered) {
-        d3.select(this)
-          .transition()
-          .duration(200)
-          .attr('r', hovered.importance * 3 + 12)
-          .attr('stroke-width', 4)
-          .attr('stroke', '#ffffff');
-
-        link.style('stroke-opacity', (candidate) => (candidate.source === hovered || candidate.target === hovered) ? 1 : 0.05)
-          .style('stroke-width', (candidate) => (candidate.source === hovered || candidate.target === hovered) ? 2 : 1);
-        linkLabel?.style('opacity', (candidate) => (candidate.source === hovered || candidate.target === hovered) ? 1 : 0);
-        node.style('opacity', (candidate) => isConnected(hovered, candidate) ? 1 : 0.2);
-      })
-      .on('mouseout', function (_event, hovered) {
-        d3.select(this)
-          .transition()
-          .duration(200)
-          .attr('r', hovered.importance * 3 + 8)
-          .attr('stroke-width', 2)
-          .attr('stroke', getNodeColor(hovered));
-
-        link.style('stroke-opacity', 0.4).style('stroke-width', 1);
-        linkLabel?.style('opacity', 0.6);
-        node.style('opacity', 1);
-      })
-      .on('click', (event, clicked) => {
-        event.stopPropagation();
-        onNodeClick(clicked);
-      });
-
-    node.append('clipPath')
-      .attr('id', (node) => `clip-${node.id}`)
-      .append('circle')
-      .attr('r', (node) => node.importance * 3 + 4);
-
-    node.append('circle')
-      .attr('r', (node) => node.importance * 3 + 4)
-      .attr('fill', '#0f172a')
-      .attr('stroke', 'none');
-
-    node.append('image')
-      .attr('xlink:href', (node) => node.avatar)
-      .attr('x', (node) => -(node.importance * 3 + 4))
-      .attr('y', (node) => -(node.importance * 3 + 4))
-      .attr('width', (node) => (node.importance * 3 + 4) * 2)
-      .attr('height', (node) => (node.importance * 3 + 4) * 2)
-      .attr('clip-path', (node) => `url(#clip-${node.id})`)
-      .attr('preserveAspectRatio', 'xMidYMin slice')
-      .attr('opacity', 0.9);
-
-    node.append('circle')
-      .attr('r', (node) => node.importance * 3 + 4)
-      .attr('fill', (node) => getNodeColor(node))
-      .attr('opacity', 0.25)
-      .style('mix-blend-mode', 'overlay')
-      .attr('stroke', 'none');
-
-    node.append('text')
-      .text((node) => node.name)
-      .attr('x', 0)
-      .attr('y', (node) => node.importance * 3 + 24)
-      .attr('text-anchor', 'middle')
-      .attr('fill', '#cbd5e1')
-      .attr('font-size', (node) => `${Math.max(9, node.importance * 1.1)}px`)
-      .attr('font-weight', 'bold')
-      .style('text-transform', 'uppercase')
-      .attr('letter-spacing', '0.05em')
-      .style('text-shadow', '0px 2px 4px rgba(0,0,0,0.8), 0 0 10px rgba(0,0,0,0.5)');
-
-    let animationFrame: number | null = null;
-
-    const updatePositions = () => {
-      animationFrame = null;
-
-      link
-        .attr('x1', (link) => (link.source as D3Node).x ?? 0)
-        .attr('y1', (link) => (link.source as D3Node).y ?? 0)
-        .attr('x2', (link) => (link.target as D3Node).x ?? 0)
-        .attr('y2', (link) => (link.target as D3Node).y ?? 0);
-
-      linkLabel
-        ?.attr('x', (link) => (((link.source as D3Node).x ?? 0) + ((link.target as D3Node).x ?? 0)) / 2)
-        .attr('y', (link) => (((link.source as D3Node).y ?? 0) + ((link.target as D3Node).y ?? 0)) / 2);
-
-      node.attr('transform', (node) => `translate(${node.x},${node.y})`);
-    };
-
-    simulation.on('tick', () => {
-      if (animationFrame !== null) return;
-      animationFrame = requestAnimationFrame(updatePositions);
-    });
-
-    if (performanceProfile.preTickCount > 0) {
-      simulation.tick(performanceProfile.preTickCount);
-      updatePositions();
-    } else {
-      simulation.restart();
-    }
-
-    const zoom = d3.zoom<SVGSVGElement, unknown>()
-      .scaleExtent([0.1, 4])
-      .on('zoom', (event) => {
-        g.attr('transform', event.transform);
-      });
-
-    svg.call(zoom);
-    svg.call(zoom.translateTo, width / 2, height / 2);
-    svg.on('click', () => onNodeClick(null));
-
-    function dragstarted(event: d3.D3DragEvent<SVGGElement, D3Node, D3Node>, draggedNode: D3Node) {
-      if (!event.active) simulation.alphaTarget(0.3).restart();
-      draggedNode.fx = draggedNode.x;
-      draggedNode.fy = draggedNode.y;
-    }
-
-    function dragged(event: d3.D3DragEvent<SVGGElement, D3Node, D3Node>, draggedNode: D3Node) {
-      draggedNode.fx = event.x;
-      draggedNode.fy = event.y;
-    }
-
-    function dragended(event: d3.D3DragEvent<SVGGElement, D3Node, D3Node>, draggedNode: D3Node) {
-      if (!event.active) simulation.alphaTarget(0);
-      draggedNode.fx = null;
-      draggedNode.fy = null;
-    }
-
-    return () => {
-      if (animationFrame !== null) {
-        cancelAnimationFrame(animationFrame);
-      }
-      simulation.stop();
-    };
-  }, [dimensions, graphLinks, graphNodes, onNodeClick]);
-
-  return (
-    <div ref={containerRef} className="absolute inset-0 z-0 h-full w-full cursor-grab overflow-hidden bg-transparent text-slate-200 active:cursor-grabbing">
-      <svg ref={svgRef} className="h-full w-full" />
-      {graphNodes.length === 0 && (
-        <div className="absolute left-1/2 top-1/2 w-[min(22rem,calc(100vw-2rem))] -translate-x-1/2 -translate-y-1/2 border border-white/10 bg-neutral-950/90 p-5 text-center text-sm text-slate-400 backdrop-blur-md">
-          <span className="mb-2 block text-xs font-bold uppercase tracking-widest text-slate-200">No matches</span>
-          Adjust the current filters to bring nodes back into view.
-        </div>
-      )}
-      <div className="pointer-events-none absolute bottom-20 right-5 border border-white/10 bg-neutral-950/70 p-3 font-mono text-[10px] uppercase tracking-wider text-slate-500 backdrop-blur-md">
-        <span className="mb-1 block font-sans text-xs font-bold text-slate-300">Graph controls</span>
-        Drag nodes // wheel zoom // click node for details
-      </div>
-    </div>
-  );
-}
+    live.current=list;
+    const pairs=new Map<string,number>();
+    const edges: Edge[]=links.map(e=>{const key=[e.source,e.target].sort().join('|'), i=pairs.get(key)??0;pairs.set(key,i+1);return {source:cache.get(e.source)!,target:cache.get(e.target)!,curve:i%2===1?18*Math.ceil(i/2):-18*Math.ceil(i/2)};});
+    const nodeEls=Array.from(el.querySelectorAll<SVGGElement>('[data-node-id]'));
+    const edgeEls=Array.from(el.querySelectorAll<SVGPathElement>('.graph-link'));
+    const draw=()=>{list.forEach((p,i)=>nodeEls[i]?.setAttribute('transform','translate('+p.x+','+p.y+')'));
+      edges.forEach((edge,i)=>{const a=edge.source,b=edge.target;let path='M'+a.x+','+a.y;
+        if(edge.curve){const dx=b.x-a.x,dy=b.y-a.y,dist=Math.hypot(dx,dy)||1;path+=' Q'+((a.x+b.x)/2-edge.curve*dy/dist)+','+((a.y+b.y)/2+edge.curve*dx/dist)+' '+b.x+','+b.y;}
+        else path+=' L'+b.x+','+b.y;edgeEls[i]?.setAttribute('d',path);});};
+    if(!simulation.current) simulation.current=d3.forceSimulation<Point,Edge>().stop();
+    const sim=simulation.current;sim.stop().force('link',null).nodes(list).alphaDecay(.12).velocityDecay(.53)
+      .force('link',d3.forceLink<Point,Edge>(edges).distance(96).strength(.065))
+      .force('charge',d3.forceManyBody<Point>().strength(-150).distanceMax(220))
+      .force('x',d3.forceX<Point>(p=>anchor(p.faction)[0]).strength(.10))
+      .force('y',d3.forceY<Point>(p=>anchor(p.faction)[1]).strength(.10))
+      .force('collision',d3.forceCollide<Point>(p=>p.size+8).iterations(2));
+    sim.alpha(didFit.current ? .18 : 1).tick(didFit.current?5:38);draw();
+    if(!didFit.current&&list.length){fit();didFit.current=true;}
+    refreshPortraits();
+    const drag=d3.drag<SVGGElement,unknown>().container(()=>layer.current!).on('start',function(){const p=cache.get(this.dataset.nodeId!)!;p.fx=p.x;p.fy=p.y;sim.alphaTarget(.12).restart();})
+      .on('drag',function(event){const p=cache.get(this.dataset.nodeId!)!;p.fx=event.x;p.fy=event.y;})
+      .on('end',function(){const p=cache.get(this.dataset.nodeId!)!;p.fx=null;p.fy=null;sim.alphaTarget(0);});
+    d3.selectAll(nodeEls).call(drag);
+    sim.on('tick',draw).on('end',refreshPortraits).restart();
+    return ()=>{sim.stop();d3.selectAll(nodeEls).on('.drag',null);};
+  },[nodes,links]);
+  useEffect(()=>{refreshPortraits();},[selected]);
+  return <svg ref={svg} className="network" aria-label="可缩放的人物关系海图">
+    <defs><clipPath id="portrait-mask" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>
+    <g ref={layer}><g fill="none" aria-hidden="true">{links.map(e=><path className="graph-link" key={[e.source,e.target,e.type].join(':')} stroke={relationshipStyles[e.type].color} strokeWidth={focused&&(e.source===focused||e.target===focused)?2.4:1.15} opacity={focused?(e.source===focused||e.target===focused ? .86 : .07):.28}/>)}</g>
+    <g>{nodes.map((n,index)=>{const r=radius(n), active=n.id===focused, near=neighbours.has(n.id),color=FACTION_COLORS[n.factions.at(-1)??'']??'#9baeb3';
+      const label=active||near||nodes.length<=32||(portraits.has(n.id)&&(n.importance>=9||detailLevel.current));
+      return <g key={n.id} data-node-id={n.id} className="graph-node" role="button" tabIndex={n.id===(selected??nodes[0]?.id)?0:-1} aria-label={'查看'+n.name} opacity={focused && !near ? .42 : 1}
+        onMouseEnter={()=>setHover(n.id)} onMouseLeave={()=>setHover(null)} onClick={e=>{if(!e.defaultPrevented){e.stopPropagation();onSelect(n.id);}}}
+        onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();onSelect(n.id);}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const next=(index+(e.key==='ArrowRight'?1:-1)+nodes.length)%nodes.length;svg.current?.querySelector<SVGGElement>('[data-node-id="'+nodes[next].id+'"]')?.focus();}}}>
+        <title>{n.name}</title><circle r={r+4} fill="transparent"/><circle r={r} fill="#233d49" stroke={active?'#f3c77d':color} strokeWidth={active?3:1.7}/>
+        {!historical&&portraits.has(n.id)?<image href={n.avatar} x={2-r} y={2-r} width={r*2-4} height={r*2-4} clipPath="url(#portrait-mask)" preserveAspectRatio="xMidYMin slice"/>:<circle r={Math.max(3,r*.47)} fill={color} opacity=".82"/>}
+        {label&&<text className="node-label" y={r+13} textAnchor="middle">{n.name.split('·').at(-1)}</text>}
+      </g>;})}</g></g></svg>;
+});
+export default NetworkGraph;

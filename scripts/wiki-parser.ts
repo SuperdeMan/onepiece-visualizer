@@ -207,11 +207,11 @@ function parseHaki(value: string | null): HakiType[] {
   return haki;
 }
 
-function parseFirstArc(value: string | null): string {
-  if (!value) return 'romance-dawn';
+function parseFirstArc(value: string | null): string | undefined {
+  if (!value) return undefined;
   const chapter = value.match(/(?:第\s*)?(\d+)\s*话|Chapter\s*(\d+)/i);
   const number = chapter ? Number(chapter[1] ?? chapter[2]) : NaN;
-  return Number.isFinite(number) ? chapterToArcId(number) : 'romance-dawn';
+  return Number.isFinite(number) && number > 0 ? chapterToArcId(number) : undefined;
 }
 
 function parseStatus(value: string | null): Character['status'] {

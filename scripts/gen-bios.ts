@@ -1,53 +1,46 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createCodexClient, generateCharacterBio } from '../src/lib/Codex';
-import { getCharacterRelations } from '../src/lib/characterRelations';
-import { loadProjectData } from './data-pipeline';
-import { readFetchCliOptions } from './cli-options';
-import { writeDataIndex } from './data-pipeline';
-import { loadEnvLocal } from './env-file';
-
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CHARACTERS_DIR = path.join(ROOT, 'data', 'characters');
-
-function parseForceFlag(argv: string[]) {
-  return argv.includes('--force');
+import { biographyHash, createClient, generate, makeRequest, MODEL, narrativeKey, type GenerationKind } from '../src/lib/Codex';
+import { parseEnvFile } from './env-file';
+import { loadProjectData, writeDataIndex } from './data-pipeline';
+const root=fileURLToPath(new URL('..',import.meta.url));
+const arg=(key:string)=>process.argv.find(x=>x.startsWith('--'+key+'='))?.slice(key.length+3);
+const kind=(arg('kind')??'bio') as GenerationKind;
+if(!['bio','relation','compare'].includes(kind))throw Error('支持 bio、relation、compare');
+const data=await loadProjectData();
+const ids=(arg('ids')??'').split(',').map(s=>s.trim()).filter(Boolean);
+const force=process.argv.includes('--force');
+const limit=Number(arg('limit')??1),offset=Number(arg('offset')??0);
+if(!Number.isSafeInteger(limit)||limit<1||!Number.isSafeInteger(offset)||offset<0)throw Error('limit 和 offset 必须是有效的整数');
+const candidates=ids.length?ids:data.characters.filter(c=>!c.bio||c.bioCredit?.inputHash!==biographyHash(c)).map(c=>c.id).slice(offset,offset+limit);
+const jobs=kind==='bio'?candidates.map(id=>[id]):[ids];
+if(kind!=='bio'&&(ids.length!==2||ids[0]===ids[1]))throw Error('请用 --ids=人物一,人物二 指定不同的两位人物。');
+if(jobs.length>10&&!process.argv.includes('--confirm-cost'))throw Error('超过 10 次，请先核定成本并使用 --confirm-cost。');
+let apiKey=process.env.MINIMAX_API_KEY??'';
+const keyFile=arg('env-file')??path.join(root,'.env.local');
+const preview=process.argv.includes('--preview');
+for(const job of jobs){
+  const {request,hash}=makeRequest(data,kind,job);
+  const character=data.characters.find(c=>c.id===job[0])!;
+  const pairKey=kind==='bio'?'':narrativeKey(kind,job);
+  const previous=data.narratives?.[pairKey];
+  if(!force && (kind==='bio'?character.bio&&character.bioCredit?.kind==='minimax'&&character.bioCredit.inputHash===biographyHash(character):previous?.inputHash===hash)){console.log(job.join(' / ')+' · 已有缓存');continue;}
+  if(!apiKey){try{apiKey=parseEnvFile(await fs.readFile(keyFile,'utf8')).MINIMAX_API_KEY??'';}catch(error){if((error as NodeJS.ErrnoException).code!=='ENOENT')throw error;}}
+  const output=await generate(createClient(apiKey),request);
+  console.log(JSON.stringify({kind,ids:job,model:output.model,usage:output.usage,text:output.text}));
+  if(preview)continue;
+  if(kind==='bio'){
+    const file=path.join(root,'data/characters',character.id+'.json');
+    const current=JSON.parse(await fs.readFile(file,'utf8'));
+    if(biographyHash(current)!==biographyHash(character))throw Error('人物资料在生成期间发生变化，请重新生成。');
+    current.bio=output.text;current.bioCredit={kind:'minimax',model:MODEL,inputHash:biographyHash(current)};
+    await fs.writeFile(file,JSON.stringify(current,null,2)+'\n');
+  }else{
+    const file=path.join(root,'data/narratives.json');
+    const current=JSON.parse(await fs.readFile(file,'utf8'));
+    current[pairKey]={kind,ids:[...job].sort(),model:MODEL,inputHash:hash,text:output.text};
+    await fs.writeFile(file,JSON.stringify(current,null,2)+'\n');
+  }
 }
-
-async function writeCharacterBio(id: string, bio: string) {
-  const filePath = path.join(CHARACTERS_DIR, `${id}.json`);
-  const character = JSON.parse(await fs.readFile(filePath, 'utf8'));
-  character.bio = bio;
-  await fs.writeFile(filePath, `${JSON.stringify(character, null, 2)}\n`, 'utf8');
-}
-
-const options = readFetchCliOptions(process.argv);
-const force = parseForceFlag(process.argv);
-const limit = options.limit ?? 1;
-
-if (limit > 10 && !force) {
-  throw new Error('Refusing to generate more than 10 bios without --force. Confirm cost before bulk API usage.');
-}
-
-const data = await loadProjectData();
-const targets = data.characters
-  .filter((character) => character.bio === null)
-  .slice(options.offset, options.offset + limit);
-
-if (targets.length === 0) {
-  console.log('No empty bios found for the requested slice.');
-  process.exit(0);
-}
-
-await loadEnvLocal(ROOT);
-const client = createCodexClient();
-
-for (const character of targets) {
-  const relations = getCharacterRelations(character.id, data.characters, data.relations, 'all', data.arcs);
-  const bio = await generateCharacterBio(client, character, relations);
-  await writeCharacterBio(character.id, bio);
-  console.log(`Generated bio for ${character.id}`);
-}
-
-await writeDataIndex();
+if(!preview)await writeDataIndex();

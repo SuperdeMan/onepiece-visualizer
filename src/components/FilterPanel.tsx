@@ -1,159 +1,17 @@
-import { Coins, Filter, Search, Sparkles, X } from 'lucide-react';
-import { BountyFilter, FruitFilter, GraphFilters, hasActiveFilters } from '../lib/graphFilters';
-import TimelineScrubber from './TimelineScrubber';
-import type { Arc, Faction, RelationType } from '../data';
+import { X } from 'lucide-react';
+import type { Faction } from '../lib/schema';
+import { fruitNames, relationshipStyles } from '../lib/atlas';
+import { DEFAULT_GRAPH_FILTERS, type GraphFilters } from '../lib/graphFilters';
 
-interface FilterPanelProps {
-  filters: GraphFilters;
-  factions: Faction[];
-  arcs: Arc[];
-  visibleNodeCount: number;
-  totalNodeCount: number;
-  visibleLinkCount: number;
-  totalLinkCount: number;
-  onChange: (filters: GraphFilters) => void;
-  onReset: () => void;
-}
-
-const bountyOptions: Array<{ value: BountyFilter; label: string }> = [
-  { value: 'all', label: 'All bounties' },
-  { value: 'known', label: 'Known' },
-  { value: 'over-1b', label: '1B+' },
-  { value: 'under-100m', label: '<100M' },
-  { value: 'unknown', label: 'Unknown' },
-];
-
-const fruitOptions: Array<{ value: FruitFilter; label: string }> = [
-  { value: 'all', label: 'All fruits' },
-  { value: 'with-fruit', label: 'Fruit' },
-  { value: 'without-fruit', label: 'No fruit' },
-  { value: 'awakened', label: 'Awakened' },
-];
-const relationOptions: Array<{ value: RelationType | 'all'; label: string }> = [
-  { value: 'all', label: 'All relations' },
-  { value: 'crew', label: 'Crew' },
-  { value: 'family', label: 'Family' },
-  { value: 'ally', label: 'Ally' },
-  { value: 'enemy', label: 'Enemy' },
-  { value: 'rival', label: 'Rival' },
-  { value: 'mentor', label: 'Mentor' },
-  { value: 'lover', label: 'Lover' },
-  { value: 'compatriot', label: 'Compatriot' },
-];
-
-export default function FilterPanel({
-  filters,
-  factions,
-  arcs,
-  visibleNodeCount,
-  totalNodeCount,
-  visibleLinkCount,
-  totalLinkCount,
-  onChange,
-  onReset,
-}: FilterPanelProps) {
-  const active = hasActiveFilters(filters);
-
-  return (
-    <section className="absolute top-5 left-5 right-5 z-20 pointer-events-none">
-      <div className="pointer-events-auto border border-white/10 bg-slate-950/85 backdrop-blur-md shadow-2xl shadow-black/30">
-        <div className="flex flex-col gap-3 p-3 lg:flex-row lg:items-center">
-          <label className="relative flex min-w-0 flex-1 items-center">
-            <Search size={16} className="absolute left-3 text-slate-500" aria-hidden="true" />
-            <input
-              value={filters.query}
-              onChange={(event) => onChange({ ...filters, query: event.target.value })}
-              placeholder="Search characters, aliases, crew, rivals"
-              className="h-10 w-full border border-white/10 bg-slate-900/80 pl-9 pr-3 text-sm text-slate-100 outline-none transition-colors placeholder:text-slate-600 focus:border-amber-400/70"
-              aria-label="Search characters"
-            />
-          </label>
-
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:flex xl:items-center">
-            <label className="relative flex items-center">
-              <Filter size={15} className="absolute left-3 text-slate-500" aria-hidden="true" />
-              <select
-                value={filters.factionId}
-                onChange={(event) => onChange({ ...filters, factionId: event.target.value })}
-                className="h-10 w-full min-w-44 appearance-none border border-white/10 bg-slate-900/80 pl-9 pr-8 text-xs font-semibold uppercase tracking-wide text-slate-200 outline-none transition-colors focus:border-amber-400/70"
-                aria-label="Faction filter"
-              >
-                <option value="all">All factions</option>
-                {factions.map((faction) => (
-                  <option key={faction.id} value={faction.id}>{faction.name}</option>
-                ))}
-              </select>
-            </label>
-
-            <label className="relative flex items-center">
-              <Coins size={15} className="absolute left-3 text-slate-500" aria-hidden="true" />
-              <select
-                value={filters.bounty}
-                onChange={(event) => onChange({ ...filters, bounty: event.target.value as BountyFilter })}
-                className="h-10 w-full min-w-32 appearance-none border border-white/10 bg-slate-900/80 pl-9 pr-8 text-xs font-semibold uppercase tracking-wide text-slate-200 outline-none transition-colors focus:border-amber-400/70"
-                aria-label="Bounty filter"
-              >
-                {bountyOptions.map((option) => (
-                  <option key={option.value} value={option.value}>{option.label}</option>
-                ))}
-              </select>
-            </label>
-
-            <label className="relative flex items-center">
-              <Sparkles size={15} className="absolute left-3 text-slate-500" aria-hidden="true" />
-              <select
-                value={filters.fruit}
-                onChange={(event) => onChange({ ...filters, fruit: event.target.value as FruitFilter })}
-                className="h-10 w-full min-w-32 appearance-none border border-white/10 bg-slate-900/80 pl-9 pr-8 text-xs font-semibold uppercase tracking-wide text-slate-200 outline-none transition-colors focus:border-amber-400/70"
-                aria-label="Devil fruit filter"
-              >
-                {fruitOptions.map((option) => (
-                  <option key={option.value} value={option.value}>{option.label}</option>
-                ))}
-              </select>
-            </label>
-
-            <label className="relative flex items-center">
-              <Filter size={15} className="absolute left-3 text-slate-500" aria-hidden="true" />
-              <select
-                value={filters.relationType}
-                onChange={(event) => onChange({ ...filters, relationType: event.target.value as RelationType | 'all' })}
-                className="h-10 w-full min-w-36 appearance-none border border-white/10 bg-slate-900/80 pl-9 pr-8 text-xs font-semibold uppercase tracking-wide text-slate-200 outline-none transition-colors focus:border-amber-400/70"
-                aria-label="Relation type filter"
-              >
-                {relationOptions.map((option) => (
-                  <option key={option.value} value={option.value}>{option.label}</option>
-                ))}
-              </select>
-            </label>
-          </div>
-
-          <button
-            type="button"
-            onClick={onReset}
-            disabled={!active}
-            className="flex h-10 w-full items-center justify-center gap-2 border border-white/10 px-3 text-xs font-bold uppercase tracking-widest text-slate-300 transition-colors hover:border-white/30 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-35 sm:w-auto"
-            aria-label="Reset filters"
-            title="Reset filters"
-          >
-            <X size={15} />
-            Reset
-          </button>
-        </div>
-
-        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 px-3 py-2 text-[10px] font-mono uppercase tracking-widest text-slate-500">
-          <span>{visibleNodeCount} / {totalNodeCount} nodes</span>
-          <span>{visibleLinkCount} / {totalLinkCount} links</span>
-          <span className={active ? 'text-amber-400' : 'text-slate-600'}>
-            {active ? 'Filtered view' : 'Full graph'}
-          </span>
-        </div>
-        <TimelineScrubber
-          arcs={arcs}
-          value={filters.arcId}
-          onChange={(arcId) => onChange({ ...filters, arcId })}
-        />
-      </div>
-    </section>
-  );
+interface Props { filters: GraphFilters; factions: Faction[]; onChange(filters: GraphFilters): void; onClose(): void; }
+export default function FilterPanel({filters,factions,onChange,onClose}: Props) {
+  const fields = [
+    {key:'factionId', title:'所属势力', options:factions.map(f=>[f.id,f.name])},
+    {key:'relationType', title:'关系类型', options:Object.entries(relationshipStyles).map(([key,v])=>[key,v.name])},
+    {key:'fruit', title:'恶魔果实', options:[...Object.entries(fruitNames),['awakened','已觉醒'],['with-fruit','已知有果实'],['without-fruit','已确认无果实'],['unrecorded','本视图无果实记录']]},
+    {key:'bounty', title:'悬赏金额', options:[['known','已公布金额'],['over-1b','10 亿及以上'],['under-100m','低于 1 亿'],['unknown','本视图无金额']]},
+  ] as const;
+  return <section className="popup filter-sheet" aria-label="筛选条件"><div className="sheet-title"><h2>筛选海图</h2><button className="icon" aria-label="关闭筛选" onClick={onClose}><X/></button></div><div className="filter-grid">
+    {fields.map(f=><label key={f.key}>{f.title}<select value={filters[f.key]} onChange={e=>onChange({...filters,[f.key]:e.target.value})}><option value="all">全部</option>{f.options.map(([key,name])=><option key={key} value={key}>{name}</option>)}</select></label>)}</div>
+    <div className="sheet-actions"><button onClick={()=>onChange({...DEFAULT_GRAPH_FILTERS,arcId:filters.arcId})}>清除条件</button><button className="primary" onClick={onClose}>查看结果</button></div></section>;
 }

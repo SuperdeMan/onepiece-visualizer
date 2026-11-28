@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { DEFAULT_GRAPH_FILTERS, filterGraph, hasActiveFilters } from '../src/lib/graphFilters';
+import { DEFAULT_GRAPH_FILTERS, filterGraph, hasActiveFilters, neighborhood } from '../src/lib/graphFilters';
 import type { Arc, CharacterNode, RelationshipLink } from '../src/data';
 
 const luffy: CharacterNode = {
@@ -24,6 +24,7 @@ const luffy: CharacterNode = {
 
 const nami: CharacterNode = {
   ...luffy,
+  fruitState: 'none',
   id: 'nami',
   name: 'Nami',
   nameEn: 'Nami',
@@ -37,6 +38,7 @@ const nami: CharacterNode = {
 
 const garp: CharacterNode = {
   ...luffy,
+  fruitState: 'none',
   id: 'garp',
   name: 'Garp',
   nameEn: 'Monkey D. Garp',
@@ -74,10 +76,10 @@ test('filters links to endpoints that remain visible', () => {
   ]);
 });
 
-test('filters visible relations by relation type without hiding matching endpoints', () => {
+test('keeps the participants in matching relation types', () => {
   const graph = filterGraph(nodes, links, { ...DEFAULT_GRAPH_FILTERS, relationType: 'family' });
 
-  assert.deepEqual(graph.nodes.map((node) => node.id), ['luffy', 'nami', 'garp']);
+  assert.deepEqual(graph.nodes.map((node) => node.id), ['luffy', 'garp']);
   assert.deepEqual(graph.links, [
     { source: 'luffy', target: 'garp', type: 'family', label: 'family', sinceArc: 'romance-dawn' },
   ]);
@@ -137,6 +139,14 @@ test('filters characters and relations by timeline arc order', () => {
   assert.deepEqual(alabasta.links.map((link) => link.target), ['vivi']);
 
   const marineford = filterGraph(timelineNodes, timelineLinks, { ...DEFAULT_GRAPH_FILTERS, arcId: 'marineford' }, arcs);
-  assert.deepEqual(marineford.nodes.map((node) => node.id), ['luffy', 'ace']);
-  assert.deepEqual(marineford.links.map((link) => link.target), ['ace']);
+  assert.deepEqual(marineford.nodes.map((node) => node.id), ['luffy', 'vivi', 'ace']);
+  assert.deepEqual(marineford.links.map((link) => link.target), ['vivi', 'ace']);
+});
+
+test('opening a search result keeps its one-hop relationships and reading mode hides future facts', () => {
+  const full = filterGraph(nodes, links, DEFAULT_GRAPH_FILTERS, arcs);
+  assert.equal(neighborhood(full, 'luffy').links.length, 2);
+  const early = filterGraph(nodes, links, {...DEFAULT_GRAPH_FILTERS, arcId:'romance-dawn'}, arcs);
+  assert.equal(early.nodes[0].fruit, null); assert.equal(early.nodes[0].bounty, null);
+  assert.deepEqual(filterGraph(nodes, links, {...DEFAULT_GRAPH_FILTERS, arcId:'romance-dawn',fruit:'awakened'}, arcs).nodes, []);
 });

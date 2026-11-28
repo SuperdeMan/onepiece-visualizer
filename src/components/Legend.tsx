@@ -1,22 +1,6 @@
+import { X } from 'lucide-react';
 import { factions } from '../data';
-
-export default function Legend() {
-  return (
-    <div className="pointer-events-none absolute bottom-6 left-5 z-10 flex w-56 flex-col gap-2 border border-white/10 bg-neutral-950/80 p-4 backdrop-blur-md">
-      <h4 className="mb-2 text-[10px] font-bold uppercase tracking-widest text-slate-500">Factions</h4>
-      <div className="custom-scrollbar pointer-events-auto flex max-h-[48vh] flex-col gap-2 overflow-y-auto pr-2">
-        {factions.map((faction) => (
-          <div key={faction.id} className="flex items-center gap-3 text-[10px] font-bold uppercase text-slate-300">
-            <span
-              className="h-1 w-4 flex-shrink-0"
-              style={{ backgroundColor: faction.color }}
-            />
-            <span className="truncate font-mono tracking-wider">
-              {faction.name}
-            </span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
+import { relationshipStyles } from '../lib/atlas';
+export default function Legend({onClose}:{onClose():void}) {
+ return <section className="popup legend-sheet" aria-label="图例"><div className="sheet-title"><h2>图例</h2><button className="icon" onClick={onClose} aria-label="关闭图例"><X/></button></div><h3>连线 · 人物关系</h3><div className="legend-items">{Object.entries(relationshipStyles).map(([k,v])=><span key={k}><i style={{background:v.color}}/>{v.name}</span>)}</div><h3>头像外圈 · 所属势力</h3><div className="legend-items">{factions.map(f=><span key={f.id}><i className="swatch-ring" style={{borderColor:f.color}}/>{f.name}</span>)}</div></section>;
 }

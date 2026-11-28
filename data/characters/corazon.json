@@ -18,12 +18,32 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "圣地玛丽乔亚",
   "firstArc": "dressrosa",
-  "lastArc": null,
+  "lastArc": "dressrosa",
   "status": "dead",
   "importance": 7,
   "description": "堂吉诃德·罗西南迪，特拉法尔加·罗的重要恩人。",
-  "bio": "柯拉松，本名罗西南迪，是多弗朗明哥的弟弟，也是特拉法尔加·罗生命中最重要的恩人之一。他的牺牲改变了罗的命运，并将罗与唐吉诃德家族的仇恨深深绑定。图谱中，柯拉松连接罗、多弗朗明哥和德雷斯罗萨篇的情感根源，是沉默却极有重量的导师型节点。",
-  "avatar": "/avatars/corazon.webp"
+  "bio": "罗西南迪是多弗朗明哥的弟弟，也在为海军传递情报。为了救患病的罗，他背离哥哥的计划，为罗取得手术果实，并用寂静保护他逃离。",
+  "avatar": "/avatars/corazon.webp",
+  "reference": {
+    "title": "唐吉訶德·羅希南特",
+    "revision": 56342,
+    "debut": 761
+  },
+  "history": [
+    {
+      "chapter": 761,
+      "name": "柯拉松",
+      "description": "在漫画第 761 话登场。"
+    },
+    {
+      "chapter": 767,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "51a11e4feb8751d0"
+  }
 }

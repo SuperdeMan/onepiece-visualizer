@@ -14,12 +14,29 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "东海西摩志基村",
   "firstArc": "romance-dawn",
-  "lastArc": null,
+  "lastArc": "romance-dawn",
   "status": "dead",
   "importance": 5,
   "description": "索隆童年挚友，影响其成为世界第一剑豪的誓言。",
-  "bio": "古伊娜（Kuina）索隆童年挚友，影响其成为世界第一剑豪的誓言。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与羅羅亞·索隆等形成对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kuina.webp"
+  "bio": "古伊娜是索隆小时候始终无法战胜的剑道对手。两人的约定在她意外去世后留了下来，和道一文字也成为索隆剑士生涯的一部分。",
+  "avatar": "/avatars/kuina.webp",
+  "reference": {
+    "title": "克伊娜",
+    "revision": 49037,
+    "debut": 5
+  },
+  "history": [
+    {
+      "chapter": 5,
+      "status": "dead",
+      "name": "古伊娜",
+      "description": "在漫画第 5 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d3eb7a40a80eebf6"
+  }
 }

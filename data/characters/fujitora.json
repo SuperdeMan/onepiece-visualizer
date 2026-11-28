@@ -17,13 +17,32 @@
     "type": "paramecia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "伟大航路",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "海军大将，重力果实能力者。",
-  "bio": "一生 (藤虎)（Fujitora）海军大将，重力果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)、荒牧等形成对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/fujitora.webp"
+  "bio": "藤虎身为海军大将仍坚持面对海军制度造成的后果。德雷斯罗萨获救后，他公开向王族与国民致歉，为废除七武海制度发声。",
+  "avatar": "/avatars/fujitora.webp",
+  "reference": {
+    "title": "一笑",
+    "revision": 56420,
+    "debut": 701
+  },
+  "history": [
+    {
+      "chapter": 701,
+      "name": "一生 (藤虎)",
+      "description": "在漫画第 701 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "347e4274042063e7"
+  }
 }

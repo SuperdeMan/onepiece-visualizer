@@ -18,12 +18,49 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "巴铁利亚",
   "firstArc": "alabasta",
-  "lastArc": null,
+  "lastArc": "marineford",
   "status": "dead",
   "importance": 8,
   "description": "路飞与萨博的结拜兄弟，“火拳”艾斯。",
-  "bio": "波特卡斯·D·艾斯是路飞与萨博的结拜兄弟，以“火拳”之名活跃于伟大航路。他曾加入白胡子海贼团，并在与黑胡子的冲突中被卷入顶上战争。关系图中，他连接着路飞、萨博、白胡子、马尔科、甚平、香克斯与海军阵营，是家族羁绊、海贼传承和时代冲突交汇的关键人物。",
-  "avatar": "/avatars/ace.webp"
+  "bio": "艾斯离开故乡后组建了黑桃海贼团，后来在白胡子船上找到了愿意称为家人的伙伴。追拿蒂奇的决定让他落入海军手中，顶上战争也把他的出身与两段兄弟情公之于世。",
+  "avatar": "/avatars/ace.webp",
+  "reference": {
+    "title": "波特卡斯·D·艾斯",
+    "revision": 56075,
+    "debut": 154,
+    "boxRevision": 45810
+  },
+  "history": [
+    {
+      "chapter": 154,
+      "name": "波特卡斯·D·艾斯",
+      "description": "在漫画第 154 话登场。"
+    },
+    {
+      "chapter": 159,
+      "name": "艾斯",
+      "description": "路飞在阿拉巴斯坦遇见的哥哥，正在寻找黑胡子。",
+      "aliases": [
+        "艾斯"
+      ],
+      "fruit": {
+        "name": "烧烧果实",
+        "type": "logia",
+        "awakened": false
+      },
+      "factions": [
+        "faction-03"
+      ]
+    },
+    {
+      "chapter": 574,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "815eb2ed2ef7062d"
+  }
 }

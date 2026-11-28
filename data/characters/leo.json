@@ -8,7 +8,7 @@
     "leo"
   ],
   "factions": [
-    "faction-15"
+    "grand-fleet"
   ],
   "bounty": null,
   "fruit": {
@@ -17,12 +17,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路格林比特顿达塔王国",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "咚塔塔族战士，草帽大船团成员。",
-  "bio": "雷欧（Leo）咚塔塔族战士，草帽大船团成员。德雷斯罗萨是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与力库王、维奥莱特、蕾贝卡、居鲁士等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/leo.webp"
+  "bio": "雷欧属于格林比特的咚塔塔族。他与伙伴为了营救被奴役的同族加入德雷斯罗萨的行动，后来成为草帽大船团的一名船长。",
+  "avatar": "/avatars/leo.webp",
+  "reference": {
+    "title": "雷奧",
+    "revision": 51454,
+    "debut": 711
+  },
+  "history": [
+    {
+      "chapter": 711,
+      "name": "雷欧",
+      "description": "在漫画第 711 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "7184c54dffe7103a"
+  }
 }

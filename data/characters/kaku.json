@@ -16,13 +16,32 @@
     "type": "zoan",
     "awakened": true
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "东海",
   "firstArc": "enies-lobby",
   "lastArc": null,
   "status": "alive",
   "importance": 8,
   "description": "CP0特工，原CP9谍报员，长颈鹿果实能力者。",
-  "bio": "卡库（Kaku）CP0特工，原CP9谍报员，长颈鹿果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与罗布·路奇、卡莉法、布鲁诺、加布拉等形成同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kaku.webp"
+  "bio": "卡库以船工身份潜伏在卡雷拉公司，真实任务是为 CP9 寻找古代兵器设计图。司法岛与索隆交锋后，他又以 CP0 成员身份出现在蛋头岛。",
+  "avatar": "/avatars/kaku.webp",
+  "reference": {
+    "title": "卡古",
+    "revision": 54619,
+    "debut": 323
+  },
+  "history": [
+    {
+      "chapter": 323,
+      "name": "卡库",
+      "description": "在漫画第 323 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "618bd3e39d6e03b8"
+  }
 }

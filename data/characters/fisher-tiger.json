@@ -8,17 +8,44 @@
     "fisher-tiger"
   ],
   "factions": [
-    "faction-15"
+    "sun-pirates"
   ],
-  "bounty": null,
+  "bounty": 230000000,
   "fruit": null,
   "haki": [],
-  "origin": null,
-  "firstArc": "fishman-island",
-  "lastArc": null,
+  "origin": "鱼人岛·鱼人街",
+  "firstArc": "marineford",
+  "lastArc": "fishman-island",
   "status": "dead",
   "importance": 7,
   "description": "太阳海贼团创始人，鱼人族解放象征。",
-  "bio": "费舍尔·泰格（Fisher Tiger）太阳海贼团创始人，鱼人族解放象征。鱼人岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与尼普顿、甚平、克尔拉、阿龙等形成同盟、师徒关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/fisher-tiger.webp"
+  "bio": "费舍尔·泰格曾解放被奴役的人们，后来组建太阳海贼团。他护送年幼的克尔拉返乡的经历，深深影响了甚平与阿龙此后的选择。",
+  "avatar": "/avatars/fisher-tiger.webp",
+  "reference": {
+    "title": "費雪·泰格",
+    "revision": 40155,
+    "debut": 521
+  },
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 521,
+      "name": "费舍尔·泰格",
+      "description": "在漫画第 521 话登场。"
+    },
+    {
+      "chapter": 622,
+      "factions": [
+        "sun-pirates"
+      ]
+    },
+    {
+      "chapter": 623,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "4fdef813676480df"
+  }
 }

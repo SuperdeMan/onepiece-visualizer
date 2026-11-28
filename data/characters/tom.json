@@ -13,12 +13,32 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路鱼人岛",
   "firstArc": "enies-lobby",
-  "lastArc": null,
+  "lastArc": "enies-lobby",
   "status": "dead",
   "importance": 6,
   "description": "传奇船匠，罗杰海贼团船只奥罗·杰克逊号建造者。",
-  "bio": "汤姆（Tom）传奇船匠，罗杰海贼团船只奥罗·杰克逊号建造者。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、艾斯巴古、包利、可可罗等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/tom.webp"
+  "bio": "汤姆是冰山和弗兰奇的师父，曾为罗杰建造海贼船。他在水之都推进海列车工程，认为造船者应该为自己倾注心血的船感到骄傲。",
+  "avatar": "/avatars/tom.webp",
+  "reference": {
+    "title": "湯姆",
+    "revision": 42447,
+    "debut": 352
+  },
+  "history": [
+    {
+      "chapter": 352,
+      "name": "汤姆",
+      "description": "在漫画第 352 话登场。"
+    },
+    {
+      "chapter": 357,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "f64e51991c596e52"
+  }
 }

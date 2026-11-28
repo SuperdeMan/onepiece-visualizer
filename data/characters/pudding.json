@@ -17,12 +17,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
-  "firstArc": "whole-cake",
+  "origin": "伟大航路 (万国)",
+  "firstArc": "fishman-island",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "夏洛特家族成员，与山治有重要情感纠葛。",
-  "bio": "夏洛特·布琳（Charlotte Pudding）夏洛特家族成员，与山治有重要情感纠葛。全蛋岛是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与賓什莫克·香吉士、夏洛特·玲玲、夏洛特·卡塔库栗、夏洛特·佩罗斯佩罗等形成恋慕、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/pudding.webp"
+  "bio": "布琳是大妈的女儿，有操纵记忆的能力。母亲为她安排与山治的婚礼，山治对她第三只眼的看法却动摇了她原本的计划。",
+  "avatar": "/avatars/pudding.webp",
+  "reference": {
+    "title": "夏洛特·普琳",
+    "revision": 53071,
+    "debut": 651
+  },
+  "history": [
+    {
+      "chapter": 651,
+      "name": "布琳",
+      "description": "在漫画第 651 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "7ffb81f92c8d3232"
+  }
 }

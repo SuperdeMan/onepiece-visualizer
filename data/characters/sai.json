@@ -8,17 +8,36 @@
     "sai"
   ],
   "factions": [
-    "faction-15"
+    "grand-fleet"
   ],
-  "bounty": null,
+  "bounty": 210000000,
   "fruit": null,
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "西海花之国",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "八宝水军栋梁，草帽大船团成员。",
-  "bio": "赛（Sai）八宝水军栋梁，草帽大船团成员。德雷斯罗萨是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与力库王、维奥莱特、蕾贝卡、居鲁士等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/sai.webp"
+  "bio": "老蔡是八宝水军的继承人。他在德雷斯罗萨与唐吉诃德家族交锋，随后率船宣誓追随路飞，成为草帽大船团的一员。",
+  "avatar": "/avatars/sai.webp",
+  "reference": {
+    "title": "雜菜",
+    "revision": 51370,
+    "debut": 704
+  },
+  "history": [
+    {
+      "chapter": 704,
+      "name": "赛",
+      "description": "在漫画第 704 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "98a2118ae12d3abd"
+  }
 }

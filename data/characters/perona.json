@@ -8,7 +8,7 @@
     "perona"
   ],
   "factions": [
-    "faction-15"
+    "thriller-bark-crew"
   ],
   "bounty": null,
   "fruit": {
@@ -17,12 +17,31 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "西海",
   "firstArc": "thriller-bark",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "恐怖三桅帆船干部，幽灵果实能力者。",
-  "bio": "佩罗娜（Perona）恐怖三桅帆船干部，幽灵果实能力者。恐怖三桅帆船是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与月光·莫利亚、霍古巴克、羅羅亞·索隆、龙马等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/perona.webp"
+  "bio": "佩罗娜在恐怖三桅帆船为莫利亚效力，用消极幽灵守卫城堡。被熊送到克拉伊咖那岛后，她与索隆、米霍克有了意外的交集。",
+  "avatar": "/avatars/perona.webp",
+  "reference": {
+    "title": "培羅娜",
+    "revision": 55816,
+    "debut": 443
+  },
+  "history": [
+    {
+      "chapter": 443,
+      "name": "佩罗娜",
+      "description": "在漫画第 443 话登场。",
+      "factions": [
+        "thriller-bark-crew"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "63cef306238e6506"
+  }
 }

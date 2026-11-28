@@ -18,12 +18,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路卡马帕卡王国",
   "firstArc": "marineford",
   "lastArc": null,
   "status": "alive",
   "importance": 8,
   "description": "革命军G军军队长，“人妖王”。",
-  "bio": "安布里奥·伊万科夫（Ivankov）革命军G军军队长，“人妖王”。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙奇·D·龙、萨博、巴索罗米·熊、克尔拉等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/ivankov.webp"
+  "bio": "伊万科夫在推进城经营新人类乐园。遇到路飞后，他为其中毒的身体施治，并在越狱及顶上战争期间继续帮助龙的儿子。",
+  "avatar": "/avatars/ivankov.webp",
+  "reference": {
+    "title": "艾波利歐·伊娃柯夫",
+    "revision": 54028,
+    "debut": 537
+  },
+  "history": [
+    {
+      "chapter": 537,
+      "name": "安布里奥·伊万科夫",
+      "description": "在漫画第 537 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "2318ba215d2ec9c5"
+  }
 }

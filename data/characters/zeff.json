@@ -8,17 +8,38 @@
     "zeff"
   ],
   "factions": [
-    "faction-15"
+    "baratie"
   ],
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "东海",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "海上餐厅巴拉蒂老板，山治的恩人与料理师父。",
-  "bio": "哲夫（Zeff）海上餐厅巴拉蒂老板，山治的恩人与料理师父。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与賓什莫克·香吉士等形成师徒关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/zeff.webp"
+  "bio": "哲夫在海难后与山治困在荒岛，把能活下去的食物留给了孩子。两人后来经营海上餐厅巴拉蒂，分别时他把寻找 All Blue 的梦想交给山治。",
+  "avatar": "/avatars/zeff.webp",
+  "reference": {
+    "title": "哲普",
+    "revision": 53490,
+    "debut": 43
+  },
+  "bountyState": "undisclosed",
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 43,
+      "name": "哲夫",
+      "description": "在漫画第 43 话登场。",
+      "factions": [
+        "baratie"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "f54fc1b33550f86f"
+  }
 }

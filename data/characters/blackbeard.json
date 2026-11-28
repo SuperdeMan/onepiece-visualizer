@@ -18,12 +18,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路",
   "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
-  "description": "黑胡子海贼团提督，四皇，唯一拥有双果实。",
-  "bio": "马歇尔·D·蒂奇，即黑胡子，是黑胡子海贼团提督和现任四皇之一。他与艾斯、白胡子、香克斯、路飞等人都有关键敌对关系，并吸纳希留、青雉等强者进入阵营。图谱中，黑胡子是野心、背叛与新时代混乱的中心节点，也是未来冲突最强的牵引者之一。",
-  "avatar": "/avatars/blackbeard.webp"
+  "description": "黑胡子海贼团提督，同时拥有暗暗果实与震震果实的能力。",
+  "bio": "蒂奇原是白胡子船上的一员。夺取暗暗果实并脱离船队后，他击败前来追捕的艾斯，在顶上战争夺走白胡子的能力，扩充自己的海贼团。",
+  "avatar": "/avatars/blackbeard.webp",
+  "reference": {
+    "title": "馬歇爾·D·汀奇",
+    "revision": 54373,
+    "debut": 223
+  },
+  "history": [
+    {
+      "chapter": 223,
+      "name": "马歇尔·D·蒂奇",
+      "description": "在漫画第 223 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "2d706b4be4749c14"
+  }
 }

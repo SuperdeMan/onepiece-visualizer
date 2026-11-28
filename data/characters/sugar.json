@@ -8,7 +8,8 @@
     "sugar"
   ],
   "factions": [
-    "faction-20"
+    "faction-20",
+    "donquixote"
   ],
   "bounty": null,
   "fruit": {
@@ -17,12 +18,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
-  "firstArc": "dressrosa",
+  "origin": "北海",
+  "firstArc": "punk-hazard",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "唐吉诃德家族干部，童趣果实能力者。",
-  "bio": "砂糖（Sugar）唐吉诃德家族干部，童趣果实能力者。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、莫奈、赛尼奥尔·皮克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/sugar.webp"
+  "bio": "砂糖能把人变成玩具，并使他人忘记受害者的存在。她的能力支撑着德雷斯罗萨的秘密劳工体系，乌索普的行动成为打破这一体系的转折。",
+  "avatar": "/avatars/sugar.webp",
+  "reference": {
+    "title": "砂糖",
+    "revision": 49251,
+    "debut": 682
+  },
+  "history": [
+    {
+      "chapter": 682,
+      "name": "神秘少女",
+      "description": "在漫画第 682 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d0134501ccc0ff3c"
+  }
 }

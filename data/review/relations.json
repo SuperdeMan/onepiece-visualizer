@@ -1,0 +1,6487 @@
+{
+  "baseline": "0a91435891d4fa60ae243d28c095b51b4d0f9b48",
+  "reviewedOn": "2026-11-28",
+  "policy": {
+    "sourced": "当前发布保留此类型，并给出可查的剧情依据。",
+    "reclassified": "两人另有可核关系，以新类型与出处为准。",
+    "excluded": "旧标签依据仅为同篇、同组织或缺少足够的直接证据，暂不在人物间连线。"
+  },
+  "records": [
+    {
+      "source": "luffy",
+      "target": "zoro",
+      "previousType": "crew",
+      "previousLabel": "船员 / 副船长",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        6
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "nami",
+      "previousType": "crew",
+      "previousLabel": "航海士",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        94
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "usopp",
+      "previousType": "crew",
+      "previousLabel": "狙击手",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        41
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "sanji",
+      "previousType": "crew",
+      "previousLabel": "厨师",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        68
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "chopper",
+      "previousType": "crew",
+      "previousLabel": "船医",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        153
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "robin",
+      "previousType": "crew",
+      "previousLabel": "考古学家",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        218
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "franky",
+      "previousType": "crew",
+      "previousLabel": "船匠",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        437
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "音乐家",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "舵手",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "vivi",
+      "previousType": "ally",
+      "previousLabel": "永远的伙伴",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        216
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "sanji",
+      "previousType": "rival",
+      "previousLabel": "欢喜冤家",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        115
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "shanks",
+      "previousType": "ally",
+      "previousLabel": "憧憬对象/救命恩人",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "ace",
+      "previousType": "family",
+      "previousLabel": "结拜兄弟",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        159
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "sabo",
+      "previousType": "family",
+      "previousLabel": "结拜兄弟",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        585
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "garp",
+      "previousType": "family",
+      "previousLabel": "亲生爷爷",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        431
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "dragon",
+      "previousType": "family",
+      "previousLabel": "亲生父亲",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        432
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "hancock",
+      "previousType": "ally",
+      "previousLabel": "被其深深爱慕",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        525
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "law",
+      "previousType": "ally",
+      "previousLabel": "海贼同盟",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        668
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "kid",
+      "previousType": "rival",
+      "previousLabel": "同世代竞争对手",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        505
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "rayleigh",
+      "previousType": "ally",
+      "previousLabel": "霸气师父",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        512
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "koby",
+      "previousType": "rival",
+      "previousLabel": "朋友/劲敌",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        7
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "smoker",
+      "previousType": "enemy",
+      "previousLabel": "亦敌亦友/追捕者",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        100
+      ]
+    },
+    {
+      "source": "roger",
+      "target": "rayleigh",
+      "previousType": "crew",
+      "previousLabel": "右腕/副船长",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        506
+      ]
+    },
+    {
+      "source": "roger",
+      "target": "oden",
+      "previousType": "crew",
+      "previousLabel": "以极大魅力挖角的伙伴",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        966
+      ]
+    },
+    {
+      "source": "roger",
+      "target": "shanks",
+      "previousType": "crew",
+      "previousLabel": "见习生/草帽传承者",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        506
+      ]
+    },
+    {
+      "source": "roger",
+      "target": "buggy",
+      "previousType": "crew",
+      "previousLabel": "见习生",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        506
+      ]
+    },
+    {
+      "source": "roger",
+      "target": "whitebeard",
+      "previousType": "rival",
+      "previousLabel": "一生的宿敌与挚友",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        966
+      ]
+    },
+    {
+      "source": "roger",
+      "target": "garp",
+      "previousType": "rival",
+      "previousLabel": "数度交锋的宿敌",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        551
+      ]
+    },
+    {
+      "source": "whitebeard",
+      "target": "ace",
+      "previousType": "crew",
+      "previousLabel": "干爹",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        552
+      ]
+    },
+    {
+      "source": "whitebeard",
+      "target": "marco",
+      "previousType": "crew",
+      "previousLabel": "视为亲儿",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        234
+      ]
+    },
+    {
+      "source": "whitebeard",
+      "target": "jozu",
+      "previousType": "crew",
+      "previousLabel": "信任的队长",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        234
+      ]
+    },
+    {
+      "source": "whitebeard",
+      "target": "oden",
+      "previousType": "crew",
+      "previousLabel": "曾结拜为兄弟",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "whitebeard",
+      "target": "blackbeard",
+      "previousType": "enemy",
+      "previousLabel": "叛徒/杀父仇人",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        576
+      ]
+    },
+    {
+      "source": "ace",
+      "target": "blackbeard",
+      "previousType": "enemy",
+      "previousLabel": "宿敌(顶上战争导火索)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        441
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "ace",
+      "previousType": "enemy",
+      "previousLabel": "直接杀害",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        574
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "whitebeard",
+      "previousType": "enemy",
+      "previousLabel": "顶上战争死斗",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        575
+      ]
+    },
+    {
+      "source": "buggy",
+      "target": "mihawk",
+      "previousType": "ally",
+      "previousLabel": "名义上的手下(实际合作)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1058
+      ]
+    },
+    {
+      "source": "buggy",
+      "target": "crocodile",
+      "previousType": "ally",
+      "previousLabel": "名义上的手下(实际债主)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1058
+      ]
+    },
+    {
+      "source": "buggy",
+      "target": "shanks",
+      "previousType": "rival",
+      "previousLabel": "同门师兄弟/欢喜冤家",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        19
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "mihawk",
+      "previousType": "rival",
+      "previousLabel": "亦师亦敌",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        52
+      ]
+    },
+    {
+      "source": "garp",
+      "target": "sengoku",
+      "previousType": "ally",
+      "previousLabel": "一生挚友/战友",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        574
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "aokiji",
+      "previousType": "enemy",
+      "previousLabel": "元帅之争/理念决裂",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        564,
+        650
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "kizaru",
+      "previousType": "ally",
+      "previousLabel": "同僚",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        564
+      ]
+    },
+    {
+      "source": "garp",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "得意门生",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        432
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "fujitora",
+      "previousType": "rival",
+      "previousLabel": "理念相左",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        793
+      ]
+    },
+    {
+      "source": "dragon",
+      "target": "sabo",
+      "previousType": "crew",
+      "previousLabel": "器重的二把手",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        589
+      ]
+    },
+    {
+      "source": "dragon",
+      "target": "ivankov",
+      "previousType": "crew",
+      "previousLabel": "信赖的军队长",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1097
+      ]
+    },
+    {
+      "source": "dragon",
+      "target": "kuma",
+      "previousType": "ally",
+      "previousLabel": "同志/挚交",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1097
+      ]
+    },
+    {
+      "source": "bonney",
+      "target": "kuma",
+      "previousType": "family",
+      "previousLabel": "挚爱的养父",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1102
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "bonney",
+      "previousType": "ally",
+      "previousLabel": "共患难的盟友",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1106
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "crocodile",
+      "previousType": "enemy",
+      "previousLabel": "击败(阿拉巴斯坦)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        210
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "doflamingo",
+      "previousType": "enemy",
+      "previousLabel": "击败(德雷斯罗萨)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        790
+      ]
+    },
+    {
+      "source": "law",
+      "target": "doflamingo",
+      "previousType": "enemy",
+      "previousLabel": "手刃恩人之血仇",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "law",
+      "target": "bepo",
+      "previousType": "crew",
+      "previousLabel": "绝对信任的伙伴",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        498
+      ]
+    },
+    {
+      "source": "kid",
+      "target": "killer",
+      "previousType": "crew",
+      "previousLabel": "出生入死的发小",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        498
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "kaido",
+      "previousType": "enemy",
+      "previousLabel": "将其拉下神坛(和之国)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        923
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "bigmom",
+      "previousType": "enemy",
+      "previousLabel": "大闹其地盘",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        871
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "blackbeard",
+      "previousType": "enemy",
+      "previousLabel": "黑白对称的宿命之敌",
+      "seedGroup": false,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "lucci",
+      "previousType": "enemy",
+      "previousLabel": "死斗(司法岛)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        427
+      ]
+    },
+    {
+      "source": "robin",
+      "target": "spandam",
+      "previousType": "enemy",
+      "previousLabel": "极其痛恨的仇人",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        398
+      ]
+    },
+    {
+      "source": "imu",
+      "target": "saturn",
+      "previousType": "ally",
+      "previousLabel": "直属主子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        908
+      ]
+    },
+    {
+      "source": "imu",
+      "target": "mars",
+      "previousType": "ally",
+      "previousLabel": "直属主子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        908
+      ]
+    },
+    {
+      "source": "imu",
+      "target": "warcury",
+      "previousType": "ally",
+      "previousLabel": "直属主子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        908
+      ]
+    },
+    {
+      "source": "imu",
+      "target": "nusjuro",
+      "previousType": "ally",
+      "previousLabel": "直属主子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        908
+      ]
+    },
+    {
+      "source": "imu",
+      "target": "jupiter",
+      "previousType": "ally",
+      "previousLabel": "直属主子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        908
+      ]
+    },
+    {
+      "source": "imu",
+      "target": "cobra",
+      "previousType": "enemy",
+      "previousLabel": "将其杀害",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "saturn",
+      "target": "kuma",
+      "previousType": "enemy",
+      "previousLabel": "将其改造并奴役",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1100
+      ]
+    },
+    {
+      "source": "kong",
+      "target": "sengoku",
+      "previousType": "ally",
+      "previousLabel": "上级",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        594
+      ]
+    },
+    {
+      "source": "lucci",
+      "target": "kaku",
+      "previousType": "crew",
+      "previousLabel": "最信赖的同僚",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        348,
+        389
+      ]
+    },
+    {
+      "source": "spandam",
+      "target": "lucci",
+      "previousType": "ally",
+      "previousLabel": "曾将其视为棋子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        382
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "bigmom",
+      "previousType": "ally",
+      "previousLabel": "曾同属洛克斯海贼团",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        954
+      ]
+    },
+    {
+      "source": "shanks",
+      "target": "blackbeard",
+      "previousType": "enemy",
+      "previousLabel": "伤痕的结怨",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        434
+      ]
+    },
+    {
+      "source": "bigmom",
+      "target": "katakuri",
+      "previousType": "family",
+      "previousLabel": "亲子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        860
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "katakuri",
+      "previousType": "rival",
+      "previousLabel": "值得尊敬的对手",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        896
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "king",
+      "previousType": "crew",
+      "previousLabel": "被其拯救并效忠",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1035
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "yamato",
+      "previousType": "enemy",
+      "previousLabel": "理念不合的父女",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1025
+      ]
+    },
+    {
+      "source": "shanks",
+      "target": "beckman",
+      "previousType": "crew",
+      "previousLabel": "最信赖的副手",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1
+      ]
+    },
+    {
+      "source": "shanks",
+      "target": "yasopp",
+      "previousType": "crew",
+      "previousLabel": "得力干将",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "yasopp",
+      "previousType": "family",
+      "previousLabel": "崇拜的父亲",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        25
+      ]
+    },
+    {
+      "source": "imu",
+      "target": "vivi",
+      "previousType": "enemy",
+      "previousLabel": "特别关注其存在",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1086
+      ]
+    },
+    {
+      "source": "cobra",
+      "target": "vivi",
+      "previousType": "family",
+      "previousLabel": "父女",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        163
+      ]
+    },
+    {
+      "source": "neptune",
+      "target": "shirahoshi",
+      "previousType": "family",
+      "previousLabel": "父女",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        613
+      ]
+    },
+    {
+      "source": "riku",
+      "target": "viola",
+      "previousType": "family",
+      "previousLabel": "父女",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        728
+      ]
+    },
+    {
+      "source": "riku",
+      "target": "rebecca",
+      "previousType": "family",
+      "previousLabel": "祖孙",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        742
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "shirahoshi",
+      "previousType": "ally",
+      "previousLabel": "誓言的约定",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        653
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "rebecca",
+      "previousType": "ally",
+      "previousLabel": "救命恩人/盟友",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        722
+      ]
+    },
+    {
+      "source": "wapol",
+      "target": "vivi",
+      "previousType": "enemy",
+      "previousLabel": "曾恶意欺辱",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        142
+      ]
+    },
+    {
+      "source": "wapol",
+      "target": "chopper",
+      "previousType": "enemy",
+      "previousLabel": "深恶痛绝的旧王",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        151
+      ]
+    },
+    {
+      "source": "blackbeard",
+      "target": "shiryu",
+      "previousType": "crew",
+      "previousLabel": "船长与麾下剑士",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        549
+      ]
+    },
+    {
+      "source": "shiryu",
+      "target": "aokiji",
+      "previousType": "ally",
+      "previousLabel": "同为黑胡子海贼团干部",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1081
+      ]
+    },
+    {
+      "source": "shiryu",
+      "target": "garp",
+      "previousType": "enemy",
+      "previousLabel": "在蜂巢岛重创其",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1087
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "moria",
+      "previousType": "enemy",
+      "previousLabel": "曾经在新世界的宿敌",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        456
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "moria",
+      "previousType": "enemy",
+      "previousLabel": "击败(恐怖三桅帆船)",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        481
+      ]
+    },
+    {
+      "source": "jinbe",
+      "target": "moria",
+      "previousType": "enemy",
+      "previousLabel": "前同僚(王下七武海)/顶上战争交手",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        559
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "moria",
+      "previousType": "enemy",
+      "previousLabel": "顶上战争受命抹杀其",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        581
+      ]
+    },
+    {
+      "source": "blackbeard",
+      "target": "moria",
+      "previousType": "enemy",
+      "previousLabel": "在其地盘发生冲突/剥夺手下能力",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        925
+      ]
+    },
+    {
+      "source": "sabo",
+      "target": "ace",
+      "previousType": "family",
+      "previousLabel": "结拜兄弟",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        585
+      ]
+    },
+    {
+      "source": "roger",
+      "target": "ace",
+      "previousType": "family",
+      "previousLabel": "亲生父子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        550
+      ]
+    },
+    {
+      "source": "garp",
+      "target": "ace",
+      "previousType": "family",
+      "previousLabel": "将其代为抚养长大",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        551
+      ]
+    },
+    {
+      "source": "marco",
+      "target": "ace",
+      "previousType": "crew",
+      "previousLabel": "同生共死战友",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        552
+      ]
+    },
+    {
+      "source": "jinbe",
+      "target": "ace",
+      "previousType": "ally",
+      "previousLabel": "大战五天五夜后成挚友",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        552
+      ]
+    },
+    {
+      "source": "ace",
+      "target": "shanks",
+      "previousType": "ally",
+      "previousLabel": "曾特意登门拜访道谢",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        552
+      ]
+    },
+    {
+      "source": "ace",
+      "target": "yamato",
+      "previousType": "ally",
+      "previousLabel": "在和之国结下深厚友谊",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        999
+      ]
+    },
+    {
+      "source": "smoker",
+      "target": "ace",
+      "previousType": "rival",
+      "previousLabel": "阿拉巴斯坦短暂交手",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        159
+      ]
+    },
+    {
+      "source": "buggy",
+      "target": "ace",
+      "previousType": "ally",
+      "previousLabel": "曾误入其船开宴会",
+      "seedGroup": false,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "ace",
+      "previousType": "enemy",
+      "previousLabel": "顶上战争短暂交锋",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        572
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "kuina",
+      "previousType": "rival",
+      "previousLabel": "童年剑术对手与誓言源头",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        5
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "tashigi",
+      "previousType": "rival",
+      "previousLabel": "外貌相似引发的剑士纠葛",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        97
+      ]
+    },
+    {
+      "source": "sanji",
+      "target": "zeff",
+      "previousType": "mentor",
+      "previousLabel": "料理与骑士道的恩师",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        58
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "kaya",
+      "previousType": "ally",
+      "previousLabel": "西罗布村时期的重要友人",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        24
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "arlong",
+      "previousType": "enemy",
+      "previousLabel": "可可亚西村压迫者与被压迫者",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        79
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "hiriluk",
+      "previousType": "family",
+      "previousLabel": "精神上的父子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        145
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "kureha",
+      "previousType": "mentor",
+      "previousLabel": "医学导师",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        154
+      ]
+    },
+    {
+      "source": "law",
+      "target": "corazon",
+      "previousType": "mentor",
+      "previousLabel": "改变罗命运的恩人",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "sanji",
+      "target": "pudding",
+      "previousType": "lover",
+      "previousLabel": "万国篇情感纠葛",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        902
+      ]
+    },
+    {
+      "source": "momonosuke",
+      "target": "hiyori",
+      "previousType": "family",
+      "previousLabel": "光月兄妹",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        938
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "toki",
+      "previousType": "lover",
+      "previousLabel": "夫妻",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        965
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "momonosuke",
+      "previousType": "family",
+      "previousLabel": "父子",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        819
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "hiyori",
+      "previousType": "family",
+      "previousLabel": "父女",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        965
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "orochi",
+      "previousType": "ally",
+      "previousLabel": "和之国长期统治同盟",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "momonosuke",
+      "previousType": "enemy",
+      "previousLabel": "光月家与百兽的核心敌对",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        986
+      ]
+    },
+    {
+      "source": "bigmom",
+      "target": "pudding",
+      "previousType": "family",
+      "previousLabel": "母女",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        845
+      ]
+    },
+    {
+      "source": "neptune",
+      "target": "fisher-tiger",
+      "previousType": "ally",
+      "previousLabel": "鱼人族解放与王国关联",
+      "seedGroup": false,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "jinbe",
+      "target": "fisher-tiger",
+      "previousType": "mentor",
+      "previousLabel": "太阳海贼团的继承关系",
+      "seedGroup": false,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "koala",
+      "target": "fisher-tiger",
+      "previousType": "ally",
+      "previousLabel": "被太阳海贼团保护的少女",
+      "seedGroup": false,
+      "decision": "sourced",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "nami",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        94
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "usopp",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        41
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "sanji",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        68
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "chopper",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        153
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "robin",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        218
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "franky",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        437
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "usopp",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        94
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "sanji",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        94
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "chopper",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        153
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "robin",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        218
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "franky",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        437
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "nami",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "sanji",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        68
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "chopper",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        153
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "robin",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        218
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "franky",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        437
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "usopp",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "sanji",
+      "target": "chopper",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        153
+      ]
+    },
+    {
+      "source": "sanji",
+      "target": "robin",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        218
+      ]
+    },
+    {
+      "source": "sanji",
+      "target": "franky",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        437
+      ]
+    },
+    {
+      "source": "sanji",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "sanji",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "robin",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        218
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "franky",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        437
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "robin",
+      "target": "franky",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        437
+      ]
+    },
+    {
+      "source": "robin",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "robin",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "franky",
+      "target": "brook",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        489
+      ]
+    },
+    {
+      "source": "franky",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "brook",
+      "target": "jinbe",
+      "previousType": "crew",
+      "previousLabel": "草帽一伙同船伙伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        976
+      ]
+    },
+    {
+      "source": "rayleigh",
+      "target": "oden",
+      "previousType": "crew",
+      "previousLabel": "罗杰海贼团成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        966
+      ]
+    },
+    {
+      "source": "rayleigh",
+      "target": "shanks",
+      "previousType": "crew",
+      "previousLabel": "罗杰海贼团成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        966
+      ]
+    },
+    {
+      "source": "rayleigh",
+      "target": "buggy",
+      "previousType": "crew",
+      "previousLabel": "罗杰海贼团成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        966
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "shanks",
+      "previousType": "crew",
+      "previousLabel": "罗杰海贼团成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        966
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "buggy",
+      "previousType": "crew",
+      "previousLabel": "罗杰海贼团成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        966
+      ]
+    },
+    {
+      "source": "shanks",
+      "target": "buggy",
+      "previousType": "crew",
+      "previousLabel": "罗杰海贼团成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        19
+      ]
+    },
+    {
+      "source": "whitebeard",
+      "target": "izo",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "marco",
+      "target": "jozu",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "marco",
+      "target": "izo",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "marco",
+      "target": "oden",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "jozu",
+      "target": "ace",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        553
+      ]
+    },
+    {
+      "source": "jozu",
+      "target": "izo",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "jozu",
+      "target": "oden",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "ace",
+      "target": "izo",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        553
+      ]
+    },
+    {
+      "source": "ace",
+      "target": "oden",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "izo",
+      "target": "oden",
+      "previousType": "crew",
+      "previousLabel": "白胡子海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "beckman",
+      "target": "yasopp",
+      "previousType": "crew",
+      "previousLabel": "红发海贼团同伴",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "aokiji",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        564
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "fujitora",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        793
+      ]
+    },
+    {
+      "source": "akainu",
+      "target": "greenbull",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "akainu",
+      "target": "garp",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "akainu",
+      "target": "sengoku",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "akainu",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "akainu",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "akainu",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "akainu",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "akainu",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "kizaru",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        564
+      ]
+    },
+    {
+      "source": "aokiji",
+      "target": "fujitora",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "greenbull",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "garp",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1087,
+        1088
+      ]
+    },
+    {
+      "source": "aokiji",
+      "target": "sengoku",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        699
+      ]
+    },
+    {
+      "source": "aokiji",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "aokiji",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "fujitora",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "greenbull",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "garp",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "sengoku",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kizaru",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "greenbull",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "garp",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "sengoku",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "fujitora",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "greenbull",
+      "target": "garp",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "greenbull",
+      "target": "sengoku",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "greenbull",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "greenbull",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "greenbull",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "greenbull",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "greenbull",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "garp",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "garp",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "garp",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1088
+      ]
+    },
+    {
+      "source": "garp",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sengoku",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sengoku",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sengoku",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sengoku",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "smoker",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "smoker",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "smoker",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "smoker",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tashigi",
+      "target": "koby",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tashigi",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tashigi",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "koby",
+      "target": "helmeppo",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1088
+      ]
+    },
+    {
+      "source": "koby",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "helmeppo",
+      "target": "kong",
+      "previousType": "ally",
+      "previousLabel": "海军体系同僚",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "dragon",
+      "target": "kuma",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1097
+      ]
+    },
+    {
+      "source": "dragon",
+      "target": "koala",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sabo",
+      "target": "ivankov",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sabo",
+      "target": "kuma",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sabo",
+      "target": "koala",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "ivankov",
+      "target": "kuma",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1097
+      ]
+    },
+    {
+      "source": "ivankov",
+      "target": "koala",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kuma",
+      "target": "koala",
+      "previousType": "crew",
+      "previousLabel": "革命军同伴",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "saturn",
+      "target": "mars",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "saturn",
+      "target": "warcury",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "saturn",
+      "target": "nusjuro",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "saturn",
+      "target": "jupiter",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "mars",
+      "target": "warcury",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "mars",
+      "target": "nusjuro",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "mars",
+      "target": "jupiter",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "warcury",
+      "target": "nusjuro",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "warcury",
+      "target": "jupiter",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "nusjuro",
+      "target": "jupiter",
+      "previousType": "ally",
+      "previousLabel": "世界政府最高权力体系",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1085
+      ]
+    },
+    {
+      "source": "lucci",
+      "target": "kaku",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        348
+      ]
+    },
+    {
+      "source": "lucci",
+      "target": "kalifa",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "lucci",
+      "target": "blueno",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "lucci",
+      "target": "jabra",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "kaku",
+      "target": "kalifa",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "kaku",
+      "target": "blueno",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "kaku",
+      "target": "jabra",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "kaku",
+      "target": "spandam",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kalifa",
+      "target": "blueno",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "kalifa",
+      "target": "jabra",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "kalifa",
+      "target": "spandam",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "blueno",
+      "target": "jabra",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        389
+      ]
+    },
+    {
+      "source": "blueno",
+      "target": "spandam",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "jabra",
+      "target": "spandam",
+      "previousType": "ally",
+      "previousLabel": "CP机关相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vivi",
+      "target": "cobra",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        163
+      ]
+    },
+    {
+      "source": "vivi",
+      "target": "pell",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        208
+      ]
+    },
+    {
+      "source": "vivi",
+      "target": "igaram",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        110
+      ]
+    },
+    {
+      "source": "vivi",
+      "target": "kohza",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        207
+      ]
+    },
+    {
+      "source": "cobra",
+      "target": "pell",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "cobra",
+      "target": "igaram",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "cobra",
+      "target": "kohza",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "pell",
+      "target": "igaram",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "pell",
+      "target": "kohza",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "igaram",
+      "target": "kohza",
+      "previousType": "ally",
+      "previousLabel": "阿拉巴斯坦王国阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "crocodile",
+      "target": "mr-1-daz-bones",
+      "previousType": "ally",
+      "previousLabel": "巴洛克工作社相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "crocodile",
+      "target": "mr-2-bon-clay",
+      "previousType": "ally",
+      "previousLabel": "巴洛克工作社相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "crocodile",
+      "target": "mr-3-galdino",
+      "previousType": "ally",
+      "previousLabel": "巴洛克工作社相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "mr-1-daz-bones",
+      "target": "mr-2-bon-clay",
+      "previousType": "ally",
+      "previousLabel": "巴洛克工作社相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "mr-1-daz-bones",
+      "target": "mr-3-galdino",
+      "previousType": "ally",
+      "previousLabel": "巴洛克工作社相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "mr-2-bon-clay",
+      "target": "mr-3-galdino",
+      "previousType": "ally",
+      "previousLabel": "巴洛克工作社相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "doflamingo",
+      "target": "vergo",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        700
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "monet",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        700
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "sugar",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        755
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "senor-pink",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "trebol",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "pica",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "diamante",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "doflamingo",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "monet",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        700
+      ]
+    },
+    {
+      "source": "vergo",
+      "target": "sugar",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "senor-pink",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "trebol",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "pica",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "diamante",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "sugar",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "senor-pink",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "trebol",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "pica",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "diamante",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sugar",
+      "target": "senor-pink",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "sugar",
+      "target": "trebol",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        755
+      ]
+    },
+    {
+      "source": "sugar",
+      "target": "pica",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        755
+      ]
+    },
+    {
+      "source": "sugar",
+      "target": "diamante",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        755
+      ]
+    },
+    {
+      "source": "sugar",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "senor-pink",
+      "target": "trebol",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "senor-pink",
+      "target": "pica",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "senor-pink",
+      "target": "diamante",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "senor-pink",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "trebol",
+      "target": "pica",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "trebol",
+      "target": "diamante",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "trebol",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "pica",
+      "target": "diamante",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        767
+      ]
+    },
+    {
+      "source": "pica",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "diamante",
+      "target": "corazon",
+      "previousType": "ally",
+      "previousLabel": "唐吉诃德家族相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "riku",
+      "target": "viola",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        728
+      ]
+    },
+    {
+      "source": "riku",
+      "target": "rebecca",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        742
+      ]
+    },
+    {
+      "source": "riku",
+      "target": "kyros",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "riku",
+      "target": "leo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "riku",
+      "target": "cavendish",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "riku",
+      "target": "bartolomeo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "riku",
+      "target": "sai",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "viola",
+      "target": "rebecca",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        728
+      ]
+    },
+    {
+      "source": "viola",
+      "target": "kyros",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "viola",
+      "target": "leo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "viola",
+      "target": "cavendish",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "viola",
+      "target": "bartolomeo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "viola",
+      "target": "sai",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "rebecca",
+      "target": "kyros",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        742
+      ]
+    },
+    {
+      "source": "rebecca",
+      "target": "leo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "rebecca",
+      "target": "cavendish",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "rebecca",
+      "target": "bartolomeo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "rebecca",
+      "target": "sai",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kyros",
+      "target": "leo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kyros",
+      "target": "cavendish",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kyros",
+      "target": "bartolomeo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kyros",
+      "target": "sai",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "leo",
+      "target": "cavendish",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        800
+      ]
+    },
+    {
+      "source": "leo",
+      "target": "bartolomeo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        800
+      ]
+    },
+    {
+      "source": "leo",
+      "target": "sai",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        800
+      ]
+    },
+    {
+      "source": "cavendish",
+      "target": "bartolomeo",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        800
+      ]
+    },
+    {
+      "source": "cavendish",
+      "target": "sai",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        800
+      ]
+    },
+    {
+      "source": "bartolomeo",
+      "target": "sai",
+      "previousType": "ally",
+      "previousLabel": "德雷斯罗萨解放同盟",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        800
+      ]
+    },
+    {
+      "source": "bigmom",
+      "target": "perospero",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "bigmom",
+      "target": "cracker",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "bigmom",
+      "target": "smoothie",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "bigmom",
+      "target": "oven",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "bigmom",
+      "target": "daifuku",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "katakuri",
+      "target": "perospero",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "katakuri",
+      "target": "cracker",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "katakuri",
+      "target": "smoothie",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "katakuri",
+      "target": "oven",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "katakuri",
+      "target": "daifuku",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "katakuri",
+      "target": "pudding",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "perospero",
+      "target": "cracker",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "perospero",
+      "target": "smoothie",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "perospero",
+      "target": "oven",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "perospero",
+      "target": "daifuku",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "perospero",
+      "target": "pudding",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "cracker",
+      "target": "smoothie",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "cracker",
+      "target": "oven",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "cracker",
+      "target": "daifuku",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "cracker",
+      "target": "pudding",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "smoothie",
+      "target": "oven",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "smoothie",
+      "target": "daifuku",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "smoothie",
+      "target": "pudding",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "oven",
+      "target": "daifuku",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "oven",
+      "target": "pudding",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "daifuku",
+      "target": "pudding",
+      "previousType": "family",
+      "previousLabel": "夏洛特家族成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        869
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "king",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1035
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "queen",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        951
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "jack",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        951
+      ]
+    },
+    {
+      "source": "kaido",
+      "target": "x-drake",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kaido",
+      "target": "apoo",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kaido",
+      "target": "hawkins",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "king",
+      "target": "queen",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        925
+      ]
+    },
+    {
+      "source": "king",
+      "target": "jack",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        925
+      ]
+    },
+    {
+      "source": "king",
+      "target": "x-drake",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "king",
+      "target": "apoo",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "king",
+      "target": "hawkins",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "king",
+      "target": "orochi",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "queen",
+      "target": "jack",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        925
+      ]
+    },
+    {
+      "source": "queen",
+      "target": "x-drake",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "queen",
+      "target": "apoo",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "queen",
+      "target": "hawkins",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "queen",
+      "target": "orochi",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "jack",
+      "target": "x-drake",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "jack",
+      "target": "apoo",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "jack",
+      "target": "hawkins",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "jack",
+      "target": "orochi",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "x-drake",
+      "target": "apoo",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        998
+      ]
+    },
+    {
+      "source": "x-drake",
+      "target": "hawkins",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "x-drake",
+      "target": "orochi",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "apoo",
+      "target": "hawkins",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "apoo",
+      "target": "orochi",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hawkins",
+      "target": "orochi",
+      "previousType": "ally",
+      "previousLabel": "百兽海贼团及和之国盟友",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "oden",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        819
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "hiyori",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        965
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "toki",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        965
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "kanjuro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "inuarashi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        970
+      ]
+    },
+    {
+      "source": "oden",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        964
+      ]
+    },
+    {
+      "source": "momonosuke",
+      "target": "hiyori",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        938
+      ]
+    },
+    {
+      "source": "momonosuke",
+      "target": "toki",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        967
+      ]
+    },
+    {
+      "source": "momonosuke",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        822
+      ]
+    },
+    {
+      "source": "momonosuke",
+      "target": "kanjuro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "momonosuke",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "momonosuke",
+      "target": "inuarashi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        822
+      ]
+    },
+    {
+      "source": "momonosuke",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        822
+      ]
+    },
+    {
+      "source": "momonosuke",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "momonosuke",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "momonosuke",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "momonosuke",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiyori",
+      "target": "toki",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        967
+      ]
+    },
+    {
+      "source": "hiyori",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiyori",
+      "target": "kanjuro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiyori",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiyori",
+      "target": "inuarashi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiyori",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiyori",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiyori",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        973
+      ]
+    },
+    {
+      "source": "hiyori",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        953
+      ]
+    },
+    {
+      "source": "hiyori",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "kanjuro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "inuarashi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "toki",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kinemon",
+      "target": "kanjuro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        974
+      ]
+    },
+    {
+      "source": "kinemon",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kinemon",
+      "target": "inuarashi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kinemon",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kinemon",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kinemon",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kinemon",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kinemon",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kanjuro",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kanjuro",
+      "target": "inuarashi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kanjuro",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kanjuro",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kanjuro",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kanjuro",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kanjuro",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "raizo",
+      "target": "inuarashi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "raizo",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "raizo",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "raizo",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "raizo",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "raizo",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "inuarashi",
+      "target": "nekomamushi",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "inuarashi",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "inuarashi",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "inuarashi",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "inuarashi",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "nekomamushi",
+      "target": "ashura-doji",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "nekomamushi",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "nekomamushi",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "nekomamushi",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "ashura-doji",
+      "target": "denjiro",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "ashura-doji",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "ashura-doji",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "denjiro",
+      "target": "kawamatsu",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "denjiro",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "kawamatsu",
+      "target": "izo",
+      "previousType": "ally",
+      "previousLabel": "光月家与赤鞘阵营",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        992
+      ]
+    },
+    {
+      "source": "blackbeard",
+      "target": "aokiji",
+      "previousType": "crew",
+      "previousLabel": "黑胡子海贼团相关成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1081
+      ]
+    },
+    {
+      "source": "shiryu",
+      "target": "aokiji",
+      "previousType": "crew",
+      "previousLabel": "黑胡子海贼团相关成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1081
+      ]
+    },
+    {
+      "source": "arlong",
+      "target": "hatchan",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "arlong",
+      "target": "hody-jones",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "arlong",
+      "target": "fisher-tiger",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "arlong",
+      "target": "jinbe",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "hatchan",
+      "target": "hody-jones",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hatchan",
+      "target": "fisher-tiger",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "hatchan",
+      "target": "jinbe",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "hody-jones",
+      "target": "fisher-tiger",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "hody-jones",
+      "target": "jinbe",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "fisher-tiger",
+      "target": "jinbe",
+      "previousType": "ally",
+      "previousLabel": "鱼人族与太阳海贼团相关人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        623
+      ]
+    },
+    {
+      "source": "moria",
+      "target": "perona",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船相关成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        449
+      ]
+    },
+    {
+      "source": "moria",
+      "target": "hogback",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船相关成员",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        449
+      ]
+    },
+    {
+      "source": "perona",
+      "target": "hogback",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船相关成员",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "enel",
+      "target": "wyper",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        275
+      ]
+    },
+    {
+      "source": "enel",
+      "target": "gan-fall",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        274
+      ]
+    },
+    {
+      "source": "enel",
+      "target": "noland",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "enel",
+      "target": "kalgara",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "wyper",
+      "target": "gan-fall",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        300
+      ]
+    },
+    {
+      "source": "wyper",
+      "target": "noland",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "wyper",
+      "target": "kalgara",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        292
+      ]
+    },
+    {
+      "source": "gan-fall",
+      "target": "noland",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "gan-fall",
+      "target": "kalgara",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "noland",
+      "target": "kalgara",
+      "previousType": "ally",
+      "previousLabel": "空岛篇核心关联人物",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        291
+      ]
+    },
+    {
+      "source": "law",
+      "target": "kid",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1001
+      ]
+    },
+    {
+      "source": "law",
+      "target": "killer",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1001
+      ]
+    },
+    {
+      "source": "law",
+      "target": "bonney",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "bege",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "x-drake",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "apoo",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "hawkins",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kid",
+      "target": "killer",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        498,
+        1001
+      ]
+    },
+    {
+      "source": "kid",
+      "target": "bonney",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kid",
+      "target": "bege",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kid",
+      "target": "x-drake",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kid",
+      "target": "apoo",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        980
+      ]
+    },
+    {
+      "source": "kid",
+      "target": "hawkins",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "killer",
+      "target": "bonney",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "killer",
+      "target": "bege",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "killer",
+      "target": "x-drake",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "killer",
+      "target": "apoo",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "killer",
+      "target": "hawkins",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        1029
+      ]
+    },
+    {
+      "source": "bonney",
+      "target": "bege",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "bonney",
+      "target": "x-drake",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "bonney",
+      "target": "apoo",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "bonney",
+      "target": "hawkins",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "bege",
+      "target": "x-drake",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "bege",
+      "target": "apoo",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "bege",
+      "target": "hawkins",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "x-drake",
+      "target": "apoo",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        998
+      ]
+    },
+    {
+      "source": "x-drake",
+      "target": "hawkins",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "apoo",
+      "target": "hawkins",
+      "previousType": "rival",
+      "previousLabel": "最恶世代同期竞争者",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "alvida",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        2
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "kuro",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        40
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "don-krieg",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        66
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "arlong",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        93
+      ]
+    },
+    {
+      "source": "alvida",
+      "target": "kuro",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "alvida",
+      "target": "don-krieg",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "alvida",
+      "target": "arlong",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kuro",
+      "target": "don-krieg",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kuro",
+      "target": "arlong",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "don-krieg",
+      "target": "arlong",
+      "previousType": "enemy",
+      "previousLabel": "东海篇直接敌对",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "camie",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "hatchan",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        502
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "duval",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "camie",
+      "target": "hatchan",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        501
+      ]
+    },
+    {
+      "source": "camie",
+      "target": "duval",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "camie",
+      "target": "rayleigh",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hatchan",
+      "target": "duval",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hatchan",
+      "target": "rayleigh",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "duval",
+      "target": "rayleigh",
+      "previousType": "ally",
+      "previousLabel": "香波地群岛协同行动",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "franky",
+      "target": "tom",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        355
+      ]
+    },
+    {
+      "source": "franky",
+      "target": "iceburg",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        355
+      ]
+    },
+    {
+      "source": "franky",
+      "target": "paulie",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "franky",
+      "target": "kokoro",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        355
+      ]
+    },
+    {
+      "source": "tom",
+      "target": "iceburg",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        355
+      ]
+    },
+    {
+      "source": "tom",
+      "target": "paulie",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tom",
+      "target": "kokoro",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        355
+      ]
+    },
+    {
+      "source": "iceburg",
+      "target": "paulie",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        365
+      ]
+    },
+    {
+      "source": "iceburg",
+      "target": "kokoro",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        355
+      ]
+    },
+    {
+      "source": "paulie",
+      "target": "kokoro",
+      "previousType": "ally",
+      "previousLabel": "水之都造船师关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        100
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "caesar-clown",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        692
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "monet",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "vergo",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        822
+      ]
+    },
+    {
+      "source": "law",
+      "target": "smoker",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        698
+      ]
+    },
+    {
+      "source": "law",
+      "target": "tashigi",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "caesar-clown",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "monet",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "vergo",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        672
+      ]
+    },
+    {
+      "source": "law",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "law",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        822
+      ]
+    },
+    {
+      "source": "smoker",
+      "target": "caesar-clown",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "smoker",
+      "target": "monet",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "smoker",
+      "target": "vergo",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        690
+      ]
+    },
+    {
+      "source": "smoker",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "smoker",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tashigi",
+      "target": "caesar-clown",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tashigi",
+      "target": "monet",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        687
+      ]
+    },
+    {
+      "source": "tashigi",
+      "target": "vergo",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tashigi",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tashigi",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "caesar-clown",
+      "target": "monet",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "caesar-clown",
+      "target": "vergo",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "caesar-clown",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "caesar-clown",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "monet",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "vergo",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "庞克哈萨德事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "inuarashi",
+      "target": "carrot",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "inuarashi",
+      "target": "pedro",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "nekomamushi",
+      "target": "carrot",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "nekomamushi",
+      "target": "pedro",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "carrot",
+      "target": "pedro",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "carrot",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "carrot",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "pedro",
+      "target": "raizo",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "pedro",
+      "target": "kinemon",
+      "previousType": "ally",
+      "previousLabel": "佐乌与毛皮族关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "zoro",
+      "target": "ryuma",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        467
+      ]
+    },
+    {
+      "source": "zoro",
+      "target": "moria",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "zoro",
+      "target": "perona",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "zoro",
+      "target": "hogback",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "zoro",
+      "target": "brook",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        480
+      ]
+    },
+    {
+      "source": "ryuma",
+      "target": "moria",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "ryuma",
+      "target": "perona",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "ryuma",
+      "target": "hogback",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "ryuma",
+      "target": "brook",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        459
+      ]
+    },
+    {
+      "source": "moria",
+      "target": "brook",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "perona",
+      "target": "brook",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hogback",
+      "target": "brook",
+      "previousType": "ally",
+      "previousLabel": "恐怖三桅帆船事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "luffy",
+      "target": "ace",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        159,
+        587
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "tama",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        918
+      ]
+    },
+    {
+      "source": "luffy",
+      "target": "yamato",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "ace",
+      "target": "tama",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        911
+      ]
+    },
+    {
+      "source": "ace",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tama",
+      "target": "yamato",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "tama",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "yamato",
+      "target": "momonosuke",
+      "previousType": "ally",
+      "previousLabel": "和之国承诺与继承关联",
+      "seedGroup": true,
+      "decision": "sourced",
+      "evidenceChapters": [
+        1000
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "hiriluk",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        145,
+        148
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "kureha",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        154
+      ]
+    },
+    {
+      "source": "chopper",
+      "target": "dalton",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "chopper",
+      "target": "wapol",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        151
+      ]
+    },
+    {
+      "source": "hiriluk",
+      "target": "kureha",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiriluk",
+      "target": "dalton",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "hiriluk",
+      "target": "wapol",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        145
+      ]
+    },
+    {
+      "source": "kureha",
+      "target": "dalton",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "kureha",
+      "target": "wapol",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "excluded",
+      "evidenceChapters": []
+    },
+    {
+      "source": "dalton",
+      "target": "wapol",
+      "previousType": "ally",
+      "previousLabel": "磁鼓岛事件关联",
+      "seedGroup": true,
+      "decision": "reclassified",
+      "evidenceChapters": [
+        145
+      ]
+    }
+  ]
+}

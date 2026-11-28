@@ -8,17 +8,53 @@
     "jinbe"
   ],
   "factions": [
+    "sun-pirates",
+    "faction-13",
     "faction-01"
   ],
   "bounty": 1100000000,
   "fruit": null,
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "鱼人岛·鱼人街",
   "firstArc": "marineford",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "草帽海贼团舵手，前王下七武海，鲸鲨鱼人。",
-  "bio": "甚平（Jinbe）草帽海贼团舵手，前王下七武海，鲸鲨鱼人。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、月光·莫利亚、波特卡斯·D·艾斯、费舍尔·泰格等形成同船、敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/jinbe.webp"
+  "bio": "甚平继承太阳海贼团的责任，也曾背负七武海的身份。他在推进城和顶上战争帮助路飞，离开大妈旗下后最终担任草帽一伙的舵手。",
+  "avatar": "/avatars/jinbe.webp",
+  "reference": {
+    "title": "吉貝爾",
+    "revision": 54011,
+    "debut": 528,
+    "boxRevision": 47664
+  },
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 528,
+      "name": "甚平",
+      "description": "被关在推进城的鱼人，为阻止大战拒绝海军征召。",
+      "aliases": [
+        "甚平"
+      ]
+    },
+    {
+      "chapter": 976,
+      "factions": [
+        "faction-01"
+      ]
+    },
+    {
+      "chapter": 1058,
+      "bounty": 1100000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6d71e1c8731f86aa"
+  }
 }

@@ -9,7 +9,7 @@
     "Jewelry Bonney"
   ],
   "factions": [
-    "faction-15"
+    "bonney-pirates"
   ],
   "bounty": 320000000,
   "fruit": {
@@ -18,12 +18,42 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "玛丽乔亚",
   "firstArc": "sabaody",
   "lastArc": null,
   "status": "alive",
   "importance": 8,
   "description": "波妮海贼团船长，岁岁果实能力者，大熊的养女。",
-  "bio": "乔艾莉·波妮是最恶世代成员之一，也是与巴索罗缪·大熊关系极深的人物。她的岁岁果实能力和身世线索，使她在蛋头岛篇与贝加庞克、五老星和世界政府产生强烈关联。图谱中，波妮连接超新星、大熊家族线和蛋头岛真相，是后期剧情的重要情感核心。",
-  "avatar": "/avatars/bonney.webp"
+  "bio": "波妮以超新星船长的身份抵达香波地。为了弄清养父熊失去自我的原因，她追到蛋头岛，在贝加庞克留下的记忆中见证父亲曾为她作出的选择。",
+  "avatar": "/avatars/bonney.webp",
+  "reference": {
+    "title": "珠寶·波妮",
+    "revision": 56657,
+    "debut": 498
+  },
+  "history": [
+    {
+      "chapter": 498,
+      "name": "珠宝·波妮",
+      "description": "在香波地群岛集结的十一位超新星之一。",
+      "aliases": [
+        "珠宝·波妮"
+      ],
+      "factions": [
+        "bonney-pirates"
+      ]
+    },
+    {
+      "chapter": 1102,
+      "name": "珠宝·波妮",
+      "description": "在蛋头岛读到养父熊留下的记忆，得知他的选择。",
+      "aliases": [
+        "珠宝·波妮"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "62bb11ee27a6ff28"
+  }
 }

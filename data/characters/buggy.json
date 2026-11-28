@@ -17,12 +17,37 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "新四皇，十字工会表面上的首领。",
-  "bio": "巴基曾是罗杰海贼团见习船员，后来以意外和声望叠加成为新四皇，并在十字工会中站到聚光灯下。他与香克斯有旧识与竞争关系，也与鹰眼、克洛克达尔形成微妙同盟。图谱中，巴基是喜剧性与世界格局交错的节点，连接罗杰遗产、七武海余波和新四皇秩序。",
-  "avatar": "/avatars/buggy.webp"
+  "bio": "巴基年轻时与香克斯同为罗杰船上的见习生。离船后他与路飞数度相遇，又因一连串误解成为十字公会公开推举的首领。",
+  "avatar": "/avatars/buggy.webp",
+  "reference": {
+    "title": "巴其",
+    "revision": 51859,
+    "debut": 9,
+    "boxRevision": 49786
+  },
+  "history": [
+    {
+      "chapter": 9,
+      "name": "巴基",
+      "description": "在漫画第 9 话登场。"
+    },
+    {
+      "chapter": 11,
+      "fruit": {
+        "name": "四分五裂果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "e689405a2903ce77"
+  }
 }

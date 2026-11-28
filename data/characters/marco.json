@@ -16,13 +16,35 @@
     "type": "zoan-mythical",
     "awakened": false
   },
-  "haki": [],
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
   "origin": null,
-  "firstArc": "marineford",
+  "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "白胡子海贼团第一队队长兼船医，“不死鸟”。",
-  "bio": "马尔科（Marco）白胡子海贼团第一队队长兼船医，“不死鸟”。罗格镇/东海篇是其图谱登场切片，所属线索集中在白胡子海贼团，未记录恶魔果实能力。在关系网络中，与爱德华·纽盖特、波特卡斯·D·艾斯、乔兹、以藏等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/marco.webp"
+  "bio": "马尔科领着白胡子海贼团第一队，兼任船医。顶上战争后他仍照看故乡留下的牵挂，后来又前往和之国，帮助讨伐凯多的一方。",
+  "avatar": "/avatars/marco.webp",
+  "reference": {
+    "title": "馬可",
+    "revision": 55196,
+    "debut": 234
+  },
+  "history": [
+    {
+      "chapter": 234,
+      "name": "马尔科",
+      "description": "在漫画第 234 话登场。",
+      "factions": [
+        "faction-03"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "0a32fbbe9f468a60"
+  }
 }

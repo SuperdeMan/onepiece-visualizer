@@ -8,21 +8,38 @@
     "trebol"
   ],
   "factions": [
-    "faction-20"
+    "faction-20",
+    "donquixote"
   ],
-  "bounty": null,
+  "bounty": 99000000,
   "fruit": {
     "name": "黏黏果实",
     "type": "paramecia",
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "北海",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "唐吉诃德家族最高干部之一。",
-  "bio": "托雷波尔（Trebol）唐吉诃德家族最高干部之一。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、莫奈、砂糖等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/trebol.webp"
+  "bio": "托雷波尔自多弗朗明哥年幼时便追随他，后来成为家族最高干部。在德雷斯罗萨，他守护砂糖，又参与王宫中的最后交锋。",
+  "avatar": "/avatars/trebol.webp",
+  "reference": {
+    "title": "托雷波爾",
+    "revision": 54039,
+    "debut": 700
+  },
+  "history": [
+    {
+      "chapter": 700,
+      "name": "托雷波尔",
+      "description": "在漫画第 700 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "a3d336e723eef8a6"
+  }
 }

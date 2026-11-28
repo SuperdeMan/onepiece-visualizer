@@ -8,6 +8,8 @@
     "crocodile"
   ],
   "factions": [
+    "baroque",
+    "faction-13",
     "faction-07"
   ],
   "bounty": 1965000000,
@@ -17,12 +19,40 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "前王下七武海，十字工会幕后真正的组织者之一。",
-  "bio": "克洛克达尔是前王下七武海，曾以巴洛克工作社操纵阿拉巴斯坦危机，后来成为十字工会幕后核心之一。他与路飞、多弗朗明哥、巴基、鹰眼等人形成复杂关系。图谱中，克洛克达尔连接早期大反派、七武海体系和新世界地下权力，是野心型角色的典型节点。",
-  "avatar": "/avatars/crocodile.webp"
+  "bio": "克洛克达尔以巴洛克工作社为工具策动阿拉巴斯坦内战。败于路飞后被关进推进城，后来越狱并与米霍克共同筹划十字公会。",
+  "avatar": "/avatars/crocodile.webp",
+  "reference": {
+    "title": "克洛克達爾",
+    "revision": 55799,
+    "debut": 126,
+    "boxRevision": 50455
+  },
+  "history": [
+    {
+      "chapter": 126,
+      "name": "克洛克达尔",
+      "description": "在漫画第 126 话登场。"
+    },
+    {
+      "chapter": 155,
+      "fruit": {
+        "name": "沙沙果实",
+        "type": "logia",
+        "awakened": false
+      },
+      "factions": [
+        "baroque"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "5e961b2d318ae3e3"
+  }
 }

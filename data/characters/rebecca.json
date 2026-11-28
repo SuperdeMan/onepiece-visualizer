@@ -12,13 +12,31 @@
   ],
   "bounty": null,
   "fruit": null,
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色"
+  ],
+  "origin": "伟大航路德雷斯罗萨王国",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "德雷斯罗萨王国王女，居鲁士的女儿，竞技场的“不败之女”。",
-  "bio": "蕾贝卡（Rebecca）德雷斯罗萨王国王女，居鲁士的女儿，竞技场的“不败之女”。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、蒙其·D·魯夫、维奥莱特、居鲁士等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/rebecca.webp"
+  "bio": "蕾贝卡在德雷斯罗萨的竞技场长大，受到玩具士兵保护。玩具们恢复原状时，她才重新面对自己与居鲁士、力库王之间的亲情。",
+  "avatar": "/avatars/rebecca.webp",
+  "reference": {
+    "title": "蕾貝卡",
+    "revision": 48507,
+    "debut": 704
+  },
+  "history": [
+    {
+      "chapter": 704,
+      "name": "蕾贝卡",
+      "description": "在漫画第 704 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "fd10c466ae9b0a76"
+  }
 }

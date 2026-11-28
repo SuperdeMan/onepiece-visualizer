@@ -13,12 +13,28 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "阿拉巴斯坦王国",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 4,
   "description": "阿拉巴斯坦王国护卫队长，薇薇的忠诚护卫。",
-  "bio": "伊卡莱姆（Igaram）阿拉巴斯坦王国护卫队长，薇薇的忠诚护卫。阿拉巴斯坦是其图谱登场切片，所属线索集中在阿拉巴斯坦王国，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、奈菲鲁塔莉·寇布拉、贝尔、寇沙等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/igaram.webp"
+  "bio": "伊卡莱姆为调查阿拉巴斯坦危机，和薇薇一起潜入巴洛克工作社。身份暴露后，他试图引开追兵，给公主争取逃脱与返乡的机会。",
+  "avatar": "/avatars/igaram.webp",
+  "reference": {
+    "title": "尹卡蘭姆",
+    "revision": 40500,
+    "debut": 106
+  },
+  "history": [
+    {
+      "chapter": 106,
+      "name": "伊卡莱姆（Mr.8）",
+      "description": "在漫画第 106 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d07ab98c8b1e9d78"
+  }
 }

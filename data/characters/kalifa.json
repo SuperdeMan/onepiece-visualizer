@@ -23,6 +23,22 @@
   "status": "alive",
   "importance": 5,
   "description": "CP9成员，泡泡果实能力者。",
-  "bio": "卡莉法（Kalifa）CP9成员，泡泡果实能力者。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与罗布·路奇、卡库、布鲁诺、加布拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kalifa.webp"
+  "bio": "卡莉法曾担任冰山的秘书，同时为 CP9 收集情报。身份揭露后她与同伴返回司法岛，并使用泡泡果实迎战追来的草帽一伙。",
+  "avatar": "/avatars/kalifa.webp",
+  "reference": {
+    "title": "卡莉法",
+    "revision": 50334,
+    "debut": 323
+  },
+  "history": [
+    {
+      "chapter": 323,
+      "name": "卡莉法",
+      "description": "在漫画第 323 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6f31ec9f84508781"
+  }
 }

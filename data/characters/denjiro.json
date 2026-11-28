@@ -19,6 +19,22 @@
   "status": "alive",
   "importance": 5,
   "description": "赤鞘九侠之一，长期潜伏等待复仇。",
-  "bio": "传次郎是赤鞘九侠之一，长期潜伏等待复仇时机，是光月阵营极具忍耐力和执行力的武士。他与御田、锦卫门、桃之助、日和、阿修罗童子、河松等人共同承接和之国的反抗线。图谱中，传次郎连接旧臣伪装、复仇计划和最终反攻，是和之国篇的隐忍型节点。",
-  "avatar": "/avatars/denjiro.webp"
+  "bio": "传次郎自幼追随御田。御田去世后，他以不同身份留在花之都，长期保护日和，直到讨伐凯多的时机到来才与其他家臣相认。",
+  "avatar": "/avatars/denjiro.webp",
+  "reference": {
+    "title": "傳二郎",
+    "revision": 50329,
+    "debut": 921
+  },
+  "history": [
+    {
+      "chapter": 921,
+      "name": "狂死郎",
+      "description": "在漫画第 921 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "2ceb1d357a55170f"
+  }
 }

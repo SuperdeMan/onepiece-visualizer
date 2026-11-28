@@ -13,12 +13,28 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "白胡子海贼团船上",
   "firstArc": "wano",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "光月御田之女，桃之助的妹妹。",
-  "bio": "光月日和（Kozuki Hiyori）光月御田之女，桃之助的妹妹。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月桃之助、光月御田、光月时等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/hiyori.webp"
+  "bio": "日和是桃之助的妹妹，留在和之国度过了漫长的隐忍岁月。河松与传次郎先后保护她，让她得以在花之都以小紫的身份生存。",
+  "avatar": "/avatars/hiyori.webp",
+  "reference": {
+    "title": "光月日和",
+    "revision": 53220,
+    "debut": 909
+  },
+  "history": [
+    {
+      "chapter": 909,
+      "name": "神秘女子",
+      "description": "在漫画第 909 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "40a0ba4eb2eb91d4"
+  }
 }

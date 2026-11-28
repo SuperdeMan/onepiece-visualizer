@@ -8,17 +8,39 @@
     "gan-fall"
   ],
   "factions": [
-    "faction-15"
+    "skypiea-guards"
   ],
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "空岛",
   "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "空岛前任神，后来协助草帽一伙。",
-  "bio": "甘·福尔（Gan Fall）空岛前任神，后来协助草帽一伙。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与艾尼路、韦柏、蒙布朗·诺兰度、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/gan-fall.webp"
+  "bio": "甘·福尔曾担任空岛的神，失去地位后仍以天空骑士的身份保护居民。他与山迪亚人长期对立，也见证双方在艾尼路败退后寻求共处。",
+  "avatar": "/avatars/gan-fall.webp",
+  "reference": {
+    "title": "甘·福爾",
+    "revision": 53992,
+    "debut": 237
+  },
+  "history": [
+    {
+      "chapter": 237,
+      "name": "甘·福尔",
+      "description": "以天空骑士的身份保护进入白海的人。",
+      "aliases": [
+        "甘·福尔"
+      ],
+      "factions": [
+        "skypiea-guards"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "3b9cb77fe84da012"
+  }
 }

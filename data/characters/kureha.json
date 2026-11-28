@@ -8,17 +8,36 @@
     "kureha"
   ],
   "factions": [
-    "faction-15"
+    "drum"
   ],
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路樱花王国（旧磁鼓王国）",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "磁鼓岛名医，乔巴的医学导师。",
-  "bio": "库蕾哈（Kureha）磁鼓岛名医，乔巴的医学导师。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与托尼托尼·乔巴、希鲁鲁克、多尔顿、瓦波尔等形成师徒、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kureha.webp"
+  "bio": "古蕾娃在希鲁鲁克离开后教导乔巴医术。她看穿乔巴想出海的心意，用自己的方式送这个学生离开冬岛。",
+  "avatar": "/avatars/kureha.webp",
+  "reference": {
+    "title": "古蕾娃",
+    "revision": 48907,
+    "debut": 134
+  },
+  "history": [
+    {
+      "chapter": 134,
+      "name": "库蕾哈",
+      "description": "在漫画第 134 话登场。",
+      "factions": [
+        "drum"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6b32073cbf344244"
+  }
 }

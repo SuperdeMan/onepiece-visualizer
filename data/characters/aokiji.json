@@ -9,6 +9,7 @@
     "Kuzan"
   ],
   "factions": [
+    "faction-02",
     "faction-10"
   ],
   "bounty": null,
@@ -17,13 +18,40 @@
     "type": "logia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "南海",
   "firstArc": "enies-lobby",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
-  "description": "前海军大将，现隶属黑胡子海贼团。",
-  "bio": "库赞，又称青雉，曾是海军大将，后来离开海军并与黑胡子海贼团产生关联。他与赤犬的理念冲突直接体现海军内部正义观的分裂，也与卡普、斯摩格、黄猿等海军人物存在复杂联系。图谱中，青雉既属于旧海军秩序，又游离于新世界暗流之间，是立场最耐人寻味的强者之一。",
-  "avatar": "/avatars/aokiji.webp"
+  "description": "原海军大将库赞。离开海军后成为黑胡子海贼团的十号船船长。",
+  "bio": "库赞在奥哈拉放走年幼的罗宾，此后一直关注她的选择。与萨卡斯基决斗落败后离开海军，他在蜂巢岛站到了昔日恩师卡普的对面。",
+  "avatar": "/avatars/aokiji.webp",
+  "reference": {
+    "title": "庫山",
+    "revision": 54002,
+    "debut": 303
+  },
+  "history": [
+    {
+      "chapter": 303,
+      "name": "库赞 (青雉)",
+      "description": "在漫画第 303 话登场。"
+    },
+    {
+      "chapter": 319,
+      "fruit": {
+        "name": "冰冻果实",
+        "type": "logia",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "3ef800cbd9db8ca6"
+  }
 }

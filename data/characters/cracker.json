@@ -10,7 +10,7 @@
   "factions": [
     "faction-12"
   ],
-  "bounty": null,
+  "bounty": 860000000,
   "fruit": {
     "name": "饼干果实",
     "type": "paramecia",
@@ -23,6 +23,22 @@
   "status": "alive",
   "importance": 6,
   "description": "甜点三将星之一，饼干果实能力者。",
-  "bio": "夏洛特·克力架是BIG MOM海贼团甜点三将星之一，饼干果实能力者。他作为夏洛特家族的重要战力，在万国篇中与路飞发生直接冲突。图谱中，克力架连接BIG MOM家族、卡塔库栗、斯慕吉、布琳等万国阵营成员，是四皇家族军事力量的代表之一。",
-  "avatar": "/avatars/cracker.webp"
+  "bio": "克力架能制造并操纵饼干士兵，是大妈海贼团的甜点三将星之一。诱惑森林一战中，娜美的雨水帮助路飞破解了士兵的坚硬外壳。",
+  "avatar": "/avatars/cracker.webp",
+  "reference": {
+    "title": "夏洛特·慨烈卡",
+    "revision": 51730,
+    "debut": 835
+  },
+  "history": [
+    {
+      "chapter": 835,
+      "name": "夏洛特·克力架",
+      "description": "在漫画第 835 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "1ed508baa0d91149"
+  }
 }

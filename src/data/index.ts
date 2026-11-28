@@ -4,7 +4,7 @@
 import type { Arc, Character, Edition, Faction, Narrative, Relation } from '../lib/schema';
 export type * from '../lib/schema';
 export const edition: Edition = {
-  "throughChapter": 1133,
+  "throughChapter": 1199,
   "reviewedOn": "2026-11-28",
   "events": [
     {
@@ -58,11 +58,281 @@ export const edition: Edition = {
       ],
       "title": "跨越二十二年的重逢",
       "text": "罗宾在艾尔巴夫再次见到奥哈拉的故人萨乌罗。"
+    },
+    {
+      "chapter": 1160,
+      "characters": [
+        "dragon",
+        "shanks"
+      ],
+      "title": "神之谷的婴儿",
+      "text": "回忆揭示，当时仍是海军士兵的龙试图带两名婴儿离开神之谷。"
+    },
+    {
+      "chapter": 1166,
+      "characters": [
+        "roger",
+        "rayleigh",
+        "garp",
+        "dragon",
+        "shanks"
+      ],
+      "title": "被带离神之谷的宝箱",
+      "text": "雷利和贾巴带人撤离。罗杰海贼团在搬上船的宝箱里发现了年幼的香克斯。"
+    },
+    {
+      "chapter": 1199,
+      "characters": [
+        "luffy",
+        "imu"
+      ],
+      "title": "艾尔巴夫的巨兵船",
+      "text": "巨兵海贼团的两名船长面临新的威胁。路飞手持雷电，出现在这场冲突中。",
+      "source": "https://www.viz.com/shonenjump/one-piece-chapter-1199/chapter/52214"
     }
-  ]
+  ],
+  "chapterRevisions": {
+    "1": 2131942,
+    "2": 2138057,
+    "5": 2048972,
+    "6": 2046355,
+    "7": 2129273,
+    "19": 1946938,
+    "24": 2137167,
+    "25": 1978435,
+    "35": 2062409,
+    "36": 1947127,
+    "40": 1947172,
+    "41": 2062411,
+    "52": 2108463,
+    "58": 2062712,
+    "64": 1947438,
+    "66": 2054039,
+    "68": 2062715,
+    "79": 2108468,
+    "85": 1947668,
+    "93": 1947760,
+    "94": 2108470,
+    "97": 2091344,
+    "100": 2134206,
+    "110": 2020719,
+    "115": 2063422,
+    "124": 2066985,
+    "142": 2118662,
+    "145": 2088932,
+    "148": 2067751,
+    "151": 2063270,
+    "152": 2020732,
+    "153": 2128553,
+    "154": 2020736,
+    "159": 2068060,
+    "163": 2020740,
+    "181": 2119150,
+    "188": 2071122,
+    "195": 2048974,
+    "207": 2075285,
+    "208": 2075286,
+    "210": 1956192,
+    "211": 2119154,
+    "215": 2120272,
+    "216": 2120247,
+    "218": 1988254,
+    "234": 2123796,
+    "274": 2080709,
+    "275": 2081248,
+    "279": 2078542,
+    "291": 2081399,
+    "292": 2078552,
+    "296": 2082681,
+    "299": 2109585,
+    "300": 2109584,
+    "348": 2101496,
+    "355": 2083035,
+    "357": 2083037,
+    "365": 2087189,
+    "366": 2083046,
+    "382": 2096275,
+    "388": 2101279,
+    "389": 2101499,
+    "398": 2108693,
+    "411": 2087593,
+    "413": 2093630,
+    "417": 2101282,
+    "427": 2126621,
+    "431": 2126980,
+    "432": 2126981,
+    "434": 2126983,
+    "437": 2131396,
+    "441": 2126988,
+    "449": 2131691,
+    "456": 2131699,
+    "459": 2131702,
+    "466": 2131710,
+    "467": 2131711,
+    "468": 2131712,
+    "480": 2131724,
+    "481": 2131725,
+    "484": 2131728,
+    "489": 2136429,
+    "495": 2136755,
+    "498": 2136756,
+    "501": 2136759,
+    "502": 2136760,
+    "505": 2136763,
+    "506": 2136764,
+    "512": 2136748,
+    "521": 2089052,
+    "523": 2123801,
+    "525": 2123802,
+    "537": 2132832,
+    "548": 2098156,
+    "549": 2110000,
+    "550": 2132834,
+    "551": 2132835,
+    "552": 2123804,
+    "553": 2123805,
+    "556": 2132837,
+    "557": 2132838,
+    "559": 2123809,
+    "564": 2123813,
+    "572": 2123820,
+    "574": 2123822,
+    "575": 2123823,
+    "576": 2129305,
+    "578": 2123826,
+    "580": 2132999,
+    "581": 2103970,
+    "585": 1947377,
+    "587": 2021736,
+    "589": 2049010,
+    "594": 2137696,
+    "597": 2070117,
+    "613": 1947409,
+    "617": 2048976,
+    "623": 2036720,
+    "626": 2051004,
+    "640": 1947439,
+    "650": 2036750,
+    "653": 2111488,
+    "668": 2021278,
+    "672": 2049302,
+    "687": 2101514,
+    "690": 2036497,
+    "692": 2018434,
+    "698": 2036502,
+    "699": 2018440,
+    "700": 2125551,
+    "722": 2036515,
+    "728": 2110090,
+    "732": 1947540,
+    "742": 2039288,
+    "755": 2099851,
+    "758": 2021182,
+    "767": 1947578,
+    "775": 1947587,
+    "777": 2021293,
+    "778": 2021294,
+    "788": 2021301,
+    "790": 1947604,
+    "793": 2117521,
+    "800": 2051551,
+    "803": 2099738,
+    "804": 1947620,
+    "819": 2095519,
+    "822": 2123834,
+    "838": 1947655,
+    "842": 1947660,
+    "845": 2074915,
+    "849": 1947667,
+    "858": 2034098,
+    "860": 2020974,
+    "869": 2000736,
+    "871": 2112149,
+    "878": 2102096,
+    "888": 1947712,
+    "896": 1947721,
+    "902": 1947729,
+    "908": 2132002,
+    "911": 2108775,
+    "918": 2018474,
+    "923": 2095725,
+    "925": 2121187,
+    "938": 2125008,
+    "943": 2099487,
+    "945": 2119468,
+    "951": 2099589,
+    "953": 2091342,
+    "954": 2099590,
+    "964": 2123840,
+    "965": 2123841,
+    "966": 2132005,
+    "967": 2099595,
+    "970": 2018520,
+    "973": 2018249,
+    "974": 2018523,
+    "976": 2110892,
+    "980": 2108433,
+    "984": 2123845,
+    "986": 2112336,
+    "990": 2042747,
+    "992": 2123847,
+    "995": 2123848,
+    "998": 2123850,
+    "999": 2123851,
+    "1000": 2123770,
+    "1001": 2021251,
+    "1002": 2018364,
+    "1022": 2123776,
+    "1025": 2123778,
+    "1026": 2021905,
+    "1029": 2021258,
+    "1034": 2021261,
+    "1035": 2046853,
+    "1054": 2083009,
+    "1055": 2021921,
+    "1058": 2131987,
+    "1081": 1953875,
+    "1085": 2131640,
+    "1086": 2112788,
+    "1087": 2031106,
+    "1088": 2132962,
+    "1092": 2111672,
+    "1097": 2066567,
+    "1100": 2123790,
+    "1102": 2111677,
+    "1103": 2021268,
+    "1106": 2031970,
+    "1109": 2052564,
+    "1128": 2034282,
+    "1133": 2130570,
+    "1160": 2104532,
+    "1166": 2110659,
+    "1199": 2138298
+  }
 };
 
-export const narratives: Record<string, Narrative> = {};
+export const narratives: Record<string, Narrative> = {
+  "relation:luffy:zoro": {
+    "kind": "relation",
+    "ids": [
+      "luffy",
+      "zoro"
+    ],
+    "model": "MiniMax-M3.1-Flash",
+    "inputHash": "48fd7898c6446f3d",
+    "text": "第6话，索隆答应以剑士身份和路飞一起出海。早年在东海结成的伙伴，在第1001话又并肩站到鬼岛屋顶，共同迎战凯多与夏洛特·玲玲。到了艾尔巴夫，两人仍和伙伴们一起寻找走出积木布景的路。"
+  },
+  "compare:luffy:zoro": {
+    "kind": "compare",
+    "ids": [
+      "luffy",
+      "zoro"
+    ],
+    "model": "MiniMax-M3.1-Flash",
+    "inputHash": "64236adaa207805f",
+    "text": "路飞与索隆同为草帽海贼团成员：路飞受香克斯影响出海，梦想找到大秘宝、成为海贼王；索隆则使用三刀流，目标是成为世界第一剑豪。力量方面，路飞拥有已觉醒的尼卡形态和三种霸气，索隆没有果实能力，但同样掌握见闻色、武装色与霸王色。两人的赏金也分别升至30亿和11.11亿。"
+  }
+};
 export type CharacterNode = Character;
 export type RelationshipLink = Relation;
 
@@ -87,14 +357,51 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "巴铁利亚",
     "firstArc": "alabasta",
-    "lastArc": null,
+    "lastArc": "marineford",
     "status": "dead",
     "importance": 8,
     "description": "路飞与萨博的结拜兄弟，“火拳”艾斯。",
-    "bio": "波特卡斯·D·艾斯是路飞与萨博的结拜兄弟，以“火拳”之名活跃于伟大航路。他曾加入白胡子海贼团，并在与黑胡子的冲突中被卷入顶上战争。关系图中，他连接着路飞、萨博、白胡子、马尔科、甚平、香克斯与海军阵营，是家族羁绊、海贼传承和时代冲突交汇的关键人物。",
-    "avatar": "/avatars/ace.webp"
+    "bio": "艾斯离开故乡后组建了黑桃海贼团，后来在白胡子船上找到了愿意称为家人的伙伴。追拿蒂奇的决定让他落入海军手中，顶上战争也把他的出身与两段兄弟情公之于世。",
+    "avatar": "/avatars/ace.webp",
+    "reference": {
+      "title": "波特卡斯·D·艾斯",
+      "revision": 56075,
+      "debut": 154,
+      "boxRevision": 45810
+    },
+    "history": [
+      {
+        "chapter": 154,
+        "name": "波特卡斯·D·艾斯",
+        "description": "在漫画第 154 话登场。"
+      },
+      {
+        "chapter": 159,
+        "name": "艾斯",
+        "description": "路飞在阿拉巴斯坦遇见的哥哥，正在寻找黑胡子。",
+        "aliases": [
+          "艾斯"
+        ],
+        "fruit": {
+          "name": "烧烧果实",
+          "type": "logia",
+          "awakened": false
+        },
+        "factions": [
+          "faction-03"
+        ]
+      },
+      {
+        "chapter": 574,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "815eb2ed2ef7062d"
+    }
   },
   {
     "id": "akainu",
@@ -115,15 +422,42 @@ export const characters: Character[] = [
       "type": "logia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
-    "firstArc": "marineford",
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "北海",
+    "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "现任海军元帅，岩浆果实能力者。",
-    "bio": "萨卡斯基，又称赤犬，是坚持绝对正义的海军元帅，也是岩浆果实能力者。他与艾斯、白胡子等海贼有直接敌对关系，并与青雉、黄猿、藤虎、绿牛等海军高层构成权力核心。图谱中，他代表海军强硬路线，连接顶上战争、海军内部竞争和新世界秩序的重压。",
-    "avatar": "/avatars/akainu.webp"
+    "bio": "萨卡斯基将彻底的正义贯彻到战场上。在马林梵多，他的追击改变了艾斯与路飞的命运；战争结束后，他又和库赞为海军的下一任元帅一职决斗。",
+    "avatar": "/avatars/akainu.webp",
+    "reference": {
+      "title": "盃",
+      "revision": 55388,
+      "debut": 397
+    },
+    "history": [
+      {
+        "chapter": 397,
+        "name": "萨卡斯基 (赤犬)",
+        "description": "在漫画第 397 话登场。"
+      },
+      {
+        "chapter": 550,
+        "fruit": {
+          "name": "岩浆果实",
+          "type": "logia",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "8dc13840bd3a52fb"
+    }
   },
   {
     "id": "alvida",
@@ -135,7 +469,7 @@ export const characters: Character[] = [
       "alvida"
     ],
     "factions": [
-      "faction-15"
+      "faction-07"
     ],
     "bounty": 5000000,
     "fruit": {
@@ -144,14 +478,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "东海",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "路飞出海初期遭遇的海贼，后与巴基结盟。",
-    "bio": "亚尔丽塔是路飞出海初期遭遇的海贼之一，后来与巴基形成同盟关系。她在图谱中主要承担东海篇早期敌对节点的作用，与路飞、克洛、克利克、阿龙等人物共同构成草帽团起航阶段的海贼压力。虽然重要性不及四皇与大将，她仍是路飞冒险开局的标志性对手。",
-    "avatar": "/avatars/alvida.webp"
+    "bio": "亚尔丽塔原本让克比留在自己船上做杂役。路飞的出现结束了这段生活，她随后与巴基同行，并在罗格镇再次遇见路飞。",
+    "avatar": "/avatars/alvida.webp",
+    "reference": {
+      "title": "亞爾麗塔",
+      "revision": 53106,
+      "debut": 2
+    },
+    "history": [
+      {
+        "chapter": 2,
+        "name": "亚尔丽塔",
+        "description": "在漫画第 2 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "c4b89d0033057ff6"
+    }
   },
   {
     "id": "aokiji",
@@ -164,6 +514,7 @@ export const characters: Character[] = [
       "Kuzan"
     ],
     "factions": [
+      "faction-02",
       "faction-10"
     ],
     "bounty": null,
@@ -172,15 +523,42 @@ export const characters: Character[] = [
       "type": "logia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "南海",
     "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
-    "description": "前海军大将，现隶属黑胡子海贼团。",
-    "bio": "库赞，又称青雉，曾是海军大将，后来离开海军并与黑胡子海贼团产生关联。他与赤犬的理念冲突直接体现海军内部正义观的分裂，也与卡普、斯摩格、黄猿等海军人物存在复杂联系。图谱中，青雉既属于旧海军秩序，又游离于新世界暗流之间，是立场最耐人寻味的强者之一。",
-    "avatar": "/avatars/aokiji.webp"
+    "description": "原海军大将库赞。离开海军后成为黑胡子海贼团的十号船船长。",
+    "bio": "库赞在奥哈拉放走年幼的罗宾，此后一直关注她的选择。与萨卡斯基决斗落败后离开海军，他在蜂巢岛站到了昔日恩师卡普的对面。",
+    "avatar": "/avatars/aokiji.webp",
+    "reference": {
+      "title": "庫山",
+      "revision": 54002,
+      "debut": 303
+    },
+    "history": [
+      {
+        "chapter": 303,
+        "name": "库赞 (青雉)",
+        "description": "在漫画第 303 话登场。"
+      },
+      {
+        "chapter": 319,
+        "fruit": {
+          "name": "冰冻果实",
+          "type": "logia",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "3ef800cbd9db8ca6"
+    }
   },
   {
     "id": "apoo",
@@ -194,21 +572,37 @@ export const characters: Character[] = [
     "factions": [
       "faction-11"
     ],
-    "bounty": null,
+    "bounty": 350000000,
     "fruit": {
       "name": "音音果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "超新星之一，和之国篇与百兽海贼团有关。",
-    "bio": "斯库拉奇曼·阿普是最恶世代成员之一，以音乐和声音能力制造战斗优势。香波地诸岛时期，他与路飞、罗、基德、波妮、贝基等人同台登场，后来在和之国篇与百兽海贼团相关联。图谱中，阿普主要连接超新星竞争网络和凯多阵营，是新生代海贼在强权下周旋的代表。",
-    "avatar": "/avatars/apoo.webp"
+    "bio": "阿普靠声音发动攻击，以广播海贼团船长的身份抵达香波地。他和基德、霍金斯商谈结盟时，暗中已经与百兽海贼团有了联系。",
+    "avatar": "/avatars/apoo.webp",
+    "reference": {
+      "title": "刮盤人·亞普",
+      "revision": 53011,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "斯库拉奇曼·阿普",
+        "description": "在漫画第 498 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "b4070bc1a658ce91"
+    }
   },
   {
     "id": "arlong",
@@ -220,7 +614,7 @@ export const characters: Character[] = [
       "arlong"
     ],
     "factions": [
-      "faction-15"
+      "arlong-crew"
     ],
     "bounty": 20000000,
     "fruit": null,
@@ -231,8 +625,27 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 7,
     "description": "阿龙一伙首领，娜美故乡可可亚西村的主要压迫者。",
-    "bio": "阿龙是鱼人海贼阿龙一伙的首领，也是娜美故乡可可亚西村的压迫者。他与娜美的敌对关系推动了草帽团早期最重要的伙伴篇章之一，并与小八、甚平、费舍尔·泰格、霍迪·琼斯等鱼人角色形成历史脉络。图谱中，阿龙连接东海篇、鱼人族矛盾和娜美的个人成长。",
-    "avatar": "/avatars/arlong.webp"
+    "bio": "阿龙曾在太阳海贼团航行。来到东海后，他用武力控制可可亚西村，逼娜美为他绘制海图，最终被前来帮助娜美的路飞击败。",
+    "avatar": "/avatars/arlong.webp",
+    "reference": {
+      "title": "惡龍",
+      "revision": 56221,
+      "debut": 69
+    },
+    "history": [
+      {
+        "chapter": 69,
+        "name": "阿龙",
+        "description": "在漫画第 69 话登场。",
+        "factions": [
+          "arlong-crew"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "617f3e98358949e6"
+    }
   },
   {
     "id": "ashura-doji",
@@ -251,12 +664,32 @@ export const characters: Character[] = [
     "haki": [],
     "origin": null,
     "firstArc": "wano",
-    "lastArc": null,
+    "lastArc": "wano",
     "status": "dead",
     "importance": 5,
     "description": "赤鞘九侠之一，和之国强大战士。",
-    "bio": "阿修罗童子是赤鞘九侠之一，曾追随光月御田，是和之国反抗凯多与黑炭大蛇统治的重要武士。他与锦卫门、犬岚、猫蝮蛇、传次郎、河松等人同属光月阵营。图谱中，他承担和之国旧臣网络的一环，体现御田遗志在漫长等待后的重新集结。",
-    "avatar": "/avatars/ashura-doji.webp"
+    "bio": "阿修罗童子曾与御田交手，被御田折服后成为他的家臣。在漫长的等待之后，他重新与锦卫门等人并肩作战，参加鬼岛讨伐。",
+    "avatar": "/avatars/ashura-doji.webp",
+    "reference": {
+      "title": "阿修羅童子",
+      "revision": 53034,
+      "debut": 920
+    },
+    "history": [
+      {
+        "chapter": 920,
+        "name": "阿修罗童子",
+        "description": "在漫画第 920 话登场。"
+      },
+      {
+        "chapter": 1052,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "8e872670f058d361"
+    }
   },
   {
     "id": "bartolomeo",
@@ -268,23 +701,39 @@ export const characters: Character[] = [
       "bartolomeo"
     ],
     "factions": [
-      "faction-15"
+      "grand-fleet"
     ],
-    "bounty": null,
+    "bounty": 200000000,
     "fruit": {
       "name": "屏障果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "罗格镇",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "unknown",
     "importance": 6,
     "description": "草帽大船团成员，路飞的狂热崇拜者。",
-    "bio": "巴托洛米奥是草帽大船团成员，也是路飞的狂热崇拜者。他在德雷斯罗萨篇与卡文迪许、老蔡、雷欧等人共同站到草帽一方，构成路飞影响力向外扩张的重要证明。图谱中，巴托洛米奥既是同盟节点，也是草帽团声望的放大器，连接德雷斯罗萨事件与大船团体系。",
-    "avatar": "/avatars/bartolomeo.webp"
+    "bio": "在罗格镇见证路飞的经历改变了巴托洛米奥的人生。德雷斯罗萨的竞技场让他遇见仰慕的海贼，他后来率巴托俱乐部加入草帽大船团。",
+    "avatar": "/avatars/bartolomeo.webp",
+    "reference": {
+      "title": "巴特洛馬",
+      "revision": 46150,
+      "debut": 705
+    },
+    "history": [
+      {
+        "chapter": 705,
+        "name": "巴托洛米奥",
+        "description": "在漫画第 705 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "04f3f126e783455a"
+    }
   },
   {
     "id": "beckman",
@@ -307,9 +756,26 @@ export const characters: Character[] = [
     "lastArc": null,
     "status": "alive",
     "importance": 9,
-    "description": "红发海贼团副船长，智商极高。",
-    "bio": "本·贝克曼是红发海贼团副船长，以沉稳判断力和强大战斗力著称。他与香克斯、耶稣布同属红发阵营，是四皇势力内部最核心的支柱之一。图谱中，贝克曼通过红发海贼团连接路飞的启蒙、罗杰海贼团的余波以及新世界顶级势力格局。",
-    "avatar": "/avatars/beckman.webp"
+    "description": "红发海贼团副船长，随香克斯从东海航至新世界。",
+    "bio": "贝克曼是香克斯的副船长。红发海贼团在风车村停留时他便陪在船长身边，此后又随船抵达马林梵多，介入大战的收场。",
+    "avatar": "/avatars/beckman.webp",
+    "reference": {
+      "title": "班·貝克曼",
+      "revision": 50711,
+      "debut": 1
+    },
+    "bountyState": "undisclosed",
+    "history": [
+      {
+        "chapter": 1,
+        "name": "本·贝克曼",
+        "description": "在漫画第 1 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5734a6ab7f8ab79a"
+    }
   },
   {
     "id": "bege",
@@ -321,23 +787,39 @@ export const characters: Character[] = [
       "bege"
     ],
     "factions": [
-      "faction-15"
+      "firetank"
     ],
-    "bounty": null,
+    "bounty": 350000000,
     "fruit": {
       "name": "坚城果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "西海",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "超新星之一，万国篇与草帽一伙短暂合作。",
-    "bio": "卡彭·贝基是最恶世代成员之一，兼具海贼船长与黑帮首领气质。万国篇中，他曾与草帽一伙短暂合作，对夏洛特家族的局势产生影响。图谱中，贝基连接超新星竞争网络、BIG MOM势力和临时同盟关系，体现新世界中利益合作与背叛并存的生存方式。",
-    "avatar": "/avatars/bege.webp"
+    "bio": "贝基把海贼船般的武装力量藏在城堡果实之中。在托特兰，他和路飞一方围绕婚礼达成短暂合作，将家人和部下带出险境成为他的首要目标。",
+    "avatar": "/avatars/bege.webp",
+    "reference": {
+      "title": "卡波涅·培基",
+      "revision": 53594,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "卡彭·贝基",
+        "description": "在漫画第 498 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "0fd4888da59d182e"
+    }
   },
   {
     "id": "bepo",
@@ -351,17 +833,33 @@ export const characters: Character[] = [
     "factions": [
       "faction-08"
     ],
-    "bounty": 500,
+    "bounty": 1500,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "摩科莫公国",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "红心海贼团航海士，会武术的毛皮族白熊。",
-    "bio": "贝波是红心海贼团成员，作为毛皮族白熊与航海士陪伴特拉法尔加·罗行动。他与罗的船员关系是红心海贼团最稳定的连接之一，也让罗的个人线索与佐乌、毛皮族世界产生轻微呼应。图谱中，贝波虽不是核心强者，却是罗阵营情感和团队感的重要节点。",
-    "avatar": "/avatars/bepo.webp"
+    "bio": "贝波是红心海贼团的航海士。作为离开佐乌的毛皮族，他在外海结识了罗；海战失利时，他仍设法把船长从敌人手中带走。",
+    "avatar": "/avatars/bepo.webp",
+    "reference": {
+      "title": "培波",
+      "revision": 51067,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "贝波",
+        "description": "在漫画第 498 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "8d35af14e56625c2"
+    }
   },
   {
     "id": "bigmom",
@@ -389,8 +887,25 @@ export const characters: Character[] = [
     "status": "unknown",
     "importance": 10,
     "description": "大妈海贼团船长，前四皇，“BIG MOM”。",
-    "bio": "夏洛特·玲玲，又称BIG MOM，是前四皇之一，也是夏洛特家族和大妈海贼团的中心。她与卡塔库栗、布琳、克力架、大福等子女构成庞大家族网络，并与路飞、凯多等人发生重大冲突或同盟。图谱中，她代表以血缘、婚姻和恐惧维系的新世界皇帝势力。",
-    "avatar": "/avatars/bigmom.webp"
+    "bio": "夏洛特·玲玲以家族为核心统治托特兰，借婚姻扩大势力。在和之国，她与凯多重新结盟，成为突入鬼岛的海贼与武士共同面对的敌人。",
+    "avatar": "/avatars/bigmom.webp",
+    "reference": {
+      "title": "夏洛特·莉莉",
+      "revision": 52745,
+      "debut": 651,
+      "boxRevision": 45859
+    },
+    "history": [
+      {
+        "chapter": 651,
+        "name": "夏洛特·玲玲",
+        "description": "在漫画第 651 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "dce1ca3486a0e7ee"
+    }
   },
   {
     "id": "blackbeard",
@@ -412,14 +927,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路",
     "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
-    "description": "黑胡子海贼团提督，四皇，唯一拥有双果实。",
-    "bio": "马歇尔·D·蒂奇，即黑胡子，是黑胡子海贼团提督和现任四皇之一。他与艾斯、白胡子、香克斯、路飞等人都有关键敌对关系，并吸纳希留、青雉等强者进入阵营。图谱中，黑胡子是野心、背叛与新时代混乱的中心节点，也是未来冲突最强的牵引者之一。",
-    "avatar": "/avatars/blackbeard.webp"
+    "description": "黑胡子海贼团提督，同时拥有暗暗果实与震震果实的能力。",
+    "bio": "蒂奇原是白胡子船上的一员。夺取暗暗果实并脱离船队后，他击败前来追捕的艾斯，在顶上战争夺走白胡子的能力，扩充自己的海贼团。",
+    "avatar": "/avatars/blackbeard.webp",
+    "reference": {
+      "title": "馬歇爾·D·汀奇",
+      "revision": 54373,
+      "debut": 223
+    },
+    "history": [
+      {
+        "chapter": 223,
+        "name": "马歇尔·D·蒂奇",
+        "description": "在漫画第 223 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "2d706b4be4749c14"
+    }
   },
   {
     "id": "blueno",
@@ -440,14 +971,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "北海",
     "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "CP9成员，门门果实能力者。",
-    "bio": "布鲁诺是CP9成员，门门果实能力者，曾在司法岛相关事件中阻挡草帽一伙。他与路奇、卡库、卡莉法、加布拉、斯潘达姆等人共同构成世界政府谍报机关的行动网络。图谱中，布鲁诺连接司法岛篇的政府阵营与罗宾救援线，是CP体系的实战型节点。",
-    "avatar": "/avatars/blueno.webp"
+    "bio": "布鲁诺以酒馆老板的身份潜伏在水之都，同时替 CP9 执行任务。门门果实让他能够穿过墙壁与空气。司法岛上，他迎战追赶罗宾的路飞。",
+    "avatar": "/avatars/blueno.webp",
+    "reference": {
+      "title": "布魯諾",
+      "revision": 53504,
+      "debut": 325
+    },
+    "history": [
+      {
+        "chapter": 325,
+        "name": "布鲁诺",
+        "description": "在漫画第 325 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "4b4defbf8b6fe56c"
+    }
   },
   {
     "id": "bonney",
@@ -460,7 +1007,7 @@ export const characters: Character[] = [
       "Jewelry Bonney"
     ],
     "factions": [
-      "faction-15"
+      "bonney-pirates"
     ],
     "bounty": 320000000,
     "fruit": {
@@ -469,14 +1016,44 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "玛丽乔亚",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 8,
     "description": "波妮海贼团船长，岁岁果实能力者，大熊的养女。",
-    "bio": "乔艾莉·波妮是最恶世代成员之一，也是与巴索罗缪·大熊关系极深的人物。她的岁岁果实能力和身世线索，使她在蛋头岛篇与贝加庞克、五老星和世界政府产生强烈关联。图谱中，波妮连接超新星、大熊家族线和蛋头岛真相，是后期剧情的重要情感核心。",
-    "avatar": "/avatars/bonney.webp"
+    "bio": "波妮以超新星船长的身份抵达香波地。为了弄清养父熊失去自我的原因，她追到蛋头岛，在贝加庞克留下的记忆中见证父亲曾为她作出的选择。",
+    "avatar": "/avatars/bonney.webp",
+    "reference": {
+      "title": "珠寶·波妮",
+      "revision": 56657,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "珠宝·波妮",
+        "description": "在香波地群岛集结的十一位超新星之一。",
+        "aliases": [
+          "珠宝·波妮"
+        ],
+        "factions": [
+          "bonney-pirates"
+        ]
+      },
+      {
+        "chapter": 1102,
+        "name": "珠宝·波妮",
+        "description": "在蛋头岛读到养父熊留下的记忆，得知他的选择。",
+        "aliases": [
+          "珠宝·波妮"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "62bb11ee27a6ff28"
+    }
   },
   {
     "id": "brook",
@@ -497,14 +1074,57 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "西海",
     "firstArc": "thriller-bark",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "草帽海贼团音乐家，黄泉果实能力者。",
-    "bio": "布鲁克是草帽海贼团音乐家，也是黄泉果实能力者。他以骷髅之身延续旧日约定，并在加入草帽团后成为团队中兼具幽默、速度与灵魂能力的成员。图谱中，布鲁克与路飞、索隆、山治、乔巴、罗宾、弗兰奇、甚平等构成草帽船员网络，也连接恐怖三桅帆船篇的记忆。",
-    "avatar": "/avatars/brook.webp"
+    "bio": "布鲁克带着与鲸鱼拉布重逢的约定航行。影子被夺后，他在恐怖三桅帆船漂泊，直到遇见草帽一伙，才以音乐家的身份重新拥有伙伴。",
+    "avatar": "/avatars/brook.webp",
+    "reference": {
+      "title": "布魯克",
+      "revision": 53400,
+      "debut": 442,
+      "boxRevision": 48561
+    },
+    "history": [
+      {
+        "chapter": 442,
+        "name": "布鲁克",
+        "description": "路飞在魔鬼三角地带的幽灵船上遇到的骷髅音乐家。",
+        "aliases": [
+          "布鲁克"
+        ]
+      },
+      {
+        "chapter": 443,
+        "fruit": {
+          "name": "黄泉果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      },
+      {
+        "chapter": 489,
+        "factions": [
+          "faction-01"
+        ],
+        "bounty": 33000000
+      },
+      {
+        "chapter": 801,
+        "bounty": 83000000
+      },
+      {
+        "chapter": 1058,
+        "bounty": 383000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "2067926aa980974e"
+    }
   },
   {
     "id": "buggy",
@@ -525,14 +1145,39 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "新四皇，十字工会表面上的首领。",
-    "bio": "巴基曾是罗杰海贼团见习船员，后来以意外和声望叠加成为新四皇，并在十字工会中站到聚光灯下。他与香克斯有旧识与竞争关系，也与鹰眼、克洛克达尔形成微妙同盟。图谱中，巴基是喜剧性与世界格局交错的节点，连接罗杰遗产、七武海余波和新四皇秩序。",
-    "avatar": "/avatars/buggy.webp"
+    "bio": "巴基年轻时与香克斯同为罗杰船上的见习生。离船后他与路飞数度相遇，又因一连串误解成为十字公会公开推举的首领。",
+    "avatar": "/avatars/buggy.webp",
+    "reference": {
+      "title": "巴其",
+      "revision": 51859,
+      "debut": 9,
+      "boxRevision": 49786
+    },
+    "history": [
+      {
+        "chapter": 9,
+        "name": "巴基",
+        "description": "在漫画第 9 话登场。"
+      },
+      {
+        "chapter": 11,
+        "fruit": {
+          "name": "四分五裂果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "e689405a2903ce77"
+    }
   },
   {
     "id": "caesar-clown",
@@ -546,21 +1191,37 @@ export const characters: Character[] = [
     "factions": [
       "faction-15"
     ],
-    "bounty": null,
+    "bounty": 300000000,
     "fruit": {
       "name": "瓦斯果实",
       "type": "logia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路",
     "firstArc": "punk-hazard",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "庞克哈萨德科学家，瓦斯果实能力者。",
-    "bio": "凯撒·库朗是庞克哈萨德篇的重要科学家，瓦斯果实能力者，曾围绕实验、武器和儿童事件制造危机。他与罗、路飞、斯摩格、达斯琪、莫奈、维尔戈等人在庞克哈萨德事件中产生密集关联。图谱中，凯撒连接科学黑幕、多弗朗明哥体系和新世界地下交易网络。",
-    "avatar": "/avatars/caesar-clown.webp"
+    "bio": "凯撒占据庞克哈萨德的研究设施，把实验建立在受骗的部下与儿童身上。罗和草帽一伙围绕他的计划联手，使他与多弗朗明哥之间的交易受到冲击。",
+    "avatar": "/avatars/caesar-clown.webp",
+    "reference": {
+      "title": "凱薩·克勞恩",
+      "revision": 45447,
+      "debut": 658
+    },
+    "history": [
+      {
+        "chapter": 658,
+        "name": "凯撒·库朗",
+        "description": "在漫画第 658 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6e6016045ba1e062"
+    }
   },
   {
     "id": "camie",
@@ -577,14 +1238,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
-    "firstArc": "sabaody",
+    "origin": "鱼人岛·龙宫王国",
+    "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "人鱼少女，香波地与鱼人岛篇的重要友人。",
-    "bio": "凯米是人鱼少女，在香波地群岛与鱼人岛相关篇章中成为草帽一伙的重要朋友。她与小八、迪巴鲁、雷利等人物一起推动路飞一行接触天龙人压迫与鱼人族现实。图谱中，凯米不是战斗核心，却是连接人鱼世界、香波地事件和草帽团友谊网络的温柔节点。",
-    "avatar": "/avatars/camie.webp"
+    "bio": "凯米是和小八同行的人鱼。香波地的人口贩卖事件使她陷入险境，也促成草帽一伙与天龙人的正面冲突。",
+    "avatar": "/avatars/camie.webp",
+    "reference": {
+      "title": "凱咪",
+      "revision": 40118,
+      "debut": 195
+    },
+    "history": [
+      {
+        "chapter": 195,
+        "name": "凯米",
+        "description": "在漫画第 195 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "81929a74b565a387"
+    }
   },
   {
     "id": "carrot",
@@ -596,19 +1273,35 @@ export const characters: Character[] = [
       "carrot"
     ],
     "factions": [
-      "faction-15"
+      "minks"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路（摩科莫公国）",
     "firstArc": "zou",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "毛皮族少女，曾随草帽一伙前往万国。",
-    "bio": "加洛特是毛皮族少女，来自佐乌，曾随草帽一伙前往万国并参与关键行动。她与犬岚、猫蝮蛇、佩德洛、雷藏、锦卫门等佐乌阵营人物关系紧密。图谱中，加洛特连接毛皮族、光月阵营和草帽临时同盟，也承载了佩德洛牺牲后继续看向未来的情感线。",
-    "avatar": "/avatars/carrot.webp"
+    "bio": "加洛特在佐乌结识草帽一伙，随后跟随他们前往托特兰。逃离蛋糕岛的途中，佩德洛的选择和她自己在月光下的战斗都为同伴争取了时间。",
+    "avatar": "/avatars/carrot.webp",
+    "reference": {
+      "title": "凱洛特",
+      "revision": 56419,
+      "debut": 804
+    },
+    "history": [
+      {
+        "chapter": 804,
+        "name": "加洛特",
+        "description": "在漫画第 804 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "89f3d161af5ffba1"
+    }
   },
   {
     "id": "cavendish",
@@ -620,19 +1313,38 @@ export const characters: Character[] = [
       "cavendish"
     ],
     "factions": [
-      "faction-15"
+      "grand-fleet"
     ],
-    "bounty": null,
+    "bounty": 330000000,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "伟大航路布尔桥王国 (过去)",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "俊美海贼团船长，草帽大船团成员。",
-    "bio": "卡文迪许是俊美海贼团船长，也是草帽大船团成员之一。他在德雷斯罗萨篇与巴托洛米奥、老蔡、雷欧等人共同成为路飞阵营的外部力量。图谱中，卡文迪许连接竞技场、德雷斯罗萨反抗阵营和大船团体系，体现路飞人格魅力对独立海贼的吸引。",
-    "avatar": "/avatars/cavendish.webp"
+    "bio": "卡文迪许在德雷斯罗萨参加争夺烧烧果实的竞技赛。受益于乌索普和同盟的行动后，他带领俊美海贼团宣誓加入草帽大船团。",
+    "avatar": "/avatars/cavendish.webp",
+    "reference": {
+      "title": "卡文迪許",
+      "revision": 52618,
+      "debut": 704
+    },
+    "history": [
+      {
+        "chapter": 704,
+        "name": "卡文迪许",
+        "description": "在漫画第 704 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "bb2bc535d6da39f1"
+    }
   },
   {
     "id": "chopper",
@@ -653,21 +1365,67 @@ export const characters: Character[] = [
     "factions": [
       "faction-01"
     ],
-    "bounty": 10050,
+    "bounty": 1000,
     "fruit": {
       "name": "人人果实",
       "type": "zoan",
       "awakened": false
     },
     "haki": [],
-    "origin": "樱花王国",
+    "origin": "伟大航路·磁鼓岛",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "草帽海贼团船医，吃了人人果实的驯鹿。",
-    "bio": "托尼托尼·乔巴是草帽海贼团船医，吃下人人果实的驯鹿。他的成长受到希鲁鲁克和库蕾哈深刻影响，也在草帽团中承担医疗与伙伴支援职责。图谱中，乔巴连接路飞一伙的船员网络、磁鼓岛人物和草帽团情感核心，是团队中善良、专业与勇气并重的角色。",
-    "avatar": "/avatars/chopper.webp"
+    "bio": "乔巴在磁鼓岛先后遇到希鲁鲁克与古蕾娃，两位医生改变了他看待自己与疾病的方式。离开冬岛后，他以船医的身份守护草帽一伙。",
+    "avatar": "/avatars/chopper.webp",
+    "reference": {
+      "title": "多尼多尼·喬巴",
+      "revision": 55972,
+      "debut": 134,
+      "boxRevision": 46971
+    },
+    "history": [
+      {
+        "chapter": 134,
+        "name": "乔巴",
+        "description": "在冬岛与古蕾娃医生一起生活的驯鹿。",
+        "aliases": [
+          "乔巴"
+        ]
+      },
+      {
+        "chapter": 139,
+        "fruit": {
+          "name": "人人果实",
+          "type": "zoan",
+          "awakened": false
+        }
+      },
+      {
+        "chapter": 153,
+        "factions": [
+          "faction-01"
+        ]
+      },
+      {
+        "chapter": 435,
+        "bounty": 50
+      },
+      {
+        "chapter": 801,
+        "bounty": 100
+      },
+      {
+        "chapter": 1058,
+        "bounty": 1000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "774a6ac22e7c037d"
+    }
   },
   {
     "id": "cobra",
@@ -685,14 +1443,34 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路阿拉巴斯坦王国",
     "firstArc": "alabasta",
-    "lastArc": null,
+    "lastArc": "egghead",
     "status": "dead",
     "importance": 6,
     "description": "阿拉巴斯坦王国第12代国王，薇薇的父亲，爱民如子。",
-    "bio": "奈菲鲁塔莉·寇布拉是阿拉巴斯坦国王，也是薇薇的父亲。他以爱民形象支撑阿拉巴斯坦线，并在世界政府与伊姆相关的后期谜团中占据关键位置。图谱中，寇布拉连接薇薇、阿拉巴斯坦王国、伊姆与世界政府秘密，是从地方王权通往世界真相的重要桥梁。",
-    "avatar": "/avatars/cobra.webp"
+    "bio": "寇布拉在阿拉巴斯坦内战中追查是谁操纵了国家。参加世界会议时，他继续追问王族和历史正文的往事，这次追问把他带到虚空王座前。",
+    "avatar": "/avatars/cobra.webp",
+    "reference": {
+      "title": "納菲魯塔利·D·寇布拉",
+      "revision": 56378,
+      "debut": 142
+    },
+    "history": [
+      {
+        "chapter": 142,
+        "name": "奈菲鲁塔莉·寇布拉",
+        "description": "在漫画第 142 话登场。"
+      },
+      {
+        "chapter": 1085,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "96d2f770bbb707e0"
+    }
   },
   {
     "id": "corazon",
@@ -714,14 +1492,34 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "圣地玛丽乔亚",
     "firstArc": "dressrosa",
-    "lastArc": null,
+    "lastArc": "dressrosa",
     "status": "dead",
     "importance": 7,
     "description": "堂吉诃德·罗西南迪，特拉法尔加·罗的重要恩人。",
-    "bio": "柯拉松，本名罗西南迪，是多弗朗明哥的弟弟，也是特拉法尔加·罗生命中最重要的恩人之一。他的牺牲改变了罗的命运，并将罗与唐吉诃德家族的仇恨深深绑定。图谱中，柯拉松连接罗、多弗朗明哥和德雷斯罗萨篇的情感根源，是沉默却极有重量的导师型节点。",
-    "avatar": "/avatars/corazon.webp"
+    "bio": "罗西南迪是多弗朗明哥的弟弟，也在为海军传递情报。为了救患病的罗，他背离哥哥的计划，为罗取得手术果实，并用寂静保护他逃离。",
+    "avatar": "/avatars/corazon.webp",
+    "reference": {
+      "title": "唐吉訶德·羅希南特",
+      "revision": 56342,
+      "debut": 761
+    },
+    "history": [
+      {
+        "chapter": 761,
+        "name": "柯拉松",
+        "description": "在漫画第 761 话登场。"
+      },
+      {
+        "chapter": 767,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "51a11e4feb8751d0"
+    }
   },
   {
     "id": "cracker",
@@ -735,7 +1533,7 @@ export const characters: Character[] = [
     "factions": [
       "faction-12"
     ],
-    "bounty": null,
+    "bounty": 860000000,
     "fruit": {
       "name": "饼干果实",
       "type": "paramecia",
@@ -748,8 +1546,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 6,
     "description": "甜点三将星之一，饼干果实能力者。",
-    "bio": "夏洛特·克力架是BIG MOM海贼团甜点三将星之一，饼干果实能力者。他作为夏洛特家族的重要战力，在万国篇中与路飞发生直接冲突。图谱中，克力架连接BIG MOM家族、卡塔库栗、斯慕吉、布琳等万国阵营成员，是四皇家族军事力量的代表之一。",
-    "avatar": "/avatars/cracker.webp"
+    "bio": "克力架能制造并操纵饼干士兵，是大妈海贼团的甜点三将星之一。诱惑森林一战中，娜美的雨水帮助路飞破解了士兵的坚硬外壳。",
+    "avatar": "/avatars/cracker.webp",
+    "reference": {
+      "title": "夏洛特·慨烈卡",
+      "revision": 51730,
+      "debut": 835
+    },
+    "history": [
+      {
+        "chapter": 835,
+        "name": "夏洛特·克力架",
+        "description": "在漫画第 835 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "1ed508baa0d91149"
+    }
   },
   {
     "id": "crocodile",
@@ -761,6 +1575,8 @@ export const characters: Character[] = [
       "crocodile"
     ],
     "factions": [
+      "baroque",
+      "faction-13",
       "faction-07"
     ],
     "bounty": 1965000000,
@@ -770,14 +1586,42 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "前王下七武海，十字工会幕后真正的组织者之一。",
-    "bio": "克洛克达尔是前王下七武海，曾以巴洛克工作社操纵阿拉巴斯坦危机，后来成为十字工会幕后核心之一。他与路飞、多弗朗明哥、巴基、鹰眼等人形成复杂关系。图谱中，克洛克达尔连接早期大反派、七武海体系和新世界地下权力，是野心型角色的典型节点。",
-    "avatar": "/avatars/crocodile.webp"
+    "bio": "克洛克达尔以巴洛克工作社为工具策动阿拉巴斯坦内战。败于路飞后被关进推进城，后来越狱并与米霍克共同筹划十字公会。",
+    "avatar": "/avatars/crocodile.webp",
+    "reference": {
+      "title": "克洛克達爾",
+      "revision": 55799,
+      "debut": 126,
+      "boxRevision": 50455
+    },
+    "history": [
+      {
+        "chapter": 126,
+        "name": "克洛克达尔",
+        "description": "在漫画第 126 话登场。"
+      },
+      {
+        "chapter": 155,
+        "fruit": {
+          "name": "沙沙果实",
+          "type": "logia",
+          "awakened": false
+        },
+        "factions": [
+          "baroque"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5e961b2d318ae3e3"
+    }
   },
   {
     "id": "daifuku",
@@ -791,7 +1635,7 @@ export const characters: Character[] = [
     "factions": [
       "faction-12"
     ],
-    "bounty": null,
+    "bounty": 300000000,
     "fruit": {
       "name": "蒸腾果实",
       "type": "paramecia",
@@ -804,8 +1648,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "夏洛特家族成员，蒸腾魔人能力者。",
-    "bio": "夏洛特·大福是夏洛特家族成员，拥有蒸腾魔人相关能力，是BIG MOM海贼团的重要战斗人员。他与卡塔库栗、克力架、斯慕吉、佩罗斯佩罗、布琳等同属万国亲族网络。图谱中，大福强化了夏洛特家族的群像结构，体现BIG MOM势力以血缘组织战力的特点。",
-    "avatar": "/avatars/daifuku.webp"
+    "bio": "大福是夏洛特家族的一员，能通过摩擦身体召唤魔人。他参与了婚礼风波后的追击，在海上与逃离托特兰的草帽一方交锋。",
+    "avatar": "/avatars/daifuku.webp",
+    "reference": {
+      "title": "夏洛特·代佛克",
+      "revision": 34337,
+      "debut": 861
+    },
+    "history": [
+      {
+        "chapter": 861,
+        "name": "夏洛特·大福",
+        "description": "在漫画第 861 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "9f1cd0a6002d2aa1"
+    }
   },
   {
     "id": "dalton",
@@ -817,7 +1677,7 @@ export const characters: Character[] = [
       "dalton"
     ],
     "factions": [
-      "faction-15"
+      "drum"
     ],
     "bounty": null,
     "fruit": {
@@ -826,14 +1686,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路樱花王国（旧磁鼓王国）",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "磁鼓王国守护者，后来成为樱花王国国王。",
-    "bio": "多尔顿是磁鼓王国的守护者，后来成为樱花王国国王。他与乔巴、希鲁鲁克、库蕾哈、瓦波尔等人共同构成磁鼓岛事件的核心人物网络。图谱中，多尔顿代表被压迫国家中仍坚持责任感的守护者，是乔巴故乡线里从旧王权走向新秩序的关键节点。",
-    "avatar": "/avatars/dalton.webp"
+    "bio": "多尔顿曾在瓦波尔统治下担任护卫。目睹希鲁鲁克的选择后，他更坚定地站到民众一边，并在原磁鼓王国的重建中承担责任。",
+    "avatar": "/avatars/dalton.webp",
+    "reference": {
+      "title": "多魯頓",
+      "revision": 46579,
+      "debut": 132
+    },
+    "history": [
+      {
+        "chapter": 132,
+        "name": "多尔顿",
+        "description": "在漫画第 132 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "39128fcd39779908"
+    }
   },
   {
     "id": "denjiro",
@@ -856,8 +1732,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "赤鞘九侠之一，长期潜伏等待复仇。",
-    "bio": "传次郎是赤鞘九侠之一，长期潜伏等待复仇时机，是光月阵营极具忍耐力和执行力的武士。他与御田、锦卫门、桃之助、日和、阿修罗童子、河松等人共同承接和之国的反抗线。图谱中，传次郎连接旧臣伪装、复仇计划和最终反攻，是和之国篇的隐忍型节点。",
-    "avatar": "/avatars/denjiro.webp"
+    "bio": "传次郎自幼追随御田。御田去世后，他以不同身份留在花之都，长期保护日和，直到讨伐凯多的时机到来才与其他家臣相认。",
+    "avatar": "/avatars/denjiro.webp",
+    "reference": {
+      "title": "傳二郎",
+      "revision": 50329,
+      "debut": 921
+    },
+    "history": [
+      {
+        "chapter": 921,
+        "name": "狂死郎",
+        "description": "在漫画第 921 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "2ceb1d357a55170f"
+    }
   },
   {
     "id": "diamante",
@@ -869,9 +1761,10 @@ export const characters: Character[] = [
       "diamante"
     ],
     "factions": [
-      "faction-20"
+      "faction-20",
+      "donquixote"
     ],
-    "bounty": null,
+    "bounty": 99000000,
     "fruit": {
       "name": "飘扬果实",
       "type": "paramecia",
@@ -884,8 +1777,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 6,
     "description": "唐吉诃德家族最高干部，斗牛竞技场相关敌人。",
-    "bio": "迪亚曼蒂是唐吉诃德家族最高干部之一，长期参与德雷斯罗萨的压迫体系，并与竞技场线和居鲁士、蕾贝卡等人物产生敌对关联。他与多弗朗明哥、托雷波尔、琵卡、砂糖、赛尼奥尔·皮克等同属家族干部网络。图谱中，迪亚曼蒂代表德雷斯罗萨篇的统治暴力。",
-    "avatar": "/avatars/diamante.webp"
+    "bio": "迪亚曼蒂负责唐吉诃德家族的格斗部队。他在竞技场和王宫的战斗牵动蕾贝卡一家，也让居鲁士终于有机会面对杀害妻子的仇人。",
+    "avatar": "/avatars/diamante.webp",
+    "reference": {
+      "title": "帝雅曼鐵",
+      "revision": 52209,
+      "debut": 700
+    },
+    "history": [
+      {
+        "chapter": 700,
+        "name": "迪亚曼蒂",
+        "description": "在漫画第 700 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "586d887f2530f668"
+    }
   },
   {
     "id": "doflamingo",
@@ -898,7 +1807,8 @@ export const characters: Character[] = [
       "Donquixote Doflamingo"
     ],
     "factions": [
-      "faction-13"
+      "faction-13",
+      "donquixote"
     ],
     "bounty": 340000000,
     "fruit": {
@@ -907,14 +1817,30 @@ export const characters: Character[] = [
       "awakened": true
     },
     "haki": [],
-    "origin": null,
+    "origin": "圣地玛丽乔亚",
     "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "前王下七武海，地下世界中介人“Joker”。",
-    "bio": "唐吉诃德·多弗朗明哥（Doflamingo）前王下七武海，地下世界中介人“Joker”。罗格镇/东海篇是其图谱登场切片，所属线索集中在王下七武海，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、特拉法尔加·D·瓦铁尔·罗、月光·莫利亚、维尔戈等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/doflamingo.webp"
+    "bio": "多弗朗明哥利用砂糖的能力、玩具劳工与地下交易掌控德雷斯罗萨。罗与草帽一伙联手破坏他的生意，最终迫使他在自己的王国正面迎战。",
+    "avatar": "/avatars/doflamingo.webp",
+    "reference": {
+      "title": "唐吉訶德·多佛朗明哥",
+      "revision": 53907,
+      "debut": 233
+    },
+    "history": [
+      {
+        "chapter": 233,
+        "name": "唐吉诃德·多弗朗明哥",
+        "description": "在漫画第 233 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d3aa60ada764c7c7"
+    }
   },
   {
     "id": "don-krieg",
@@ -927,19 +1853,35 @@ export const characters: Character[] = [
       "Krieg"
     ],
     "factions": [
-      "faction-15"
+      "krieg-fleet"
     ],
     "bounty": 17000000,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "东海克利克海贼舰队首领，以武器和数量压制敌人。",
-    "bio": "克利克（Don Krieg）东海克利克海贼舰队首领，以武器和数量压制敌人。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、亚尔丽塔、克洛、阿龙等形成敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/don-krieg.webp"
+    "bio": "克利克率残破舰队回到东海，试图夺下海上餐厅巴拉蒂。路飞为保护餐厅与他交手，这场冲突也成为山治离开巴拉蒂的重要转折。",
+    "avatar": "/avatars/don-krieg.webp",
+    "reference": {
+      "title": "克利克",
+      "revision": 49050,
+      "debut": 45
+    },
+    "history": [
+      {
+        "chapter": 45,
+        "name": "克利克",
+        "description": "在漫画第 45 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "1595b06fc44cca9f"
+    }
   },
   {
     "id": "dragon",
@@ -957,14 +1899,35 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海哥雅王国",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "革命军首领，路飞的父亲。",
-    "bio": "蒙奇·D·龙（Dragon）革命军首领，路飞的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、萨博、安布里奥·伊万科夫、巴索罗米·熊等形成家族、同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/dragon.webp"
+    "bio": "龙率领革命军与世界政府对抗。在罗格镇他帮助路飞摆脱追捕，他与路飞的父子关系则由卡普在水之都揭晓。",
+    "avatar": "/avatars/dragon.webp",
+    "reference": {
+      "title": "蒙其·D·多拉格",
+      "revision": 55853,
+      "debut": 100
+    },
+    "bountyState": "undisclosed",
+    "history": [
+      {
+        "chapter": 100,
+        "name": "蒙奇·D·龙",
+        "description": "在漫画第 100 话登场。"
+      },
+      {
+        "chapter": 1160,
+        "description": "神之谷的往事揭示，年轻的龙曾试图带两名婴儿逃生。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "2abf41a6103fd343"
+    }
   },
   {
     "id": "duval",
@@ -976,19 +1939,35 @@ export const characters: Character[] = [
       "duval"
     ],
     "factions": [
-      "faction-15"
+      "flying-fish"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 4,
     "description": "飞鱼骑士团首领，后来成为草帽一伙的协助者。",
-    "bio": "迪巴鲁（Duval）飞鱼骑士团首领，后来成为草帽一伙的协助者。香波地诸岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、凯米、小八、西尔巴兹·雷利等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/duval.webp"
+    "bio": "迪巴鲁因容貌与山治早期的通缉画像相似而遭到围捕。他最初寻仇，后来却帮助草帽一伙，并参与保护停泊在香波地的千阳号。",
+    "avatar": "/avatars/duval.webp",
+    "reference": {
+      "title": "迪巴魯",
+      "revision": 48651,
+      "debut": 491
+    },
+    "history": [
+      {
+        "chapter": 491,
+        "name": "迪巴鲁",
+        "description": "在漫画第 491 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d21c4c2f3f353455"
+    }
   },
   {
     "id": "enel",
@@ -1000,7 +1979,7 @@ export const characters: Character[] = [
       "enel"
     ],
     "factions": [
-      "faction-15"
+      "god-army"
     ],
     "bounty": null,
     "fruit": {
@@ -1008,15 +1987,44 @@ export const characters: Character[] = [
       "type": "logia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色"
+    ],
+    "origin": "空岛·碧卡",
     "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 8,
     "description": "空岛篇主要敌人，自称神的响雷果实能力者。",
-    "bio": "艾尼路（Enel）空岛篇主要敌人，自称神的响雷果实能力者。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与韦柏、甘·福尔、蒙布朗·诺兰度、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/enel.webp"
+    "bio": "艾尼路凭响雷果实和心网控制空岛。他将生存试炼当作淘汰居民的手段，路飞的橡胶身体打破了他的优势，黄金钟最终再度响起。",
+    "avatar": "/avatars/enel.webp",
+    "reference": {
+      "title": "艾涅爾",
+      "revision": 49880,
+      "debut": 254
+    },
+    "history": [
+      {
+        "chapter": 254,
+        "name": "艾尼路",
+        "description": "以神的身份统治空岛，利用心网监视人们。",
+        "aliases": [
+          "艾尼路"
+        ],
+        "fruit": {
+          "name": "响雷果实",
+          "type": "logia",
+          "awakened": false
+        },
+        "factions": [
+          "god-army"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "4fc11a328626b87e"
+    }
   },
   {
     "id": "fisher-tiger",
@@ -1028,19 +2036,46 @@ export const characters: Character[] = [
       "fisher-tiger"
     ],
     "factions": [
-      "faction-15"
+      "sun-pirates"
     ],
-    "bounty": null,
+    "bounty": 230000000,
     "fruit": null,
     "haki": [],
-    "origin": null,
-    "firstArc": "fishman-island",
-    "lastArc": null,
+    "origin": "鱼人岛·鱼人街",
+    "firstArc": "marineford",
+    "lastArc": "fishman-island",
     "status": "dead",
     "importance": 7,
     "description": "太阳海贼团创始人，鱼人族解放象征。",
-    "bio": "费舍尔·泰格（Fisher Tiger）太阳海贼团创始人，鱼人族解放象征。鱼人岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与尼普顿、甚平、克尔拉、阿龙等形成同盟、师徒关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/fisher-tiger.webp"
+    "bio": "费舍尔·泰格曾解放被奴役的人们，后来组建太阳海贼团。他护送年幼的克尔拉返乡的经历，深深影响了甚平与阿龙此后的选择。",
+    "avatar": "/avatars/fisher-tiger.webp",
+    "reference": {
+      "title": "費雪·泰格",
+      "revision": 40155,
+      "debut": 521
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 521,
+        "name": "费舍尔·泰格",
+        "description": "在漫画第 521 话登场。"
+      },
+      {
+        "chapter": 622,
+        "factions": [
+          "sun-pirates"
+        ]
+      },
+      {
+        "chapter": 623,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "4fdef813676480df"
+    }
   },
   {
     "id": "franky",
@@ -1057,14 +2092,52 @@ export const characters: Character[] = [
     "bounty": 394000000,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "南海",
     "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "草帽海贼团船匠，改造人。",
-    "bio": "弗兰奇（Franky）草帽海贼团船匠，改造人。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、羅羅亞·索隆、娜美、騙人布等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/franky.webp"
+    "bio": "弗兰奇与冰山都曾跟随汤姆学造船。水之都的争端把他和草帽一伙带到同一阵线，后来他造出千阳号，并作为船匠登船。",
+    "avatar": "/avatars/franky.webp",
+    "reference": {
+      "title": "佛朗基",
+      "revision": 53401,
+      "debut": 329,
+      "boxRevision": 50500
+    },
+    "history": [
+      {
+        "chapter": 329,
+        "name": "弗兰奇",
+        "description": "统领弗兰奇一家的改造人，在水之都与草帽一伙相遇。",
+        "aliases": [
+          "弗兰奇"
+        ]
+      },
+      {
+        "chapter": 435,
+        "bounty": 44000000
+      },
+      {
+        "chapter": 437,
+        "factions": [
+          "faction-01"
+        ]
+      },
+      {
+        "chapter": 801,
+        "bounty": 94000000
+      },
+      {
+        "chapter": 1058,
+        "bounty": 394000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "b9d540125948ce20"
+    }
   },
   {
     "id": "fujitora",
@@ -1085,15 +2158,34 @@ export const characters: Character[] = [
       "type": "paramecia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "伟大航路",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "海军大将，重力果实能力者。",
-    "bio": "一生 (藤虎)（Fujitora）海军大将，重力果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)、荒牧等形成对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/fujitora.webp"
+    "bio": "藤虎身为海军大将仍坚持面对海军制度造成的后果。德雷斯罗萨获救后，他公开向王族与国民致歉，为废除七武海制度发声。",
+    "avatar": "/avatars/fujitora.webp",
+    "reference": {
+      "title": "一笑",
+      "revision": 56420,
+      "debut": 701
+    },
+    "history": [
+      {
+        "chapter": 701,
+        "name": "一生 (藤虎)",
+        "description": "在漫画第 701 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "347e4274042063e7"
+    }
   },
   {
     "id": "gan-fall",
@@ -1105,19 +2197,41 @@ export const characters: Character[] = [
       "gan-fall"
     ],
     "factions": [
-      "faction-15"
+      "skypiea-guards"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "空岛",
     "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "空岛前任神，后来协助草帽一伙。",
-    "bio": "甘·福尔（Gan Fall）空岛前任神，后来协助草帽一伙。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与艾尼路、韦柏、蒙布朗·诺兰度、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/gan-fall.webp"
+    "bio": "甘·福尔曾担任空岛的神，失去地位后仍以天空骑士的身份保护居民。他与山迪亚人长期对立，也见证双方在艾尼路败退后寻求共处。",
+    "avatar": "/avatars/gan-fall.webp",
+    "reference": {
+      "title": "甘·福爾",
+      "revision": 53992,
+      "debut": 237
+    },
+    "history": [
+      {
+        "chapter": 237,
+        "name": "甘·福尔",
+        "description": "以天空骑士的身份保护进入白海的人。",
+        "aliases": [
+          "甘·福尔"
+        ],
+        "factions": [
+          "skypiea-guards"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "3b9cb77fe84da012"
+    }
   },
   {
     "id": "garp",
@@ -1136,13 +2250,38 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "enies-lobby",
+    "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "海军中将，“海军英雄”，路飞的爷爷。",
-    "bio": "蒙奇·D·卡普（Garp）海军中将，“海军英雄”，路飞的爷爷。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、哥尔·D·罗杰、战国、克比等形成家族、对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/garp.webp"
+    "bio": "卡普是路飞的祖父，也受罗杰之托照料艾斯。他在海军职责与家人的命运之间承受冲突，后来又为营救弟子克比率队前往蜂巢岛。",
+    "avatar": "/avatars/garp.webp",
+    "reference": {
+      "title": "蒙其·D·卡普",
+      "revision": 54699,
+      "debut": 92
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 92,
+        "name": "蒙面海军中将",
+        "description": "在漫画第 92 话登场。"
+      },
+      {
+        "chapter": 431,
+        "name": "蒙奇·D·卡普",
+        "description": "路飞的祖父，指导年轻海兵克比与贝鲁梅伯。",
+        "aliases": [
+          "蒙奇·D·卡普"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "9bdb89fdc4cd7cff"
+    }
   },
   {
     "id": "greenbull",
@@ -1169,8 +2308,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 8,
     "description": "海军大将，代号绿牛。",
-    "bio": "荒牧（Ryokugyu）海军大将，代号绿牛。和之国是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)、一生 (藤虎)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/greenbull.webp"
+    "bio": "荒牧在世界会议期间以海军大将身份现身。鬼岛大战后他来到和之国，桃之助和家臣迎战，红发香克斯的介入改变了局面。",
+    "avatar": "/avatars/greenbull.webp",
+    "reference": {
+      "title": "荒卷",
+      "revision": 53462,
+      "debut": 905
+    },
+    "history": [
+      {
+        "chapter": 905,
+        "name": "绿牛",
+        "description": "在漫画第 905 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "eda53e53123346ef"
+    }
   },
   {
     "id": "hancock",
@@ -1183,7 +2338,8 @@ export const characters: Character[] = [
       "Boa Hancock"
     ],
     "factions": [
-      "faction-13"
+      "faction-13",
+      "kuja"
     ],
     "bounty": 1659000000,
     "fruit": {
@@ -1191,15 +2347,49 @@ export const characters: Character[] = [
       "type": "paramecia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色",
+      "霸王色"
+    ],
+    "origin": "女人岛亚马逊百合",
     "firstArc": "marineford",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "海贼女帝，九蛇海贼团船长。",
-    "bio": "波雅·汉库克（Hancock）海贼女帝，九蛇海贼团船长。罗格镇/东海篇是其图谱登场切片，所属线索集中在王下七武海，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/hancock.webp"
+    "bio": "汉库克既是亚马逊百合的皇帝，也是九蛇海贼团船长。她拥有甜甜果实与三种霸气。漫画第521话揭示了三姐妹曾因泰格解放奴隶而逃脱的往事。路飞为她们守住秘密后，汉库克决定帮助他前往推进城。",
+    "avatar": "/avatars/hancock.webp",
+    "reference": {
+      "title": "波雅·漢考克",
+      "revision": 53629,
+      "debut": 516,
+      "boxRevision": 51482
+    },
+    "history": [
+      {
+        "chapter": 516,
+        "name": "波雅·汉库克",
+        "description": "亚马逊百合的皇帝，也是九蛇海贼团的船长。",
+        "aliases": [
+          "波雅·汉库克"
+        ],
+        "fruit": {
+          "name": "甜甜果实",
+          "type": "paramecia",
+          "awakened": false
+        },
+        "factions": [
+          "kuja"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "minimax",
+      "model": "MiniMax-M3.1-Flash",
+      "inputHash": "76a095d4a7ab92e6",
+      "requestHash": "df09b03928e524c0"
+    }
   },
   {
     "id": "hatchan",
@@ -1211,19 +2401,37 @@ export const characters: Character[] = [
       "hatchan"
     ],
     "factions": [
-      "faction-15"
+      "sun-pirates",
+      "arlong-crew"
     ],
-    "bounty": null,
+    "bounty": 8000000,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "龙宫王国鱼人街",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "原阿龙一伙干部，后来与草帽一伙和解。",
-    "bio": "小八（Hatchan）原阿龙一伙干部，后来与草帽一伙和解。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与阿龙、霍迪·琼斯、费舍尔·泰格、甚平等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/hatchan.webp"
+    "bio": "小八曾是阿龙一伙的剑士。与草帽一伙再次相遇时，他选择帮助昔日的敌人，在香波地事件中也不得不面对自己留给娜美的伤害。",
+    "avatar": "/avatars/hatchan.webp",
+    "reference": {
+      "title": "小八",
+      "revision": 48557,
+      "debut": 69
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 69,
+        "name": "小八",
+        "description": "在漫画第 69 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "85d7a116af101c1f"
+    }
   },
   {
     "id": "hawkins",
@@ -1237,21 +2445,37 @@ export const characters: Character[] = [
     "factions": [
       "faction-11"
     ],
-    "bounty": null,
+    "bounty": 320000000,
     "fruit": {
       "name": "稻草果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "北海",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "unknown",
     "importance": 5,
     "description": "超新星之一，稻草果实能力者。",
-    "bio": "巴兹尔·霍金斯（Basil Hawkins）超新星之一，稻草果实能力者。香波地诸岛是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、烬、奎因、杰克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/hawkins.webp"
+    "bio": "霍金斯依靠占卜与稻草果实评估风险。与凯多相遇后，他选择加入百兽阵营，并在鬼岛与基德的搭档基拉交手。",
+    "avatar": "/avatars/hawkins.webp",
+    "reference": {
+      "title": "巴吉魯·霍金斯",
+      "revision": 55762,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "巴兹尔·霍金斯",
+        "description": "在漫画第 498 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "df7d8200bae55b11"
+    }
   },
   {
     "id": "helmeppo",
@@ -1268,14 +2492,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海谢尔兹镇",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "海军成员，早期与克比一同接受卡普训练。",
-    "bio": "贝鲁梅伯（Helmeppo）海军成员，早期与克比一同接受卡普训练。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)、一生 (藤虎)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/helmeppo.webp"
+    "bio": "贝鲁梅伯最初倚仗父亲蒙卡的地位欺压别人。失去庇护后，他和克比一同进入海军，在卡普身边训练，并参与营救克比的行动。",
+    "avatar": "/avatars/helmeppo.webp",
+    "reference": {
+      "title": "貝魯梅伯",
+      "revision": 52142,
+      "debut": 3
+    },
+    "history": [
+      {
+        "chapter": 3,
+        "name": "贝鲁梅伯",
+        "description": "在漫画第 3 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6a0153056a4e0bcc"
+    }
   },
   {
     "id": "hiriluk",
@@ -1287,19 +2527,39 @@ export const characters: Character[] = [
       "hiriluk"
     ],
     "factions": [
-      "faction-15"
+      "drum"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "西海",
     "firstArc": "alabasta",
-    "lastArc": null,
+    "lastArc": "alabasta",
     "status": "dead",
     "importance": 6,
     "description": "磁鼓岛医生，乔巴精神上的父亲。",
-    "bio": "希鲁鲁克（Hiriluk）磁鼓岛医生，乔巴精神上的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与托尼托尼·乔巴、库蕾哈、多尔顿、瓦波尔等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/hiriluk.webp"
+    "bio": "希鲁鲁克收留了被排斥的乔巴，把对医学的理想传给了他。即使身体已经无法坚持，他仍试图用盛开的樱花改变磁鼓国人心中的寒冬。",
+    "avatar": "/avatars/hiriluk.webp",
+    "reference": {
+      "title": "西爾爾克",
+      "revision": 40916,
+      "debut": 141
+    },
+    "history": [
+      {
+        "chapter": 141,
+        "name": "希鲁鲁克",
+        "description": "在漫画第 141 话登场。"
+      },
+      {
+        "chapter": 145,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "ad611098bfdb52c1"
+    }
   },
   {
     "id": "hiyori",
@@ -1316,14 +2576,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "白胡子海贼团船上",
     "firstArc": "wano",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "光月御田之女，桃之助的妹妹。",
-    "bio": "光月日和（Kozuki Hiyori）光月御田之女，桃之助的妹妹。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月桃之助、光月御田、光月时等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/hiyori.webp"
+    "bio": "日和是桃之助的妹妹，留在和之国度过了漫长的隐忍岁月。河松与传次郎先后保护她，让她得以在花之都以小紫的身份生存。",
+    "avatar": "/avatars/hiyori.webp",
+    "reference": {
+      "title": "光月日和",
+      "revision": 53220,
+      "debut": 909
+    },
+    "history": [
+      {
+        "chapter": 909,
+        "name": "神秘女子",
+        "description": "在漫画第 909 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "40a0ba4eb2eb91d4"
+    }
   },
   {
     "id": "hody-jones",
@@ -1335,19 +2611,35 @@ export const characters: Character[] = [
       "hody-jones"
     ],
     "factions": [
-      "faction-15"
+      "new-fishman"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "龙宫王国（鱼人街）",
     "firstArc": "fishman-island",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "新鱼人海贼团首领，鱼人岛篇主要敌人。",
-    "bio": "霍迪·琼斯（Hody Jones）新鱼人海贼团首领，鱼人岛篇主要敌人。鱼人岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与阿龙、小八、费舍尔·泰格、甚平等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/hody-jones.webp"
+    "bio": "霍迪在鱼人街成长，将继承的仇恨化作对龙宫王国的政变。他用凶药换取力量，最终与试图保护岛民和方舟的路飞交锋。",
+    "avatar": "/avatars/hody-jones.webp",
+    "reference": {
+      "title": "荷帝·瓊斯",
+      "revision": 49829,
+      "debut": 608
+    },
+    "history": [
+      {
+        "chapter": 608,
+        "name": "霍迪·琼斯",
+        "description": "在漫画第 608 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "cbf46dcc6a591d56"
+    }
   },
   {
     "id": "hogback",
@@ -1359,19 +2651,35 @@ export const characters: Character[] = [
       "hogback"
     ],
     "factions": [
-      "faction-15"
+      "thriller-bark-crew"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "西海",
     "firstArc": "thriller-bark",
     "lastArc": null,
     "status": "alive",
     "importance": 4,
     "description": "莫利亚麾下医生，参与制造僵尸军团。",
-    "bio": "霍古巴克（Hogback）莫利亚麾下医生，参与制造僵尸军团。恐怖三桅帆船是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与月光·莫利亚、佩罗娜、羅羅亞·索隆、龙马等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/hogback.webp"
+    "bio": "霍古巴克在恐怖三桅帆船上为莫利亚拼接尸体。他追求使死者重新活动的手段，也与希望医术服务于生命的乔巴发生冲突。",
+    "avatar": "/avatars/hogback.webp",
+    "reference": {
+      "title": "赫古巴庫",
+      "revision": 40651,
+      "debut": 446
+    },
+    "history": [
+      {
+        "chapter": 446,
+        "name": "霍古巴克",
+        "description": "在漫画第 446 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "c00e65eba3a904d8"
+    }
   },
   {
     "id": "iceburg",
@@ -1383,19 +2691,35 @@ export const characters: Character[] = [
       "iceburg"
     ],
     "factions": [
-      "faction-15"
+      "galley-la"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "水之七岛",
     "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "水之七岛市长兼卡雷拉公司社长，汤姆弟子。",
-    "bio": "艾斯巴古（Iceburg）水之七岛市长兼卡雷拉公司社长，汤姆弟子。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、汤姆、包利、可可罗等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/iceburg.webp"
+    "bio": "冰山与弗兰奇师出同门。作为水之都市长和卡雷拉公司负责人，他保守古代兵器设计图的秘密，因此成为 CP9 长期潜伏的目标。",
+    "avatar": "/avatars/iceburg.webp",
+    "reference": {
+      "title": "艾斯巴古",
+      "revision": 40819,
+      "debut": 323
+    },
+    "history": [
+      {
+        "chapter": 323,
+        "name": "艾斯巴古",
+        "description": "在漫画第 323 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "bb8401a778348271"
+    }
   },
   {
     "id": "igaram",
@@ -1412,14 +2736,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "阿拉巴斯坦王国",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 4,
     "description": "阿拉巴斯坦王国护卫队长，薇薇的忠诚护卫。",
-    "bio": "伊卡莱姆（Igaram）阿拉巴斯坦王国护卫队长，薇薇的忠诚护卫。阿拉巴斯坦是其图谱登场切片，所属线索集中在阿拉巴斯坦王国，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、奈菲鲁塔莉·寇布拉、贝尔、寇沙等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/igaram.webp"
+    "bio": "伊卡莱姆为调查阿拉巴斯坦危机，和薇薇一起潜入巴洛克工作社。身份暴露后，他试图引开追兵，给公主争取逃脱与返乡的机会。",
+    "avatar": "/avatars/igaram.webp",
+    "reference": {
+      "title": "尹卡蘭姆",
+      "revision": 40500,
+      "debut": 106
+    },
+    "history": [
+      {
+        "chapter": 106,
+        "name": "伊卡莱姆（Mr.8）",
+        "description": "在漫画第 106 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d07ab98c8b1e9d78"
+    }
   },
   {
     "id": "imu",
@@ -1438,13 +2778,29 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "whole-cake",
+    "firstArc": "wano",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "巨大王座的实际主人，世界政府的最高权力者，五老星亦需对其叩拜。",
-    "bio": "伊姆（Imu）巨大王座的实际主人，世界政府的最高权力者，五老星亦需对其叩拜。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与杰加尔西亚·萨坦圣、玛卡斯·玛斯圣、托普曼·沃丘利圣、赞巴龙·V·纳斯寿郎圣等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/imu.webp"
+    "bio": "伊姆居于世界政府深处，连五老星也向其俯首。寇布拉对历史的追问让伊姆走到台前，萨博则成为这场王座间会面的目击者。",
+    "avatar": "/avatars/imu.webp",
+    "reference": {
+      "title": "奈羅納·伊姆聖",
+      "revision": 56947,
+      "debut": 906
+    },
+    "history": [
+      {
+        "chapter": 906,
+        "name": "王座前的神秘人",
+        "description": "在漫画第 906 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "1a0489d6081efccd"
+    }
   },
   {
     "id": "inuarashi",
@@ -1456,19 +2812,39 @@ export const characters: Character[] = [
       "inuarashi"
     ],
     "factions": [
-      "faction-14"
+      "faction-14",
+      "minks"
     ],
     "bounty": null,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "摩科莫公国",
     "firstArc": "zou",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "毛皮族之王之一，赤鞘九侠成员。",
-    "bio": "犬岚（Inuarashi）毛皮族之王之一，赤鞘九侠成员。佐乌是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/inuarashi.webp"
+    "bio": "犬岚在白天治理佐乌，也是光月御田的家臣。面对杰克寻找雷藏的逼迫，他和猫蝮蛇分别率领毛皮族抵抗，并继续履行与光月家的约定。",
+    "avatar": "/avatars/inuarashi.webp",
+    "reference": {
+      "title": "犬嵐",
+      "revision": 50515,
+      "debut": 808
+    },
+    "history": [
+      {
+        "chapter": 808,
+        "name": "犬岚",
+        "description": "在漫画第 808 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "ff0b944099bdb607"
+    }
   },
   {
     "id": "ivankov",
@@ -1490,14 +2866,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路卡马帕卡王国",
     "firstArc": "marineford",
     "lastArc": null,
     "status": "alive",
     "importance": 8,
     "description": "革命军G军军队长，“人妖王”。",
-    "bio": "安布里奥·伊万科夫（Ivankov）革命军G军军队长，“人妖王”。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙奇·D·龙、萨博、巴索罗米·熊、克尔拉等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/ivankov.webp"
+    "bio": "伊万科夫在推进城经营新人类乐园。遇到路飞后，他为其中毒的身体施治，并在越狱及顶上战争期间继续帮助龙的儿子。",
+    "avatar": "/avatars/ivankov.webp",
+    "reference": {
+      "title": "艾波利歐·伊娃柯夫",
+      "revision": 54028,
+      "debut": 537
+    },
+    "history": [
+      {
+        "chapter": 537,
+        "name": "安布里奥·伊万科夫",
+        "description": "在漫画第 537 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "2318ba215d2ec9c5"
+    }
   },
   {
     "id": "izo",
@@ -1513,17 +2905,40 @@ export const characters: Character[] = [
       "faction-03",
       "faction-14"
     ],
-    "bounty": null,
+    "bounty": 510000000,
     "fruit": null,
-    "haki": [],
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
     "origin": null,
-    "firstArc": "wano",
-    "lastArc": null,
+    "firstArc": "marineford",
+    "lastArc": "wano",
     "status": "dead",
     "importance": 5,
     "description": "白胡子海贼团队长之一，出身和之国。",
-    "bio": "以藏（Izo）白胡子海贼团队长之一，出身和之国。和之国是其图谱登场切片，所属线索集中在白胡子海贼团、和之国，未记录恶魔果实能力。在关系网络中，与爱德华·纽盖特、马尔科、乔兹、波特卡斯·D·艾斯等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/izo.webp"
+    "bio": "以藏出身和之国，后来随白胡子航行。多年后回到故土，他再度和御田昔日的家臣站在一起，为鬼岛的讨伐而战。",
+    "avatar": "/avatars/izo.webp",
+    "reference": {
+      "title": "以藏",
+      "revision": 53983,
+      "debut": 553
+    },
+    "history": [
+      {
+        "chapter": 553,
+        "name": "以藏",
+        "description": "在漫画第 553 话登场。"
+      },
+      {
+        "chapter": 1052,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "bdf036477d4d6599"
+    }
   },
   {
     "id": "jabra",
@@ -1544,14 +2959,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "北海",
     "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "CP9成员，犬犬果实狼形态能力者。",
-    "bio": "加布拉（Jabra）CP9成员，犬犬果实狼形态能力者。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与罗布·路奇、卡库、卡莉法、布鲁诺等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/jabra.webp"
+    "bio": "加布拉隶属 CP9，能变成狼。他与路奇、卡库之间常有争执，在司法岛保卫钥匙的战斗中与山治交手。",
+    "avatar": "/avatars/jabra.webp",
+    "reference": {
+      "title": "賈布拉",
+      "revision": 52017,
+      "debut": 375
+    },
+    "history": [
+      {
+        "chapter": 375,
+        "name": "加布拉",
+        "description": "在漫画第 375 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d031a0a65ca3f6f5"
+    }
   },
   {
     "id": "jack",
@@ -1565,21 +2996,37 @@ export const characters: Character[] = [
     "factions": [
       "faction-11"
     ],
-    "bounty": null,
+    "bounty": 1000000000,
     "fruit": {
       "name": "象象果实·古代种·猛犸象形态",
       "type": "zoan-ancient",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
-    "firstArc": "zou",
+    "origin": "伟大航路",
+    "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "百兽海贼团大看板之一，旱灾杰克。",
-    "bio": "杰克（Jack）百兽海贼团大看板之一，旱灾杰克。佐乌是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、烬、奎因、X·德雷克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/jack.webp"
+    "bio": "杰克为寻找雷藏率部两度攻打佐乌。毛皮族始终守住了秘密，犬岚与猫蝮蛇也把这段血债带到了鬼岛。",
+    "avatar": "/avatars/jack.webp",
+    "reference": {
+      "title": "JACK",
+      "revision": 53997,
+      "debut": 801
+    },
+    "history": [
+      {
+        "chapter": 801,
+        "name": "杰克",
+        "description": "在漫画第 801 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "afc3e721b82cf638"
+    }
   },
   {
     "id": "jinbe",
@@ -1591,19 +3038,55 @@ export const characters: Character[] = [
       "jinbe"
     ],
     "factions": [
+      "sun-pirates",
+      "faction-13",
       "faction-01"
     ],
     "bounty": 1100000000,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "鱼人岛·鱼人街",
     "firstArc": "marineford",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "草帽海贼团舵手，前王下七武海，鲸鲨鱼人。",
-    "bio": "甚平（Jinbe）草帽海贼团舵手，前王下七武海，鲸鲨鱼人。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、月光·莫利亚、波特卡斯·D·艾斯、费舍尔·泰格等形成同船、敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/jinbe.webp"
+    "bio": "甚平继承太阳海贼团的责任，也曾背负七武海的身份。他在推进城和顶上战争帮助路飞，离开大妈旗下后最终担任草帽一伙的舵手。",
+    "avatar": "/avatars/jinbe.webp",
+    "reference": {
+      "title": "吉貝爾",
+      "revision": 54011,
+      "debut": 528,
+      "boxRevision": 47664
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 528,
+        "name": "甚平",
+        "description": "被关在推进城的鱼人，为阻止大战拒绝海军征召。",
+        "aliases": [
+          "甚平"
+        ]
+      },
+      {
+        "chapter": 976,
+        "factions": [
+          "faction-01"
+        ]
+      },
+      {
+        "chapter": 1058,
+        "bounty": 1100000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6d71e1c8731f86aa"
+    }
   },
   {
     "id": "jozu",
@@ -1624,14 +3107,31 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
-    "firstArc": "marineford",
+    "origin": "西海",
+    "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 8,
     "description": "白胡子海贼团第三队队长，“钻石”乔兹。",
-    "bio": "乔兹（Jozu）白胡子海贼团第三队队长，“钻石”乔兹。罗格镇/东海篇是其图谱登场切片，所属线索集中在白胡子海贼团，未记录恶魔果实能力。在关系网络中，与爱德华·纽盖特、马尔科、波特卡斯·D·艾斯、以藏等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/jozu.webp"
+    "bio": "乔兹是白胡子海贼团的队长之一，可以把身体化为钻石。马林梵多大战中，他抵挡袭向白胡子的斩击，也与海军大将交锋。",
+    "avatar": "/avatars/jozu.webp",
+    "reference": {
+      "title": "裘斯",
+      "revision": 54062,
+      "debut": 234
+    },
+    "bountyState": "undisclosed",
+    "history": [
+      {
+        "chapter": 234,
+        "name": "乔兹",
+        "description": "在漫画第 234 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "b11b57846319d58c"
+    }
   },
   {
     "id": "jupiter",
@@ -1650,13 +3150,37 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "egghead",
+    "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "五老星之一，农务武神。",
-    "bio": "谢泼德·十·庇特圣（Jupiter）五老星之一，农务武神。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与伊姆、杰加尔西亚·萨坦圣、玛卡斯·玛斯圣、托普曼·沃丘利圣等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/jupiter.webp"
+    "bio": "十·庇特是五老星之一，掌管农业事务。世界政府高层的行动在蛋头岛事件中走到前台，他也亲自介入阻止贝加庞克的广播。",
+    "avatar": "/avatars/jupiter.webp",
+    "reference": {
+      "title": "雪帕德·十·彼德",
+      "revision": 54322,
+      "debut": 233
+    },
+    "history": [
+      {
+        "chapter": 233,
+        "name": "五老星（金发）",
+        "description": "在漫画第 233 话登场。"
+      },
+      {
+        "chapter": 1086,
+        "name": "谢泼德·十·庇特圣",
+        "description": "世界政府最高权力机构五老星的成员。",
+        "factions": [
+          "faction-16"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "019a32551eedb926"
+    }
   },
   {
     "id": "kaido",
@@ -1684,8 +3208,24 @@ export const characters: Character[] = [
     "status": "unknown",
     "importance": 10,
     "description": "百兽海贼团总督，前四皇，“海陆空最强生物”。",
-    "bio": "凯多（Kaido）百兽海贼团总督，前四皇，“海陆空最强生物”。罗格镇/东海篇是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、夏洛特·玲玲、烬、大和等形成敌对、同盟、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kaido.webp"
+    "bio": "凯多与黑炭大蛇共同把持和之国，百兽海贼团以鬼岛为据点。他在屋顶迎战御田的家臣与新世代海贼，最终被路飞击败。",
+    "avatar": "/avatars/kaido.webp",
+    "reference": {
+      "title": "海道",
+      "revision": 56042,
+      "debut": 795
+    },
+    "history": [
+      {
+        "chapter": 795,
+        "name": "凯多",
+        "description": "在漫画第 795 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "33768be310c63583"
+    }
   },
   {
     "id": "kaku",
@@ -1705,15 +3245,34 @@ export const characters: Character[] = [
       "type": "zoan",
       "awakened": true
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "东海",
     "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 8,
     "description": "CP0特工，原CP9谍报员，长颈鹿果实能力者。",
-    "bio": "卡库（Kaku）CP0特工，原CP9谍报员，长颈鹿果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与罗布·路奇、卡莉法、布鲁诺、加布拉等形成同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kaku.webp"
+    "bio": "卡库以船工身份潜伏在卡雷拉公司，真实任务是为 CP9 寻找古代兵器设计图。司法岛与索隆交锋后，他又以 CP0 成员身份出现在蛋头岛。",
+    "avatar": "/avatars/kaku.webp",
+    "reference": {
+      "title": "卡古",
+      "revision": 54619,
+      "debut": 323
+    },
+    "history": [
+      {
+        "chapter": 323,
+        "name": "卡库",
+        "description": "在漫画第 323 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "618bd3e39d6e03b8"
+    }
   },
   {
     "id": "kalgara",
@@ -1725,19 +3284,47 @@ export const characters: Character[] = [
       "kalgara"
     ],
     "factions": [
-      "faction-15"
+      "shandia"
     ],
     "bounty": null,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色"
+    ],
+    "origin": "加亚·香多拉",
     "firstArc": "skypiea",
-    "lastArc": null,
+    "lastArc": "skypiea",
     "status": "dead",
     "importance": 5,
     "description": "香迪亚大战士，与诺兰度结下跨时代友情。",
-    "bio": "卡尔葛拉（Kalgara）香迪亚大战士，与诺兰度结下跨时代友情。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与艾尼路、韦柏、甘·福尔、蒙布朗·诺兰度等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kalgara.webp"
+    "bio": "卡尔葛拉是数百年前守护香多拉的战士。他与探险家诺兰度由误解走向信任，黄金钟的声音成为双方约定重逢的信号。",
+    "avatar": "/avatars/kalgara.webp",
+    "reference": {
+      "title": "卡爾葛拉",
+      "revision": 54021,
+      "debut": 286
+    },
+    "history": [
+      {
+        "chapter": 286,
+        "name": "卡尔葛拉",
+        "description": "守护香多拉的山迪亚战士，与来到岛上的探险家相遇。",
+        "aliases": [
+          "卡尔葛拉"
+        ],
+        "factions": [
+          "shandia"
+        ]
+      },
+      {
+        "chapter": 292,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5068330be734d0cc"
+    }
   },
   {
     "id": "kalifa",
@@ -1764,8 +3351,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "CP9成员，泡泡果实能力者。",
-    "bio": "卡莉法（Kalifa）CP9成员，泡泡果实能力者。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与罗布·路奇、卡库、布鲁诺、加布拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kalifa.webp"
+    "bio": "卡莉法曾担任冰山的秘书，同时为 CP9 收集情报。身份揭露后她与同伴返回司法岛，并使用泡泡果实迎战追来的草帽一伙。",
+    "avatar": "/avatars/kalifa.webp",
+    "reference": {
+      "title": "卡莉法",
+      "revision": 50334,
+      "debut": 323
+    },
+    "history": [
+      {
+        "chapter": 323,
+        "name": "卡莉法",
+        "description": "在漫画第 323 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6f31ec9f84508781"
+    }
   },
   {
     "id": "kanjuro",
@@ -1786,15 +3389,38 @@ export const characters: Character[] = [
       "type": "paramecia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "和之国九里",
     "firstArc": "dressrosa",
-    "lastArc": null,
+    "lastArc": "wano",
     "status": "dead",
     "importance": 6,
     "description": "赤鞘九侠之一，后揭露为黑炭家内应。",
-    "bio": "勘十郎（Kanjuro）赤鞘九侠之一，后揭露为黑炭家内应。德雷斯罗萨是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kanjuro.webp"
+    "bio": "堪十郎表面上以赤鞘家臣身份陪伴锦卫门，暗中却向大蛇传递消息。讨伐开始前，他的真实立场暴露，桃之助也因此陷入危险。",
+    "avatar": "/avatars/kanjuro.webp",
+    "reference": {
+      "title": "黑炭勘十郎",
+      "revision": 55855,
+      "debut": 754
+    },
+    "history": [
+      {
+        "chapter": 754,
+        "name": "勘十郎",
+        "description": "在漫画第 754 话登场。"
+      },
+      {
+        "chapter": 1044,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "454f234d97343c55"
+    }
   },
   {
     "id": "katakuri",
@@ -1822,8 +3448,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 9,
     "description": "大妈海贼团甜点三将星之首。",
-    "bio": "夏洛特·卡塔库栗（Katakuri）大妈海贼团甜点三将星之首。罗格镇/东海篇是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、蒙其·D·魯夫、夏洛特·佩罗斯佩罗、夏洛特·克力架等形成家族、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/katakuri.webp"
+    "bio": "卡塔库栗承担保护夏洛特家族的责任。他在镜世界拦住路飞，两人的交锋从力量压制逐渐变成对彼此意志的认可。",
+    "avatar": "/avatars/katakuri.webp",
+    "reference": {
+      "title": "夏洛特·卡塔克利",
+      "revision": 52181,
+      "debut": 860
+    },
+    "history": [
+      {
+        "chapter": 860,
+        "name": "夏洛特·卡塔库栗",
+        "description": "在漫画第 860 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "42a1e1c214c6edf9"
+    }
   },
   {
     "id": "kawamatsu",
@@ -1846,8 +3488,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "赤鞘九侠之一，河童外形的武士。",
-    "bio": "河松（Kawamatsu）赤鞘九侠之一，河童外形的武士。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kawamatsu.webp"
+    "bio": "河松曾守护光月日和，后来在兔碗遭到长期囚禁。重获自由后，他重新加入光月家的队伍，把多年积攒的准备带进讨伐行动。",
+    "avatar": "/avatars/kawamatsu.webp",
+    "reference": {
+      "title": "河松",
+      "revision": 50811,
+      "debut": 921
+    },
+    "history": [
+      {
+        "chapter": 921,
+        "name": "河松",
+        "description": "在漫画第 921 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "08146f740406f7c7"
+    }
   },
   {
     "id": "kaya",
@@ -1864,14 +3522,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海西罗布村",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 4,
     "description": "西罗布村少女，乌索普早期重要友人。",
-    "bio": "可雅（Kaya）西罗布村少女，乌索普早期重要友人。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与騙人布等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kaya.webp"
+    "bio": "可雅在西罗布村听乌索普讲述海上故事。管家克洛的阴谋被揭穿后，她把黄金梅丽号赠给即将出海的伙伴，自己也开始学习医学。",
+    "avatar": "/avatars/kaya.webp",
+    "reference": {
+      "title": "可雅",
+      "revision": 52675,
+      "debut": 23
+    },
+    "history": [
+      {
+        "chapter": 23,
+        "name": "可雅",
+        "description": "在漫画第 23 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "8f3d5c2cd812e325"
+    }
   },
   {
     "id": "kid",
@@ -1893,14 +3567,33 @@ export const characters: Character[] = [
       "awakened": true
     },
     "haki": [],
-    "origin": null,
+    "origin": "南海",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "unknown",
     "importance": 9,
     "description": "基德海贼团船长，磁磁果实能力者。",
-    "bio": "尤斯塔斯·基德（Kid）基德海贼团船长，磁磁果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在基德海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、基拉、特拉法尔加·D·瓦铁尔·罗、乔艾莉·波妮等形成对手、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kid.webp"
+    "bio": "基德与基拉从故乡一起出海。他和路飞、罗在香波地相遇，后来又在鬼岛共同迎战四皇，与罗的配合对大妈一战起了决定作用。",
+    "avatar": "/avatars/kid.webp",
+    "reference": {
+      "title": "尤斯塔斯·基德",
+      "revision": 56680,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "尤斯塔斯·基德",
+        "description": "在漫画第 498 话登场。",
+        "factions": [
+          "faction-09"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d6524f6647de412b"
+    }
   },
   {
     "id": "killer",
@@ -1917,14 +3610,30 @@ export const characters: Character[] = [
     "bounty": 200000000,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "南海",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "unknown",
     "importance": 8,
     "description": "基德海贼团战斗员，“杀戮武人”。",
-    "bio": "基拉（Killer）基德海贼团战斗员，“杀戮武人”。罗格镇/东海篇是其图谱登场切片，所属线索集中在基德海贼团，未记录恶魔果实能力。在关系网络中，与尤斯塔斯·基德、特拉法尔加·D·瓦铁尔·罗、乔艾莉·波妮、卡彭·贝基等形成同船、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/killer.webp"
+    "bio": "基拉是基德最信任的伙伴。来到和之国后，他被迫以镰藏的身份行动，和基德重逢后又在鬼岛迎战把伤害转移给船长的霍金斯。",
+    "avatar": "/avatars/killer.webp",
+    "reference": {
+      "title": "奇拉",
+      "revision": 55780,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "基拉",
+        "description": "在漫画第 498 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "411c15e9331c5057"
+    }
   },
   {
     "id": "kinemon",
@@ -1945,15 +3654,35 @@ export const characters: Character[] = [
       "type": "paramecia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "和之国 九里",
     "firstArc": "punk-hazard",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "和之国赤鞘九侠之一，桃之助的重要守护者。",
-    "bio": "锦卫门（Kinemon）和之国赤鞘九侠之一，桃之助的重要守护者。庞克哈萨德是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kinemon.webp"
+    "bio": "锦卫门在庞克哈萨德获得草帽一伙的帮助，一路寻找桃之助与失散的伙伴。他真正的身份与二十年前和之国的变故密切相连。",
+    "avatar": "/avatars/kinemon.webp",
+    "reference": {
+      "title": "錦右衛門",
+      "revision": 54143,
+      "debut": 656,
+      "boxRevision": 46371
+    },
+    "history": [
+      {
+        "chapter": 656,
+        "name": "锦卫门",
+        "description": "在漫画第 656 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "12f5dac29e0fac5d"
+    }
   },
   {
     "id": "king",
@@ -1973,15 +3702,34 @@ export const characters: Character[] = [
       "type": "zoan-ancient",
       "awakened": false
     },
-    "haki": [],
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
     "origin": null,
     "firstArc": "wano",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "百兽海贼团大看板之首，“炎灾”烬。",
-    "bio": "烬（King）百兽海贼团大看板之首，“炎灾”烬。罗格镇/东海篇是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、奎因、杰克、X·德雷克等形成同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/king.webp"
+    "bio": "烬在逃离实验设施时与凯多相遇，此后成为百兽海贼团的大看板。他在鬼岛迎战索隆，露娜利亚族的体质也是这场战斗的关键。",
+    "avatar": "/avatars/king.webp",
+    "reference": {
+      "title": "KING",
+      "revision": 56326,
+      "debut": 925
+    },
+    "history": [
+      {
+        "chapter": 925,
+        "name": "烬",
+        "description": "在漫画第 925 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "561fb74e5e27e852"
+    }
   },
   {
     "id": "kizaru",
@@ -2002,15 +3750,42 @@ export const characters: Character[] = [
       "type": "logia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "北海",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "海军大将，闪闪果实能力者。",
-    "bio": "波鲁萨利诺 (黄猿)（Kizaru）海军大将，闪闪果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、一生 (藤虎)、荒牧等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kizaru.webp"
+    "bio": "波鲁萨利诺能化作光，在香波地以压倒性实力追击超新星。在蛋头岛执行命令时，他面对的却包括战桃丸与贝加庞克等旧识。",
+    "avatar": "/avatars/kizaru.webp",
+    "reference": {
+      "title": "波爾薩利諾",
+      "revision": 54151,
+      "debut": 504
+    },
+    "history": [
+      {
+        "chapter": 504,
+        "name": "波鲁萨利诺 (黄猿)",
+        "description": "在漫画第 504 话登场。"
+      },
+      {
+        "chapter": 507,
+        "fruit": {
+          "name": "闪闪果实",
+          "type": "logia",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5352ce7c32183089"
+    }
   },
   {
     "id": "koala",
@@ -2027,14 +3802,31 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路福尔夏特岛",
     "firstArc": "fishman-island",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "革命军成员，童年曾受太阳海贼团保护。",
-    "bio": "克尔拉（Koala）革命军成员，童年曾受太阳海贼团保护。鱼人岛是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与费舍尔·泰格、蒙奇·D·龙、萨博、安布里奥·伊万科夫等形成同盟、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/koala.webp"
+    "bio": "年幼的克尔拉从奴役中获救，曾由太阳海贼团护送回乡。长大后她加入革命军，在德雷斯罗萨与萨博执行任务。",
+    "avatar": "/avatars/koala.webp",
+    "reference": {
+      "title": "可亞拉",
+      "revision": 53068,
+      "debut": 622
+    },
+    "bountyState": "undisclosed",
+    "history": [
+      {
+        "chapter": 622,
+        "name": "克尔拉",
+        "description": "在漫画第 622 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "3fcc4499b0b29339"
+    }
   },
   {
     "id": "koby",
@@ -2050,15 +3842,41 @@ export const characters: Character[] = [
     ],
     "bounty": null,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "东海",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "海军大佐，卡普的关门弟子。",
-    "bio": "克比（Koby）海军大佐，卡普的关门弟子。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、蒙奇·D·卡普、萨卡斯基 (赤犬)、库赞 (青雉)等形成对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/koby.webp"
+    "bio": "克比从亚尔丽塔船上逃出后加入海军，与贝鲁梅伯一同受卡普训练。他在战场上呼喊停战，也在蜂巢岛营救战中展现了自己的成长。",
+    "avatar": "/avatars/koby.webp",
+    "reference": {
+      "title": "克比",
+      "revision": 54395,
+      "debut": 2
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 2,
+        "name": "克比",
+        "description": "在漫画第 2 话登场。"
+      },
+      {
+        "chapter": 7,
+        "factions": [
+          "faction-02"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "a45e6dbb876eb739"
+    }
   },
   {
     "id": "kohza",
@@ -2076,14 +3894,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路阿拉巴斯坦王国",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 4,
     "description": "阿拉巴斯坦反叛军首领，薇薇的童年伙伴。",
-    "bio": "寇沙（Kohza）阿拉巴斯坦反叛军首领，薇薇的童年伙伴。阿拉巴斯坦是其图谱登场切片，所属线索集中在阿拉巴斯坦王国，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、奈菲鲁塔莉·寇布拉、贝尔、伊卡莱姆等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kohza.webp"
+    "bio": "寇沙是薇薇的童年伙伴。旱灾与挑拨令他带领叛乱军进军王都，童年好友在战场上的重逢也揭出这场内战背后的操纵。",
+    "avatar": "/avatars/kohza.webp",
+    "reference": {
+      "title": "寇沙",
+      "revision": 53649,
+      "debut": 163
+    },
+    "history": [
+      {
+        "chapter": 163,
+        "name": "寇沙",
+        "description": "在漫画第 163 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "17202c5d72cb2888"
+    }
   },
   {
     "id": "kokoro",
@@ -2106,8 +3940,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 4,
     "description": "海上列车站长，水之七岛篇帮助草帽一伙。",
-    "bio": "可可罗（Kokoro）海上列车站长，水之七岛篇帮助草帽一伙。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、汤姆、艾斯巴古、包利等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kokoro.webp"
+    "bio": "可可罗曾与汤姆一道参与海列车事业。司法岛危机中，她驾驶失控海列车送追兵前往目的地，并在水下救起草帽一伙。",
+    "avatar": "/avatars/kokoro.webp",
+    "reference": {
+      "title": "可可羅",
+      "revision": 32568,
+      "debut": 322
+    },
+    "history": [
+      {
+        "chapter": 322,
+        "name": "可可罗",
+        "description": "在漫画第 322 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "a4b126483084e3d3"
+    }
   },
   {
     "id": "kong",
@@ -2125,13 +3975,29 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "marineford",
+    "firstArc": "fishman-island",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "世界政府全军总帅，前海军元帅。",
-    "bio": "空（Kong）世界政府全军总帅，前海军元帅。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与战国、萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kong.webp"
+    "bio": "空曾任海军元帅，后来担任世界政府全军总帅。顶上战争结束后，战国向他提出退任，两人讨论了老一代海军此后的去向。",
+    "avatar": "/avatars/kong.webp",
+    "reference": {
+      "title": "空古",
+      "revision": 53744,
+      "debut": 594
+    },
+    "history": [
+      {
+        "chapter": 594,
+        "name": "空",
+        "description": "在漫画第 594 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "540f4050e475aa4c"
+    }
   },
   {
     "id": "kuina",
@@ -2149,14 +4015,31 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海西摩志基村",
     "firstArc": "romance-dawn",
-    "lastArc": null,
+    "lastArc": "romance-dawn",
     "status": "dead",
     "importance": 5,
     "description": "索隆童年挚友，影响其成为世界第一剑豪的誓言。",
-    "bio": "古伊娜（Kuina）索隆童年挚友，影响其成为世界第一剑豪的誓言。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与羅羅亞·索隆等形成对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kuina.webp"
+    "bio": "古伊娜是索隆小时候始终无法战胜的剑道对手。两人的约定在她意外去世后留了下来，和道一文字也成为索隆剑士生涯的一部分。",
+    "avatar": "/avatars/kuina.webp",
+    "reference": {
+      "title": "克伊娜",
+      "revision": 49037,
+      "debut": 5
+    },
+    "history": [
+      {
+        "chapter": 5,
+        "status": "dead",
+        "name": "古伊娜",
+        "description": "在漫画第 5 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d3eb7a40a80eebf6"
+    }
   },
   {
     "id": "kuma",
@@ -2178,14 +4061,49 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "南海·索尔贝王国",
     "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "前王下七武海，革命军干部，被改造为和平主义者。",
-    "bio": "巴索罗米·熊（Kuma）前王下七武海，革命军干部，被改造为和平主义者。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙奇·D·龙、乔艾莉·波妮、杰加尔西亚·萨坦圣、萨博等形成同盟、家族、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kuma.webp"
+    "bio": "熊曾与革命军同行，也是波妮的养父。为了给女儿换取治疗机会，他接受贝加庞克的改造与世界政府的条件；这些选择的代价在蛋头岛逐渐揭晓。",
+    "avatar": "/avatars/kuma.webp",
+    "reference": {
+      "title": "巴索羅繆·大熊",
+      "revision": 56653,
+      "debut": 233
+    },
+    "history": [
+      {
+        "chapter": 233,
+        "name": "巴索罗缪·熊",
+        "description": "受世界政府召集，在七武海会议现身。",
+        "aliases": [
+          "巴索罗缪·熊"
+        ]
+      },
+      {
+        "chapter": 484,
+        "fruit": {
+          "name": "肉球果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      },
+      {
+        "chapter": 1102,
+        "name": "巴索罗缪·熊",
+        "description": "为波妮接受治疗而签下改造条件，留下过去的记忆。",
+        "aliases": [
+          "巴索罗缪·熊"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "e2b1af22080f1b3f"
+    }
   },
   {
     "id": "kureha",
@@ -2197,19 +4115,38 @@ export const characters: Character[] = [
       "kureha"
     ],
     "factions": [
-      "faction-15"
+      "drum"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路樱花王国（旧磁鼓王国）",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "磁鼓岛名医，乔巴的医学导师。",
-    "bio": "库蕾哈（Kureha）磁鼓岛名医，乔巴的医学导师。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与托尼托尼·乔巴、希鲁鲁克、多尔顿、瓦波尔等形成师徒、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kureha.webp"
+    "bio": "古蕾娃在希鲁鲁克离开后教导乔巴医术。她看穿乔巴想出海的心意，用自己的方式送这个学生离开冬岛。",
+    "avatar": "/avatars/kureha.webp",
+    "reference": {
+      "title": "古蕾娃",
+      "revision": 48907,
+      "debut": 134
+    },
+    "history": [
+      {
+        "chapter": 134,
+        "name": "库蕾哈",
+        "description": "在漫画第 134 话登场。",
+        "factions": [
+          "drum"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6b32073cbf344244"
+    }
   },
   {
     "id": "kuro",
@@ -2221,19 +4158,35 @@ export const characters: Character[] = [
       "kuro"
     ],
     "factions": [
-      "faction-15"
+      "black-cat"
     ],
     "bounty": 16000000,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "黑猫海贼团前船长，以管家身份潜伏在西罗布村。",
-    "bio": "克洛（Kuro）黑猫海贼团前船长，以管家身份潜伏在西罗布村。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、亚尔丽塔、克利克、阿龙等形成敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kuro.webp"
+    "bio": "克洛隐藏海贼身份，在可雅家中担任管家。他策划袭击村庄、夺取财产，乌索普与路飞的介入破坏了他的计划。",
+    "avatar": "/avatars/kuro.webp",
+    "reference": {
+      "title": "克洛",
+      "revision": 53391,
+      "debut": 23
+    },
+    "history": [
+      {
+        "chapter": 23,
+        "name": "克拉巴特尔",
+        "description": "在漫画第 23 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "84c8ab7e8d196fa3"
+    }
   },
   {
     "id": "kyros",
@@ -2250,14 +4203,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路德雷斯罗萨",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "德雷斯罗萨传奇斗士，蕾贝卡之父。",
-    "bio": "居鲁士（Kyros）德雷斯罗萨传奇斗士，蕾贝卡之父。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、维奥莱特、蕾贝卡、雷欧等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/kyros.webp"
+    "bio": "居鲁士曾是竞技场的不败剑斗士，也是蕾贝卡的父亲。变成玩具后，即使家人失去对他的记忆，他仍选择守在女儿身边。",
+    "avatar": "/avatars/kyros.webp",
+    "reference": {
+      "title": "居魯士",
+      "revision": 49063,
+      "debut": 702
+    },
+    "history": [
+      {
+        "chapter": 702,
+        "name": "居鲁士",
+        "description": "在漫画第 702 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "9ba3d4aa7aa51d15"
+    }
   },
   {
     "id": "law",
@@ -2270,6 +4239,7 @@ export const characters: Character[] = [
       "Trafalgar D. Water Law"
     ],
     "factions": [
+      "faction-13",
       "faction-08"
     ],
     "bounty": 3000000000,
@@ -2279,14 +4249,42 @@ export const characters: Character[] = [
       "awakened": true
     },
     "haki": [],
-    "origin": null,
+    "origin": "北海·弗雷凡斯",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "红心海贼团船长兼船医，手术果实能力者。",
-    "bio": "特拉法尔加·D·瓦铁尔·罗（Law）红心海贼团船长兼船医，手术果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在红心海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、唐吉诃德·多弗朗明哥、贝波、柯拉松等形成同盟、敌对、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/law.webp"
+    "bio": "罗为阻止多弗朗明哥而与路飞结成同盟。他的计划既牵动地下交易和四皇势力，也承载着少年时被柯拉松救下的往事。",
+    "avatar": "/avatars/law.webp",
+    "reference": {
+      "title": "托拉法爾加·D·瓦特爾·羅",
+      "revision": 56380,
+      "debut": 498,
+      "boxRevision": 49288
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "特拉法尔加·D·瓦铁尔·罗",
+        "description": "在漫画第 498 话登场。",
+        "factions": [
+          "faction-08"
+        ]
+      },
+      {
+        "chapter": 504,
+        "fruit": {
+          "name": "手术果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "8c8c18307919ccff"
+    }
   },
   {
     "id": "leo",
@@ -2298,7 +4296,7 @@ export const characters: Character[] = [
       "leo"
     ],
     "factions": [
-      "faction-15"
+      "grand-fleet"
     ],
     "bounty": null,
     "fruit": {
@@ -2307,14 +4305,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路格林比特顿达塔王国",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "咚塔塔族战士，草帽大船团成员。",
-    "bio": "雷欧（Leo）咚塔塔族战士，草帽大船团成员。德雷斯罗萨是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与力库王、维奥莱特、蕾贝卡、居鲁士等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/leo.webp"
+    "bio": "雷欧属于格林比特的咚塔塔族。他与伙伴为了营救被奴役的同族加入德雷斯罗萨的行动，后来成为草帽大船团的一名船长。",
+    "avatar": "/avatars/leo.webp",
+    "reference": {
+      "title": "雷奧",
+      "revision": 51454,
+      "debut": 711
+    },
+    "history": [
+      {
+        "chapter": 711,
+        "name": "雷欧",
+        "description": "在漫画第 711 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "7184c54dffe7103a"
+    }
   },
   {
     "id": "lucci",
@@ -2335,15 +4349,34 @@ export const characters: Character[] = [
       "type": "zoan",
       "awakened": true
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "伟大航路",
     "firstArc": "enies-lobby",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "世界政府直属秘密最高谍报机关CP0特工，曾是CP9的最强战力。",
-    "bio": "罗布·路奇（Lucci）世界政府直属秘密最高谍报机关CP0特工，曾是CP9的最强战力。罗格镇/东海篇是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、卡库、斯潘达姆、卡莉法等形成敌对、同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/lucci.webp"
+    "bio": "路奇在水之都潜伏多年，以造船工的身份寻找古代兵器设计图。他在司法岛败于路飞，升入 CP0 后两人又在蛋头岛相遇。",
+    "avatar": "/avatars/lucci.webp",
+    "reference": {
+      "title": "羅布·路基",
+      "revision": 56276,
+      "debut": 323
+    },
+    "history": [
+      {
+        "chapter": 323,
+        "name": "罗布·路奇",
+        "description": "在漫画第 323 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "99422c4bb11523a6"
+    }
   },
   {
     "id": "luffy",
@@ -2372,14 +4405,80 @@ export const characters: Character[] = [
       "武装色",
       "霸王色"
     ],
-    "origin": "“东方蓝”的佛夏村",
+    "origin": "东海·哥雅王国风车村",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
-    "description": "草帽海贼团船长，新四皇之一，橡胶果实能力者，梦想是成为海贼王。",
-    "bio": "蒙其·D·魯夫（Monkey D. Luffy）草帽海贼团船长，新四皇之一，橡胶果实能力者，梦想是成为海贼王。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，拥有橡胶果实。在关系网络中，与羅羅亞·索隆、娜美、騙人布、賓什莫克·香吉士等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/luffy.webp"
+    "description": "草帽海贼团船长。为了成为海贼王，他与伙伴一同寻找大秘宝。",
+    "bio": "路飞在风车村受香克斯影响而向往大海，并答应有朝一日归还草帽。出海后，他邀请索隆等人同行，每到一座岛都要在伙伴的愿望与眼前的危机之间作出选择。为了救艾斯，他甚至独自闯入推进城。",
+    "avatar": "/avatars/luffy.webp",
+    "reference": {
+      "title": "蒙其·D·魯夫",
+      "revision": 56233,
+      "debut": 1,
+      "boxRevision": 54566
+    },
+    "history": [
+      {
+        "chapter": 1,
+        "name": "路飞",
+        "description": "受香克斯影响出海，梦想找到大秘宝，成为海贼王。",
+        "factions": [
+          "faction-01"
+        ],
+        "aliases": [
+          "路飞",
+          "草帽小子"
+        ],
+        "fruit": {
+          "name": "橡胶果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      },
+      {
+        "chapter": 96,
+        "bounty": 30000000
+      },
+      {
+        "chapter": 213,
+        "bounty": 100000000
+      },
+      {
+        "chapter": 435,
+        "bounty": 300000000
+      },
+      {
+        "chapter": 601,
+        "bounty": 400000000
+      },
+      {
+        "chapter": 801,
+        "bounty": 500000000
+      },
+      {
+        "chapter": 903,
+        "bounty": 1500000000
+      },
+      {
+        "chapter": 1044,
+        "fruit": {
+          "name": "人人果实·幻兽种·尼卡形态",
+          "type": "zoan-mythical",
+          "awakened": true
+        },
+        "description": "在鬼岛与凯多交战时觉醒，展现尼卡形态。"
+      },
+      {
+        "chapter": 1053,
+        "bounty": 3000000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "99210516b84d6f79"
+    }
   },
   {
     "id": "marco",
@@ -2399,15 +4498,37 @@ export const characters: Character[] = [
       "type": "zoan-mythical",
       "awakened": false
     },
-    "haki": [],
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
     "origin": null,
-    "firstArc": "marineford",
+    "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "白胡子海贼团第一队队长兼船医，“不死鸟”。",
-    "bio": "马尔科（Marco）白胡子海贼团第一队队长兼船医，“不死鸟”。罗格镇/东海篇是其图谱登场切片，所属线索集中在白胡子海贼团，未记录恶魔果实能力。在关系网络中，与爱德华·纽盖特、波特卡斯·D·艾斯、乔兹、以藏等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/marco.webp"
+    "bio": "马尔科领着白胡子海贼团第一队，兼任船医。顶上战争后他仍照看故乡留下的牵挂，后来又前往和之国，帮助讨伐凯多的一方。",
+    "avatar": "/avatars/marco.webp",
+    "reference": {
+      "title": "馬可",
+      "revision": 55196,
+      "debut": 234
+    },
+    "history": [
+      {
+        "chapter": 234,
+        "name": "马尔科",
+        "description": "在漫画第 234 话登场。",
+        "factions": [
+          "faction-03"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "0a32fbbe9f468a60"
+    }
   },
   {
     "id": "mars",
@@ -2426,13 +4547,37 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "egghead",
+    "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "五老星之一，环境武神。",
-    "bio": "玛卡斯·玛斯圣（Mars）五老星之一，环境武神。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与伊姆、杰加尔西亚·萨坦圣、托普曼·沃丘利圣、赞巴龙·V·纳斯寿郎圣等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/mars.webp"
+    "bio": "马兹是五老星之一，掌管环境事务。在蛋头岛，他和其他五老星一起介入战斗，并追查贝加庞克向世界播送讯息的源头。",
+    "avatar": "/avatars/mars.webp",
+    "reference": {
+      "title": "馬卡司·馬茲",
+      "revision": 54316,
+      "debut": 233
+    },
+    "history": [
+      {
+        "chapter": 233,
+        "name": "五老星（长须）",
+        "description": "在漫画第 233 话登场。"
+      },
+      {
+        "chapter": 1086,
+        "name": "玛卡斯·玛斯圣",
+        "description": "世界政府最高权力机构五老星的成员。",
+        "factions": [
+          "faction-16"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "f726041ded162339"
+    }
   },
   {
     "id": "mihawk",
@@ -2445,6 +4590,7 @@ export const characters: Character[] = [
       "Dracule Mihawk"
     ],
     "factions": [
+      "faction-13",
       "faction-07"
     ],
     "bounty": 3590000000,
@@ -2456,8 +4602,25 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 10,
     "description": "“鹰眼”，世界第一大剑豪。",
-    "bio": "乔拉可尔·米霍克（Mihawk）“鹰眼”，世界第一大剑豪。罗格镇/东海篇是其图谱登场切片，所属线索集中在十字工会，未记录恶魔果实能力。在关系网络中，与巴基、羅羅亞·索隆等形成同盟、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/mihawk.webp"
+    "bio": "米霍克在巴拉蒂轻易击败索隆，却记住了这个不肯背向对手的剑士。后来索隆向他请求修行，他从追赶的目标变成亲自教导索隆的人。",
+    "avatar": "/avatars/mihawk.webp",
+    "reference": {
+      "title": "喬拉可爾·密佛格",
+      "revision": 55084,
+      "debut": 49
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 49,
+        "name": "乔拉可尔·米霍克",
+        "description": "在漫画第 49 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "650504990675b9a2"
+    }
   },
   {
     "id": "momonosuke",
@@ -2478,14 +4641,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "白胡子海贼团船上",
     "firstArc": "punk-hazard",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "光月御田之子，和之国篇核心人物。",
-    "bio": "光月桃之助（Kozuki Momonosuke）光月御田之子，和之国篇核心人物。庞克哈萨德是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月日和、光月御田、凯多等形成家族、敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/momonosuke.webp"
+    "bio": "桃之助随锦卫门与草帽一伙同行，逐步承担起御田之子的身份。鬼岛大战让他必须直面凯多，也让和之国的人们重新看到光月家的继承者。",
+    "avatar": "/avatars/momonosuke.webp",
+    "reference": {
+      "title": "光月桃之助",
+      "revision": 56980,
+      "debut": 684
+    },
+    "history": [
+      {
+        "chapter": 684,
+        "name": "光月桃之助",
+        "description": "在漫画第 684 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "c18c9555d994acd6"
+    }
   },
   {
     "id": "monet",
@@ -2497,7 +4676,8 @@ export const characters: Character[] = [
       "monet"
     ],
     "factions": [
-      "faction-20"
+      "faction-20",
+      "donquixote"
     ],
     "bounty": null,
     "fruit": {
@@ -2506,14 +4686,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "北海",
     "firstArc": "punk-hazard",
     "lastArc": null,
     "status": "dead",
     "importance": 5,
     "description": "唐吉诃德家族成员，曾在庞克哈萨德协助凯撒。",
-    "bio": "莫奈（Monet）唐吉诃德家族成员，曾在庞克哈萨德协助凯撒。庞克哈萨德是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、砂糖、赛尼奥尔·皮克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/monet.webp"
+    "bio": "莫奈以秘书的身份协助凯撒，实际听命于多弗朗明哥。她在庞克哈萨德利用雪雪果实阻拦敌人，并试图为家族的计划牺牲自己。",
+    "avatar": "/avatars/monet.webp",
+    "reference": {
+      "title": "莫內",
+      "revision": 56344,
+      "debut": 657
+    },
+    "history": [
+      {
+        "chapter": 657,
+        "name": "莫奈",
+        "description": "在漫画第 657 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "317aefab34f97f75"
+    }
   },
   {
     "id": "moria",
@@ -2526,7 +4722,8 @@ export const characters: Character[] = [
       "Gecko Moria"
     ],
     "factions": [
-      "faction-13"
+      "faction-13",
+      "thriller-bark-crew"
     ],
     "bounty": 320000000,
     "fruit": {
@@ -2541,8 +4738,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 7,
     "description": "前王下七武海，恐怖三桅帆船的主人。",
-    "bio": "月光·莫利亚（Moria）前王下七武海，恐怖三桅帆船的主人。罗格镇/东海篇是其图谱登场切片，所属线索集中在王下七武海，未记录恶魔果实能力。在关系网络中，与凯多、蒙其·D·魯夫、甚平、唐吉诃德·多弗朗明哥等形成敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/moria.webp"
+    "bio": "莫利亚在恐怖三桅帆船收集影子，组建僵尸军团。他与路飞的冲突围绕被夺走的影子展开，失去七武海地位后仍在追寻失散的部下。",
+    "avatar": "/avatars/moria.webp",
+    "reference": {
+      "title": "月光摩利亞",
+      "revision": 56952,
+      "debut": 449
+    },
+    "history": [
+      {
+        "chapter": 449,
+        "name": "月光·莫利亚",
+        "description": "在漫画第 449 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "dfb02e1be59cd739"
+    }
   },
   {
     "id": "mr-1-daz-bones",
@@ -2554,23 +4767,40 @@ export const characters: Character[] = [
       "mr-1-daz-bones"
     ],
     "factions": [
-      "faction-07"
+      "faction-07",
+      "baroque"
     ],
-    "bounty": null,
+    "bounty": 75000000,
     "fruit": {
       "name": "快斩果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "西海",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "原巴洛克工作社Mr.1，后与克洛克达尔一同行动。",
-    "bio": "达兹·波尼斯（Daz Bones）原巴洛克工作社Mr.1，后与克洛克达尔一同行动。阿拉巴斯坦是其图谱登场切片，所属线索集中在十字工会，未记录恶魔果实能力。在关系网络中，与克洛克达尔、冯·克雷、加尔·迪诺等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/mr-1-daz-bones.webp"
+    "bio": "达兹·波尼斯在巴洛克工作社使用 Mr.1 的代号。与索隆的对决迫使后者领悟斩铁，越狱后他继续追随克洛克达尔。",
+    "avatar": "/avatars/mr-1-daz-bones.webp",
+    "reference": {
+      "title": "達茲·波涅士",
+      "revision": 40809,
+      "debut": 160
+    },
+    "history": [
+      {
+        "chapter": 160,
+        "name": "达兹·波尼斯",
+        "description": "在漫画第 160 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "e274aac506e16650"
+    }
   },
   {
     "id": "mr-2-bon-clay",
@@ -2582,23 +4812,39 @@ export const characters: Character[] = [
       "mr-2-bon-clay"
     ],
     "factions": [
-      "faction-15"
+      "baroque"
     ],
-    "bounty": null,
+    "bounty": 32000000,
     "fruit": {
       "name": "模仿果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "东海",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "原巴洛克工作社Mr.2，多次帮助路飞一行。",
-    "bio": "冯·克雷（Bentham）原巴洛克工作社Mr.2，多次帮助路飞一行。阿拉巴斯坦是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与克洛克达尔、达兹·波尼斯、加尔·迪诺等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/mr-2-bon-clay.webp"
+    "bio": "冯·克雷能够模仿他人容貌。他与草帽一伙本是敌对双方，后来在阿拉巴斯坦和推进城两度以自己的选择掩护路飞一方离开。",
+    "avatar": "/avatars/mr-2-bon-clay.webp",
+    "reference": {
+      "title": "班薩姆",
+      "revision": 55928,
+      "debut": 129
+    },
+    "history": [
+      {
+        "chapter": 129,
+        "name": "冯·克雷",
+        "description": "在漫画第 129 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "98ba21e6ee2ef32e"
+    }
   },
   {
     "id": "mr-3-galdino",
@@ -2610,23 +4856,40 @@ export const characters: Character[] = [
       "mr-3-galdino"
     ],
     "factions": [
-      "faction-07"
+      "faction-07",
+      "baroque"
     ],
-    "bounty": null,
+    "bounty": 24000000,
     "fruit": {
       "name": "蜡蜡果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "南海",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "原巴洛克工作社Mr.3，蜡烛果实能力者。",
-    "bio": "加尔·迪诺（Galdino）原巴洛克工作社Mr.3，蜡烛果实能力者。阿拉巴斯坦是其图谱登场切片，所属线索集中在十字工会，未记录恶魔果实能力。在关系网络中，与克洛克达尔、达兹·波尼斯、冯·克雷等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/mr-3-galdino.webp"
+    "bio": "加尔·迪诺凭蜡蜡果实布置陷阱，曾以 Mr.3 的身份追击薇薇。推进城越狱使他与昔日敌人同行，他的蜡制工具也在战场上派上用场。",
+    "avatar": "/avatars/mr-3-galdino.webp",
+    "reference": {
+      "title": "賈爾迪諾",
+      "revision": 50199,
+      "debut": 117
+    },
+    "history": [
+      {
+        "chapter": 117,
+        "name": "加尔·迪诺",
+        "description": "在漫画第 117 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "9dbd335cf0375ff4"
+    }
   },
   {
     "id": "nami",
@@ -2644,14 +4907,53 @@ export const characters: Character[] = [
     "bounty": 366000000,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海（由贝尔梅尔收养，在可可亚西村长大）",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "草帽海贼团航海士，梦想是画出全世界的航海图。",
-    "bio": "娜美（Nami）草帽海贼团航海士，梦想是画出全世界的航海图。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、阿龙、羅羅亞·索隆、騙人布等形成同船、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/nami.webp"
+    "bio": "娜美在阿龙的控制下绘制海图，希望用攒下的钱赎回村庄。路飞和伙伴们来到可可亚西村后，她把求助说出了口，并以航海士的身份踏上绘制世界地图的旅程。",
+    "avatar": "/avatars/nami.webp",
+    "reference": {
+      "title": "娜美",
+      "revision": 55894,
+      "debut": 8,
+      "boxRevision": 53722
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 8,
+        "name": "娜美",
+        "description": "精通航海与海图，专门偷海贼的财宝。",
+        "aliases": [
+          "娜美"
+        ]
+      },
+      {
+        "chapter": 94,
+        "factions": [
+          "faction-01"
+        ]
+      },
+      {
+        "chapter": 435,
+        "bounty": 16000000
+      },
+      {
+        "chapter": 801,
+        "bounty": 66000000
+      },
+      {
+        "chapter": 1058,
+        "bounty": 366000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "3ff61c8adf0624e5"
+    }
   },
   {
     "id": "nekomamushi",
@@ -2663,7 +4965,8 @@ export const characters: Character[] = [
       "nekomamushi"
     ],
     "factions": [
-      "faction-14"
+      "faction-14",
+      "minks"
     ],
     "bounty": null,
     "fruit": null,
@@ -2674,8 +4977,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 6,
     "description": "毛皮族之王之一，赤鞘九侠成员。",
-    "bio": "猫蝮蛇（Nekomamushi）毛皮族之王之一，赤鞘九侠成员。佐乌是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/nekomamushi.webp"
+    "bio": "猫蝮蛇在夜间治理佐乌，多年前曾随御田出海。在保护雷藏的战斗后，他寻访白胡子海贼团的旧友，为和之国的讨伐召集援手。",
+    "avatar": "/avatars/nekomamushi.webp",
+    "reference": {
+      "title": "貓蝮蛇",
+      "revision": 34283,
+      "debut": 809
+    },
+    "history": [
+      {
+        "chapter": 809,
+        "name": "猫蝮蛇",
+        "description": "在漫画第 809 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "a536743160b7268c"
+    }
   },
   {
     "id": "neptune",
@@ -2692,14 +5011,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "鱼人岛·龙宫王国",
     "firstArc": "fishman-island",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "龙宫王国国王，被称作“海神”，白星的父亲。",
-    "bio": "尼普顿（Neptune）龙宫王国国王，被称作“海神”，白星的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在龙宫王国，未记录恶魔果实能力。在关系网络中，与白星、费舍尔·泰格等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/neptune.webp"
+    "bio": "尼普顿统治龙宫王国，也是白星的父亲。他面对的不只有鱼人海贼的政变，还有怎样延续乙姬希望鱼人与人类共处的心愿。",
+    "avatar": "/avatars/neptune.webp",
+    "reference": {
+      "title": "尼普頓",
+      "revision": 47804,
+      "debut": 611
+    },
+    "history": [
+      {
+        "chapter": 611,
+        "name": "尼普顿",
+        "description": "在漫画第 611 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "957fb005922840b2"
+    }
   },
   {
     "id": "noland",
@@ -2716,14 +5051,37 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "北海卢布尼尔王国",
     "firstArc": "skypiea",
-    "lastArc": null,
+    "lastArc": "skypiea",
     "status": "dead",
     "importance": 5,
     "description": "北海探险家，与卡尔葛拉的传说贯穿空岛篇。",
-    "bio": "蒙布朗·诺兰度（Mont Blanc Noland）北海探险家，与卡尔葛拉的传说贯穿空岛篇。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与艾尼路、韦柏、甘·福尔、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/noland.webp"
+    "bio": "诺兰度从北海远航到加亚，与山迪亚战士卡尔葛拉成为朋友。岛屿被冲上天空后，他再也无法向国王证明黄金乡所在，两人的故事却由后世延续。",
+    "avatar": "/avatars/noland.webp",
+    "reference": {
+      "title": "蒙布朗·諾蘭德",
+      "revision": 49147,
+      "debut": 286
+    },
+    "history": [
+      {
+        "chapter": 286,
+        "name": "蒙布朗·诺兰度",
+        "description": "来自北海的探险家，在数百年前抵达加亚。",
+        "aliases": [
+          "蒙布朗·诺兰度"
+        ]
+      },
+      {
+        "chapter": 292,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "48d60411be3de70d"
+    }
   },
   {
     "id": "nusjuro",
@@ -2742,13 +5100,37 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "egghead",
+    "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "五老星之一，财务武神。",
-    "bio": "赞巴龙·V·纳斯寿郎圣（Nusjuro）五老星之一，财务武神。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与伊姆、杰加尔西亚·萨坦圣、玛卡斯·玛斯圣、托普曼·沃丘利圣等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/nusjuro.webp"
+    "bio": "纳斯寿郎是五老星之一，掌管财务事务。在蛋头岛的围攻中，他以刀与异常迅速的移动能力，对岛上的和平主义者与逃亡者发起攻击。",
+    "avatar": "/avatars/nusjuro.webp",
+    "reference": {
+      "title": "夜殘刨瀧·V·茄壽郎",
+      "revision": 54320,
+      "debut": 233
+    },
+    "history": [
+      {
+        "chapter": 233,
+        "name": "五老星（持刀）",
+        "description": "在漫画第 233 话登场。"
+      },
+      {
+        "chapter": 1086,
+        "name": "赞巴龙·V·纳斯寿郎圣",
+        "description": "世界政府最高权力机构五老星的成员。",
+        "factions": [
+          "faction-16"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "51ffce7fac9eccf6"
+    }
   },
   {
     "id": "oden",
@@ -2766,15 +5148,39 @@ export const characters: Character[] = [
     ],
     "bounty": null,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "武装色",
+      "霸王色"
+    ],
+    "origin": "伟大航路和之国",
     "firstArc": "wano",
-    "lastArc": null,
+    "lastArc": "wano",
     "status": "dead",
     "importance": 10,
     "description": "和之国九里大名，先后随白胡子与罗杰出海。",
-    "bio": "光月御田（Oden）和之国九里大名，先后随白胡子与罗杰出海。罗格镇/东海篇是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与哥尔·D·罗杰、爱德华·纽盖特、光月时、光月桃之助等形成同船、恋慕、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/oden.webp"
+    "bio": "御田离开和之国，先后登上白胡子与罗杰的船，并参与前往最终之岛的航行。归国后，他为保护百姓与家臣付出了生命。",
+    "avatar": "/avatars/oden.webp",
+    "reference": {
+      "title": "光月御田",
+      "revision": 56031,
+      "debut": 960
+    },
+    "bountyState": "undisclosed",
+    "history": [
+      {
+        "chapter": 960,
+        "name": "光月御田",
+        "description": "在漫画第 960 话登场。"
+      },
+      {
+        "chapter": 972,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5c18cfcdd2c047e0"
+    }
   },
   {
     "id": "orochi",
@@ -2797,12 +5203,32 @@ export const characters: Character[] = [
     "haki": [],
     "origin": null,
     "firstArc": "wano",
-    "lastArc": null,
+    "lastArc": "wano",
     "status": "dead",
     "importance": 7,
     "description": "和之国将军，凯多长期盟友。",
-    "bio": "黑炭大蛇（Kurozumi Orochi）和之国将军，凯多长期盟友。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与凯多、烬、奎因、杰克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/orochi.webp"
+    "bio": "大蛇依仗百兽海贼团掌控和之国，利用情报与人质对付光月家。他与凯多的合作并未保证自己的统治能够持续。",
+    "avatar": "/avatars/orochi.webp",
+    "reference": {
+      "title": "黑炭大蛇",
+      "revision": 53385,
+      "debut": 927
+    },
+    "history": [
+      {
+        "chapter": 927,
+        "name": "黑炭大蛇",
+        "description": "在漫画第 927 话登场。"
+      },
+      {
+        "chapter": 1048,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "f14830362d8534c9"
+    }
   },
   {
     "id": "oven",
@@ -2816,7 +5242,7 @@ export const characters: Character[] = [
     "factions": [
       "faction-12"
     ],
-    "bounty": null,
+    "bounty": 300000000,
     "fruit": {
       "name": "热热果实",
       "type": "paramecia",
@@ -2829,8 +5255,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "夏洛特家族成员，热热果实能力者。",
-    "bio": "夏洛特·欧文（Charlotte Oven）夏洛特家族成员，热热果实能力者。全蛋岛是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、夏洛特·卡塔库栗、夏洛特·佩罗斯佩罗、夏洛特·克力架等形成家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/oven.webp"
+    "bio": "欧文能把热量传给接触的物体。在草帽一伙逃离托特兰的过程中，他参与围堵港口，也用海水的高温威胁海上的船只。",
+    "avatar": "/avatars/oven.webp",
+    "reference": {
+      "title": "夏洛特·歐本",
+      "revision": 51069,
+      "debut": 861
+    },
+    "history": [
+      {
+        "chapter": 861,
+        "name": "夏洛特·欧文",
+        "description": "在漫画第 861 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5299b4f12f2055e1"
+    }
   },
   {
     "id": "paulie",
@@ -2842,7 +5284,7 @@ export const characters: Character[] = [
       "paulie"
     ],
     "factions": [
-      "faction-15"
+      "galley-la"
     ],
     "bounty": null,
     "fruit": null,
@@ -2853,8 +5295,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "水之七岛船匠，卡雷拉公司重要成员。",
-    "bio": "包利（Paulie）水之七岛船匠，卡雷拉公司重要成员。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、汤姆、艾斯巴古、可可罗等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/paulie.webp"
+    "bio": "巴里是卡雷拉公司的船工，信赖冰山。他在同事真实身份曝光后参加追击，与弗兰奇一家等人一起冲向司法岛。",
+    "avatar": "/avatars/paulie.webp",
+    "reference": {
+      "title": "包利",
+      "revision": 47901,
+      "debut": 323
+    },
+    "history": [
+      {
+        "chapter": 323,
+        "name": "包利",
+        "description": "在漫画第 323 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "f20327952320734f"
+    }
   },
   {
     "id": "pedro",
@@ -2866,19 +5324,39 @@ export const characters: Character[] = [
       "pedro"
     ],
     "factions": [
-      "faction-15"
+      "minks"
     ],
-    "bounty": null,
+    "bounty": 382000000,
     "fruit": null,
     "haki": [],
     "origin": null,
     "firstArc": "zou",
-    "lastArc": null,
+    "lastArc": "whole-cake",
     "status": "dead",
     "importance": 6,
     "description": "毛皮族战士，万国篇为伙伴开路。",
-    "bio": "佩德洛（Pedro）毛皮族战士，万国篇为伙伴开路。佐乌是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与犬岚、猫蝮蛇、加洛特、雷藏等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/pedro.webp"
+    "bio": "佩德洛来自佐乌，曾为寻找历史正文而航海。前往托特兰后，他为让草帽一伙成功起航与佩罗斯佩罗交锋，给同伴争取逃生机会。",
+    "avatar": "/avatars/pedro.webp",
+    "reference": {
+      "title": "佩特羅",
+      "revision": 53974,
+      "debut": 805
+    },
+    "history": [
+      {
+        "chapter": 805,
+        "name": "佩德洛",
+        "description": "在漫画第 805 话登场。"
+      },
+      {
+        "chapter": 878,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "32f00dd91b3f9f4c"
+    }
   },
   {
     "id": "pell",
@@ -2899,14 +5377,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路阿拉巴斯坦王国",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "阿拉巴斯坦护卫队副官，隼之能力者。",
-    "bio": "贝尔（Pell）阿拉巴斯坦护卫队副官，隼之能力者。阿拉巴斯坦是其图谱登场切片，所属线索集中在阿拉巴斯坦王国，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、奈菲鲁塔莉·寇布拉、伊卡莱姆、寇沙等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/pell.webp"
+    "bio": "贝尔在阿拉巴斯坦护卫王室，与薇薇关系深厚。王都决战时，他带着威胁广场的炸弹飞向空中，试图保护交战双方与平民。",
+    "avatar": "/avatars/pell.webp",
+    "reference": {
+      "title": "貝爾",
+      "revision": 54390,
+      "debut": 167
+    },
+    "history": [
+      {
+        "chapter": 167,
+        "name": "贝尔",
+        "description": "在漫画第 167 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "a49a2ed869beb9fc"
+    }
   },
   {
     "id": "perona",
@@ -2918,7 +5412,7 @@ export const characters: Character[] = [
       "perona"
     ],
     "factions": [
-      "faction-15"
+      "thriller-bark-crew"
     ],
     "bounty": null,
     "fruit": {
@@ -2927,14 +5421,33 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "西海",
     "firstArc": "thriller-bark",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "恐怖三桅帆船干部，幽灵果实能力者。",
-    "bio": "佩罗娜（Perona）恐怖三桅帆船干部，幽灵果实能力者。恐怖三桅帆船是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与月光·莫利亚、霍古巴克、羅羅亞·索隆、龙马等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/perona.webp"
+    "bio": "佩罗娜在恐怖三桅帆船为莫利亚效力，用消极幽灵守卫城堡。被熊送到克拉伊咖那岛后，她与索隆、米霍克有了意外的交集。",
+    "avatar": "/avatars/perona.webp",
+    "reference": {
+      "title": "培羅娜",
+      "revision": 55816,
+      "debut": 443
+    },
+    "history": [
+      {
+        "chapter": 443,
+        "name": "佩罗娜",
+        "description": "在漫画第 443 话登场。",
+        "factions": [
+          "thriller-bark-crew"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "63cef306238e6506"
+    }
   },
   {
     "id": "perospero",
@@ -2948,7 +5461,7 @@ export const characters: Character[] = [
     "factions": [
       "faction-12"
     ],
-    "bounty": null,
+    "bounty": 700000000,
     "fruit": {
       "name": "舔舔果实",
       "type": "paramecia",
@@ -2961,8 +5474,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 6,
     "description": "夏洛特家族长子，糖果能力者。",
-    "bio": "夏洛特·佩罗斯佩罗（Charlotte Perospero）夏洛特家族长子，糖果能力者。全蛋岛是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、夏洛特·卡塔库栗、夏洛特·克力架、夏洛特·斯慕吉等形成家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/perospero.webp"
+    "bio": "佩罗斯佩罗是夏洛特家的长子，使用舔舔果实操纵糖果。他参与托特兰的追击，和毛皮族之间的仇怨后来一直延续到鬼岛。",
+    "avatar": "/avatars/perospero.webp",
+    "reference": {
+      "title": "夏洛特·裴洛斯培勒",
+      "revision": 53742,
+      "debut": 834
+    },
+    "history": [
+      {
+        "chapter": 834,
+        "name": "夏洛特·佩罗斯佩罗",
+        "description": "在漫画第 834 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6cd1a168bdad4140"
+    }
   },
   {
     "id": "pica",
@@ -2974,9 +5503,10 @@ export const characters: Character[] = [
       "pica"
     ],
     "factions": [
-      "faction-20"
+      "faction-20",
+      "donquixote"
     ],
-    "bounty": null,
+    "bounty": 99000000,
     "fruit": {
       "name": "石石果实",
       "type": "paramecia",
@@ -2989,8 +5519,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 6,
     "description": "唐吉诃德家族最高干部，石石果实能力者。",
-    "bio": "琵卡（Pica）唐吉诃德家族最高干部，石石果实能力者。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、莫奈、砂糖等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/pica.webp"
+    "bio": "琵卡是唐吉诃德家族的最高干部之一，可以融入岩石。他把德雷斯罗萨的街区变成巨大的身体，索隆必须找出他的本体才能阻止攻击。",
+    "avatar": "/avatars/pica.webp",
+    "reference": {
+      "title": "皮卡",
+      "revision": 54429,
+      "debut": 700
+    },
+    "history": [
+      {
+        "chapter": 700,
+        "name": "琵卡",
+        "description": "在漫画第 700 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "adde10327bbf2616"
+    }
   },
   {
     "id": "pudding",
@@ -3011,14 +5557,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
-    "firstArc": "whole-cake",
+    "origin": "伟大航路 (万国)",
+    "firstArc": "fishman-island",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "夏洛特家族成员，与山治有重要情感纠葛。",
-    "bio": "夏洛特·布琳（Charlotte Pudding）夏洛特家族成员，与山治有重要情感纠葛。全蛋岛是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与賓什莫克·香吉士、夏洛特·玲玲、夏洛特·卡塔库栗、夏洛特·佩罗斯佩罗等形成恋慕、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/pudding.webp"
+    "bio": "布琳是大妈的女儿，有操纵记忆的能力。母亲为她安排与山治的婚礼，山治对她第三只眼的看法却动摇了她原本的计划。",
+    "avatar": "/avatars/pudding.webp",
+    "reference": {
+      "title": "夏洛特·普琳",
+      "revision": 53071,
+      "debut": 651
+    },
+    "history": [
+      {
+        "chapter": 651,
+        "name": "布琳",
+        "description": "在漫画第 651 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "7ffb81f92c8d3232"
+    }
   },
   {
     "id": "queen",
@@ -3032,21 +5594,40 @@ export const characters: Character[] = [
     "factions": [
       "faction-11"
     ],
-    "bounty": null,
+    "bounty": 1320000000,
     "fruit": {
       "name": "龙龙果实·古代种·腕龙形态",
       "type": "zoan-ancient",
       "awakened": false
     },
-    "haki": [],
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
     "origin": null,
     "firstArc": "wano",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "百兽海贼团大看板之一，疫灾奎因。",
-    "bio": "奎因（Queen）百兽海贼团大看板之一，疫灾奎因。和之国是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、烬、杰克、X·德雷克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/queen.webp"
+    "bio": "奎因在兔碗看守劳工，也用疫病武器对付敌我双方。鬼岛一战中，他因与伽治过往的研究联系而格外关注山治。",
+    "avatar": "/avatars/queen.webp",
+    "reference": {
+      "title": "QUEEN",
+      "revision": 53994,
+      "debut": 925
+    },
+    "history": [
+      {
+        "chapter": 925,
+        "name": "奎因",
+        "description": "在漫画第 925 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "7edcab679e60422d"
+    }
   },
   {
     "id": "raizo",
@@ -3066,15 +5647,34 @@ export const characters: Character[] = [
       "type": "paramecia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "和之国兔丼",
     "firstArc": "zou",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "赤鞘九侠之一，忍者身份连接佐乌与和之国。",
-    "bio": "雷藏（Raizo）赤鞘九侠之一，忍者身份连接佐乌与和之国。佐乌是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/raizo.webp"
+    "bio": "雷藏躲在佐乌时，毛皮族即使遭受酷刑也拒绝交出他。回到和之国后，他参与兔碗解放和鬼岛之战，并使用卷卷之术帮助同伴。",
+    "avatar": "/avatars/raizo.webp",
+    "reference": {
+      "title": "雷藏",
+      "revision": 51721,
+      "debut": 817
+    },
+    "history": [
+      {
+        "chapter": 817,
+        "name": "雷藏",
+        "description": "在漫画第 817 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "dbae6d8f1ae6f0e7"
+    }
   },
   {
     "id": "rayleigh",
@@ -3093,13 +5693,39 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "sabaody",
+    "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "罗杰海贼团前副船长，被称为“冥王”。",
-    "bio": "西尔巴兹·雷利（Rayleigh）罗杰海贼团前副船长，被称为“冥王”。罗格镇/东海篇是其图谱登场切片，所属线索集中在罗杰海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、哥尔·D·罗杰、光月御田、香克斯等形成同盟、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/rayleigh.webp"
+    "bio": "雷利曾以副船长身份陪伴罗杰完成航行。在香波地，他替草帽一伙阻拦黄猿；顶上战争之后，他又教路飞掌握霸气的基础。",
+    "avatar": "/avatars/rayleigh.webp",
+    "reference": {
+      "title": "席爾巴斯·雷利",
+      "revision": 49860,
+      "debut": 19
+    },
+    "bountyState": "undisclosed",
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 19,
+        "name": "见习船员回忆中的前辈",
+        "description": "在漫画第 19 话登场。"
+      },
+      {
+        "chapter": 500,
+        "name": "西尔巴兹·雷利",
+        "description": "曾随罗杰航行，在香波地做镀膜工匠。",
+        "aliases": [
+          "西尔巴兹·雷利"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "865496451876ca53"
+    }
   },
   {
     "id": "rebecca",
@@ -3115,15 +5741,33 @@ export const characters: Character[] = [
     ],
     "bounty": null,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色"
+    ],
+    "origin": "伟大航路德雷斯罗萨王国",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "德雷斯罗萨王国王女，居鲁士的女儿，竞技场的“不败之女”。",
-    "bio": "蕾贝卡（Rebecca）德雷斯罗萨王国王女，居鲁士的女儿，竞技场的“不败之女”。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、蒙其·D·魯夫、维奥莱特、居鲁士等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/rebecca.webp"
+    "bio": "蕾贝卡在德雷斯罗萨的竞技场长大，受到玩具士兵保护。玩具们恢复原状时，她才重新面对自己与居鲁士、力库王之间的亲情。",
+    "avatar": "/avatars/rebecca.webp",
+    "reference": {
+      "title": "蕾貝卡",
+      "revision": 48507,
+      "debut": 704
+    },
+    "history": [
+      {
+        "chapter": 704,
+        "name": "蕾贝卡",
+        "description": "在漫画第 704 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "fd10c466ae9b0a76"
+    }
   },
   {
     "id": "riku",
@@ -3147,8 +5791,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 6,
     "description": "德雷斯罗萨原国王，曾被多弗朗明哥陷害而下台。",
-    "bio": "力库王（Riku）德雷斯罗萨原国王，曾被多弗朗明哥陷害而下台。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与维奥莱特、蕾贝卡、居鲁士等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/riku.webp"
+    "bio": "力库王被多弗朗明哥操纵，失去了德雷斯罗萨王位和民众的信任。在鸟笼之中，他再次向国民发声，等待这场统治被终结。",
+    "avatar": "/avatars/riku.webp",
+    "reference": {
+      "title": "利克·德爾多三世",
+      "revision": 55512,
+      "debut": 706
+    },
+    "history": [
+      {
+        "chapter": 706,
+        "name": "力库王",
+        "description": "在漫画第 706 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5d9c9e4557f2c4ed"
+    }
   },
   {
     "id": "robin",
@@ -3161,6 +5821,7 @@ export const characters: Character[] = [
       "Nico Robin"
     ],
     "factions": [
+      "baroque",
       "faction-01"
     ],
     "bounty": 930000000,
@@ -3170,14 +5831,69 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "西海·奥哈拉",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "草帽海贼团考古学家，花花果实能力者，梦想是找到真正的历史正文。",
-    "bio": "妮可·罗宾（Robin）草帽海贼团考古学家，花花果实能力者，梦想是找到真正的历史正文。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、斯潘达姆、羅羅亞·索隆、娜美等形成同船、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/robin.webp"
+    "bio": "奥哈拉的毁灭迫使罗宾在各方势力间辗转。加入草帽一伙后，她第一次拥有愿意为她对抗世界政府的伙伴。探寻历史正文的航路，也为她带来与故人重逢的机会。",
+    "avatar": "/avatars/robin.webp",
+    "reference": {
+      "title": "妮可·羅賓",
+      "revision": 56381,
+      "debut": 114,
+      "boxRevision": 53838
+    },
+    "history": [
+      {
+        "chapter": 114,
+        "name": "Miss All Sunday",
+        "description": "巴洛克工作社的副社长，身份与目的尚不明朗。",
+        "aliases": [
+          "Miss All Sunday"
+        ]
+      },
+      {
+        "chapter": 170,
+        "fruit": {
+          "name": "花花果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      },
+      {
+        "chapter": 218,
+        "factions": [
+          "faction-01"
+        ],
+        "name": "妮可·罗宾",
+        "description": "离开巴洛克工作社后，请求加入草帽一伙。",
+        "aliases": [
+          "妮可·罗宾"
+        ]
+      },
+      {
+        "chapter": 398,
+        "bounty": 79000000
+      },
+      {
+        "chapter": 435,
+        "bounty": 80000000
+      },
+      {
+        "chapter": 801,
+        "bounty": 130000000
+      },
+      {
+        "chapter": 1058,
+        "bounty": 930000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d4afe7104423061c"
+    }
   },
   {
     "id": "roger",
@@ -3194,15 +5910,36 @@ export const characters: Character[] = [
     ],
     "bounty": 5564800000,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色",
+      "霸王色"
+    ],
+    "origin": "罗格镇",
     "firstArc": "romance-dawn",
-    "lastArc": null,
+    "lastArc": "romance-dawn",
     "status": "dead",
     "importance": 10,
     "description": "已故的海贼王，史上唯一完成伟大航路称霸的海贼。",
-    "bio": "哥尔·D·罗杰（Roger）已故的海贼王，史上唯一完成伟大航路称霸的海贼。罗格镇/东海篇是其图谱登场切片，所属线索集中在罗杰海贼团，未记录恶魔果实能力。在关系网络中，与西尔巴兹·雷利、光月御田、香克斯、巴基等形成同船、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/roger.webp"
+    "bio": "罗杰与雷利等伙伴航行到最终之岛，获得海贼王的称号。他生命终点的公开处刑在罗格镇引燃了新的时代，留下的讯息引导无数人出海。",
+    "avatar": "/avatars/roger.webp",
+    "reference": {
+      "title": "哥爾·D·羅傑",
+      "revision": 55854,
+      "debut": 1
+    },
+    "history": [
+      {
+        "chapter": 1,
+        "status": "dead",
+        "name": "哥尔·D·罗杰",
+        "description": "在漫画第 1 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "afd0be2dc8405dde"
+    }
   },
   {
     "id": "ryuma",
@@ -3221,14 +5958,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路和之国",
     "firstArc": "thriller-bark",
     "lastArc": null,
     "status": "dead",
     "importance": 6,
     "description": "和之国传说武士，其遗体曾在恐怖三桅帆船登场。",
-    "bio": "龙马（Ryuma）和之国传说武士，其遗体曾在恐怖三桅帆船登场。恐怖三桅帆船是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与羅羅亞·索隆、月光·莫利亚、佩罗娜、霍古巴克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/ryuma.webp"
+    "bio": "龙马是和之国传说中的剑士。尸体与布鲁克的影子在恐怖三桅帆船被结合，索隆与这具僵尸的对决最终让名刀秋水易主。",
+    "avatar": "/avatars/ryuma.webp",
+    "reference": {
+      "title": "霜月龍馬",
+      "revision": 55250,
+      "debut": 448
+    },
+    "history": [
+      {
+        "chapter": 448,
+        "name": "龙马",
+        "description": "在漫画第 448 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "3cda6999126d798e"
+    }
   },
   {
     "id": "sabo",
@@ -3248,15 +6001,34 @@ export const characters: Character[] = [
       "type": "logia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
-    "firstArc": "marineford",
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "东海哥雅王国",
+    "firstArc": "fishman-island",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "革命军参谋总长，路飞与艾斯的结拜兄弟。",
-    "bio": "萨博（Sabo）革命军参谋总长，路飞与艾斯的结拜兄弟。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、蒙奇·D·龙、波特卡斯·D·艾斯、安布里奥·伊万科夫等形成家族、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/sabo.webp"
+    "bio": "萨博在哥雅王国与艾斯、路飞结义，后来在革命军成长。他在德雷斯罗萨与路飞重逢，继承烧烧果实，也继续执行革命军的任务。",
+    "avatar": "/avatars/sabo.webp",
+    "reference": {
+      "title": "薩波",
+      "revision": 56076,
+      "debut": 583
+    },
+    "history": [
+      {
+        "chapter": 583,
+        "name": "萨博",
+        "description": "在漫画第 583 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "9e7a58dfc28c7576"
+    }
   },
   {
     "id": "sai",
@@ -3268,19 +6040,38 @@ export const characters: Character[] = [
       "sai"
     ],
     "factions": [
-      "faction-15"
+      "grand-fleet"
     ],
-    "bounty": null,
+    "bounty": 210000000,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "西海花之国",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "八宝水军栋梁，草帽大船团成员。",
-    "bio": "赛（Sai）八宝水军栋梁，草帽大船团成员。德雷斯罗萨是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与力库王、维奥莱特、蕾贝卡、居鲁士等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/sai.webp"
+    "bio": "老蔡是八宝水军的继承人。他在德雷斯罗萨与唐吉诃德家族交锋，随后率船宣誓追随路飞，成为草帽大船团的一员。",
+    "avatar": "/avatars/sai.webp",
+    "reference": {
+      "title": "雜菜",
+      "revision": 51370,
+      "debut": 704
+    },
+    "history": [
+      {
+        "chapter": 704,
+        "name": "赛",
+        "description": "在漫画第 704 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "98a2118ae12d3abd"
+    }
   },
   {
     "id": "sanji",
@@ -3300,14 +6091,57 @@ export const characters: Character[] = [
     "bounty": 1032000000,
     "fruit": null,
     "haki": [],
-    "origin": "北方蓝",
+    "origin": "北海·杰尔马王国",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "草帽海贼团厨师，踢技高手，梦想是找到传说中的“ALL BLUE”。",
-    "bio": "賓什莫克·香吉士（Vinsmoke Sanji）草帽海贼团厨师，踢技高手，梦想是找到传说中的“ALL BLUE”。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、羅羅亞·索隆、哲夫、夏洛特·布琳等形成同船、对手、师徒关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/sanji.webp"
+    "bio": "山治在海上餐厅巴拉蒂追随哲夫，学到厨艺和不让饥饿者挨饿的原则。成为草帽一伙的厨师后，一场政治婚约又迫使他回头面对文斯莫克家的过去。",
+    "avatar": "/avatars/sanji.webp",
+    "reference": {
+      "title": "賓什莫克·香吉士",
+      "revision": 52040,
+      "debut": 43,
+      "boxRevision": 50499
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 43,
+        "name": "山治",
+        "description": "海上餐厅巴拉蒂的厨师，珍惜每一口食物。",
+        "aliases": [
+          "山治"
+        ]
+      },
+      {
+        "chapter": 68,
+        "factions": [
+          "faction-01"
+        ]
+      },
+      {
+        "chapter": 435,
+        "bounty": 77000000
+      },
+      {
+        "chapter": 801,
+        "bounty": 177000000
+      },
+      {
+        "chapter": 903,
+        "bounty": 330000000
+      },
+      {
+        "chapter": 1058,
+        "bounty": 1032000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "4b721b76a28c99ec"
+    }
   },
   {
     "id": "saturn",
@@ -3326,13 +6160,41 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "egghead",
-    "lastArc": null,
+    "firstArc": "skypiea",
+    "lastArc": "egghead",
     "status": "dead",
     "importance": 10,
-    "description": "五老星之一，科学防卫武神。",
-    "bio": "杰加尔西亚·萨坦圣（Saturn）五老星之一，科学防卫武神。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与伊姆、巴索罗米·熊、玛卡斯·玛斯圣、托普曼·沃丘利圣等形成同盟、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/saturn.webp"
+    "description": "曾任科学防卫武神，在蛋头岛指挥世界政府的行动。",
+    "bio": "萨坦是五老星的科学防卫武神，介入了熊接受改造的交易。在蛋头岛，他试图控制和平主义者并阻拦逃离者，与波妮、熊再次正面相遇。",
+    "avatar": "/avatars/saturn.webp",
+    "reference": {
+      "title": "傑伊葛西亞·薩圖恩",
+      "revision": 56685,
+      "debut": 233
+    },
+    "history": [
+      {
+        "chapter": 233,
+        "name": "五老星（卷发）",
+        "description": "在漫画第 233 话登场。"
+      },
+      {
+        "chapter": 1086,
+        "name": "杰加尔西亚·萨坦圣",
+        "description": "世界政府最高权力机构五老星的成员。",
+        "factions": [
+          "faction-16"
+        ]
+      },
+      {
+        "chapter": 1125,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "489b69150a1e84c7"
+    }
   },
   {
     "id": "sengoku",
@@ -3352,15 +6214,35 @@ export const characters: Character[] = [
       "type": "zoan-mythical",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
-    "firstArc": "marineford",
+    "haki": [
+      "见闻色",
+      "武装色",
+      "霸王色"
+    ],
+    "origin": "南海",
+    "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "前海军元帅，“智将”。",
-    "bio": "战国（Sengoku）前海军元帅，“智将”。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙奇·D·卡普、空、萨卡斯基 (赤犬)、库赞 (青雉)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/sengoku.webp"
+    "bio": "战国在海军元帅任内主持了马林梵多的公开处刑。他与卡普相识多年，也曾照料罗西南迪；退任后，他从罗口中听到了故人的最后选择。",
+    "avatar": "/avatars/sengoku.webp",
+    "reference": {
+      "title": "戰國",
+      "revision": 56307,
+      "debut": 234
+    },
+    "history": [
+      {
+        "chapter": 234,
+        "name": "战国",
+        "description": "在漫画第 234 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "9b340d90bbe89d5c"
+    }
   },
   {
     "id": "senor-pink",
@@ -3372,9 +6254,10 @@ export const characters: Character[] = [
       "senor-pink"
     ],
     "factions": [
-      "faction-20"
+      "faction-20",
+      "donquixote"
     ],
-    "bounty": null,
+    "bounty": 58000000,
     "fruit": {
       "name": "游游果实",
       "type": "paramecia",
@@ -3387,8 +6270,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "唐吉诃德家族干部，与弗兰奇激战。",
-    "bio": "赛尼奥尔·皮克（Senor Pink）唐吉诃德家族干部，与弗兰奇激战。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、莫奈、砂糖等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/senor-pink.webp"
+    "bio": "赛尼奥尔·皮克属于唐吉诃德家族，可以在地面与墙面中游泳。他在工厂前与弗兰奇的战斗，逐渐显出那身婴儿装背后的私人往事。",
+    "avatar": "/avatars/senor-pink.webp",
+    "reference": {
+      "title": "粉紅先生",
+      "revision": 52079,
+      "debut": 702
+    },
+    "history": [
+      {
+        "chapter": 702,
+        "name": "赛尼奥尔·皮克",
+        "description": "在漫画第 702 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "873fd6459c179657"
+    }
   },
   {
     "id": "shanks",
@@ -3404,15 +6303,43 @@ export const characters: Character[] = [
     ],
     "bounty": 4048900000,
     "fruit": null,
-    "haki": [],
+    "haki": [
+      "见闻色",
+      "武装色",
+      "霸王色"
+    ],
     "origin": null,
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "红发海贼团大头目，四皇之一。",
-    "bio": "香克斯（Shanks）红发海贼团大头目，四皇之一。罗格镇/东海篇是其图谱登场切片，所属线索集中在红发海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、哥尔·D·罗杰、巴基、马歇尔·D·蒂奇等形成同盟、同船、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/shanks.webp"
+    "bio": "香克斯把草帽托付给年幼的路飞，并在救他时失去一条手臂。他曾是罗杰船上的见习生，在成为四皇后仍关注草帽一伙的航程。",
+    "avatar": "/avatars/shanks.webp",
+    "reference": {
+      "title": "傑克",
+      "revision": 56949,
+      "debut": 1
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 1,
+        "name": "香克斯",
+        "description": "在漫画第 1 话登场。",
+        "factions": [
+          "faction-05"
+        ]
+      },
+      {
+        "chapter": 1166,
+        "description": "神之谷往事揭示，罗杰海贼团离岛后在宝箱中发现了年幼的香克斯。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "2123c374e8316908"
+    }
   },
   {
     "id": "shirahoshi",
@@ -3429,14 +6356,30 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "鱼人岛·龙宫王国",
     "firstArc": "fishman-island",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "龙宫王国王女，三大古代兵器之一的“海王”波塞冬。",
-    "bio": "白星（Shirahoshi）龙宫王国王女，三大古代兵器之一的“海王”波塞冬。罗格镇/东海篇是其图谱登场切片，所属线索集中在龙宫王国，未记录恶魔果实能力。在关系网络中，与尼普顿、蒙其·D·魯夫等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/shirahoshi.webp"
+    "bio": "白星长期躲在硬壳塔以避开追杀。与路飞相遇后，她走出塔门，面对母亲留下的愿望，也逐渐展现与海王类沟通的力量。",
+    "avatar": "/avatars/shirahoshi.webp",
+    "reference": {
+      "title": "白星",
+      "revision": 56975,
+      "debut": 612
+    },
+    "history": [
+      {
+        "chapter": 612,
+        "name": "白星",
+        "description": "在漫画第 612 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d054f69461110e23"
+    }
   },
   {
     "id": "shiryu",
@@ -3457,14 +6400,31 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路",
     "firstArc": "marineford",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
-    "description": "黑胡子海贼团二号船船长，“雨之希留”。",
-    "bio": "希留（Shiryu）黑胡子海贼团二号船船长，“雨之希留”。罗格镇/东海篇是其图谱登场切片，所属线索集中在黑胡子海贼团，未记录恶魔果实能力。在关系网络中，与马歇尔·D·蒂奇、库赞 (青雉)、蒙奇·D·卡普等形成同船、同盟、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/shiryu.webp"
+    "description": "黑胡子海贼团二号船船长，曾任推进城看守长。",
+    "bio": "希留原是推进城看守长，后来投靠黑胡子海贼团。在蜂巢岛的混战中，他利用隐身能力袭击克比，迫使卡普出手保护弟子。",
+    "avatar": "/avatars/shiryu.webp",
+    "reference": {
+      "title": "矢龍",
+      "revision": 49610,
+      "debut": 538
+    },
+    "bountyState": "undisclosed",
+    "history": [
+      {
+        "chapter": 538,
+        "name": "希留",
+        "description": "在漫画第 538 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "42254b29385bab0e"
+    }
   },
   {
     "id": "smoker",
@@ -3484,15 +6444,43 @@ export const characters: Character[] = [
       "type": "logia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "伟大航路",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "海军中将，多次追捕路飞。",
-    "bio": "斯摩格（Smoker）海军中将，多次追捕路飞。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、波特卡斯·D·艾斯、萨卡斯基 (赤犬)、库赞 (青雉)等形成敌对、对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/smoker.webp"
+    "bio": "斯摩格从罗格镇起追捕路飞，但也亲眼看见草帽一伙在阿拉巴斯坦所做的事。在庞克哈萨德，保护部下与儿童要求他与海贼暂时合作。",
+    "avatar": "/avatars/smoker.webp",
+    "reference": {
+      "title": "斯摩格",
+      "revision": 51486,
+      "debut": 97,
+      "boxRevision": 52515
+    },
+    "history": [
+      {
+        "chapter": 97,
+        "name": "斯摩格",
+        "description": "在漫画第 97 话登场。"
+      },
+      {
+        "chapter": 100,
+        "fruit": {
+          "name": "烟雾果实",
+          "type": "logia",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "526317adbf9a96be"
+    }
   },
   {
     "id": "smoothie",
@@ -3506,21 +6494,40 @@ export const characters: Character[] = [
     "factions": [
       "faction-12"
     ],
-    "bounty": null,
+    "bounty": 932000000,
     "fruit": {
       "name": "榨榨果实",
       "type": "paramecia",
       "awakened": false
     },
-    "haki": [],
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
     "origin": null,
     "firstArc": "whole-cake",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "甜点三将星之一，夏洛特家族干部。",
-    "bio": "夏洛特·斯慕吉（Charlotte Smoothie）甜点三将星之一，夏洛特家族干部。全蛋岛是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、夏洛特·卡塔库栗、夏洛特·佩罗斯佩罗、夏洛特·克力架等形成家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/smoothie.webp"
+    "bio": "斯慕吉是夏洛特家的甜点三将星之一，能从物体或生物中榨取液体。她参加了婚礼期间的防卫和海上追击。",
+    "avatar": "/avatars/smoothie.webp",
+    "reference": {
+      "title": "夏洛特·斯姆吉",
+      "revision": 51988,
+      "debut": 846
+    },
+    "history": [
+      {
+        "chapter": 846,
+        "name": "夏洛特·斯慕吉",
+        "description": "在漫画第 846 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "dcfef87e52ac64f6"
+    }
   },
   {
     "id": "spandam",
@@ -3543,8 +6550,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 5,
     "description": "前CP9长官，现隶属于CP0，唯利是图的小人。",
-    "bio": "斯潘达姆（Spandam）前CP9长官，现隶属于CP0，唯利是图的小人。罗格镇/东海篇是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与妮可·罗宾、罗布·路奇、卡库、卡莉法等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/spandam.webp"
+    "bio": "斯潘达姆为了取得古代兵器的线索，把罗宾带往司法岛。他倚重 CP9 的武力，并在混乱中触发了威胁全岛的屠魔令。",
+    "avatar": "/avatars/spandam.webp",
+    "reference": {
+      "title": "斯帕達姆",
+      "revision": 53819,
+      "debut": 355
+    },
+    "history": [
+      {
+        "chapter": 355,
+        "name": "斯潘达姆",
+        "description": "在漫画第 355 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "ddd143aa759f7d40"
+    }
   },
   {
     "id": "sugar",
@@ -3556,7 +6579,8 @@ export const characters: Character[] = [
       "sugar"
     ],
     "factions": [
-      "faction-20"
+      "faction-20",
+      "donquixote"
     ],
     "bounty": null,
     "fruit": {
@@ -3565,14 +6589,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
-    "firstArc": "dressrosa",
+    "origin": "北海",
+    "firstArc": "punk-hazard",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "唐吉诃德家族干部，童趣果实能力者。",
-    "bio": "砂糖（Sugar）唐吉诃德家族干部，童趣果实能力者。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、莫奈、赛尼奥尔·皮克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/sugar.webp"
+    "bio": "砂糖能把人变成玩具，并使他人忘记受害者的存在。她的能力支撑着德雷斯罗萨的秘密劳工体系，乌索普的行动成为打破这一体系的转折。",
+    "avatar": "/avatars/sugar.webp",
+    "reference": {
+      "title": "砂糖",
+      "revision": 49251,
+      "debut": 682
+    },
+    "history": [
+      {
+        "chapter": 682,
+        "name": "神秘少女",
+        "description": "在漫画第 682 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d0134501ccc0ff3c"
+    }
   },
   {
     "id": "tama",
@@ -3600,8 +6640,24 @@ export const characters: Character[] = [
     "status": "alive",
     "importance": 6,
     "description": "和之国少女，团子能力在讨伐百兽中发挥关键作用。",
-    "bio": "玉儿（Tama）和之国少女，团子能力在讨伐百兽中发挥关键作用。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、波特卡斯·D·艾斯、大和、光月桃之助等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/tama.webp"
+    "bio": "小玉在编笠村遇到路飞，也记得艾斯曾许下的承诺。前往鬼岛后，她利用团子果实改变部分给赋者的立场，帮助武士一方扭转劣势。",
+    "avatar": "/avatars/tama.webp",
+    "reference": {
+      "title": "黑炭玉",
+      "revision": 52509,
+      "debut": 911
+    },
+    "history": [
+      {
+        "chapter": 911,
+        "name": "玉儿",
+        "description": "在漫画第 911 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "54a8941439357324"
+    }
   },
   {
     "id": "tashigi",
@@ -3617,15 +6673,34 @@ export const characters: Character[] = [
     ],
     "bounty": null,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "东海",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "海军剑士，长期与斯摩格共同行动。",
-    "bio": "达斯琪（Tashigi）海军剑士，长期与斯摩格共同行动。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与羅羅亞·索隆、萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)等形成对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/tashigi.webp"
+    "bio": "达斯琪追随斯摩格行动，对名刀与剑士抱有强烈兴趣。她与索隆在罗格镇相遇，后来在庞克哈萨德把保护受实验的孩子放在了首位。",
+    "avatar": "/avatars/tashigi.webp",
+    "reference": {
+      "title": "達絲琪",
+      "revision": 53073,
+      "debut": 96
+    },
+    "history": [
+      {
+        "chapter": 96,
+        "name": "达斯琪",
+        "description": "在漫画第 96 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "223d7a53dc87342f"
+    }
   },
   {
     "id": "toki",
@@ -3648,12 +6723,32 @@ export const characters: Character[] = [
     "haki": [],
     "origin": null,
     "firstArc": "wano",
-    "lastArc": null,
+    "lastArc": "wano",
     "status": "dead",
     "importance": 6,
     "description": "光月御田之妻，时间果实能力者。",
-    "bio": "光月时（Kozuki Toki）光月御田之妻，时间果实能力者。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、锦卫门等形成恋慕、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/toki.webp"
+    "bio": "光月时与御田一起航行，并在和之国抚育桃之助和日和。御田死后，她使用时时果实把儿子与部分家臣送往二十年后。",
+    "avatar": "/avatars/toki.webp",
+    "reference": {
+      "title": "光月時",
+      "revision": 51121,
+      "debut": 919
+    },
+    "history": [
+      {
+        "chapter": 919,
+        "name": "光月时",
+        "description": "在漫画第 919 话登场。"
+      },
+      {
+        "chapter": 973,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "4af511a3896d9228"
+    }
   },
   {
     "id": "tom",
@@ -3670,14 +6765,34 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路鱼人岛",
     "firstArc": "enies-lobby",
-    "lastArc": null,
+    "lastArc": "enies-lobby",
     "status": "dead",
     "importance": 6,
     "description": "传奇船匠，罗杰海贼团船只奥罗·杰克逊号建造者。",
-    "bio": "汤姆（Tom）传奇船匠，罗杰海贼团船只奥罗·杰克逊号建造者。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、艾斯巴古、包利、可可罗等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/tom.webp"
+    "bio": "汤姆是冰山和弗兰奇的师父，曾为罗杰建造海贼船。他在水之都推进海列车工程，认为造船者应该为自己倾注心血的船感到骄傲。",
+    "avatar": "/avatars/tom.webp",
+    "reference": {
+      "title": "湯姆",
+      "revision": 42447,
+      "debut": 352
+    },
+    "history": [
+      {
+        "chapter": 352,
+        "name": "汤姆",
+        "description": "在漫画第 352 话登场。"
+      },
+      {
+        "chapter": 357,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "f64e51991c596e52"
+    }
   },
   {
     "id": "trebol",
@@ -3689,23 +6804,40 @@ export const characters: Character[] = [
       "trebol"
     ],
     "factions": [
-      "faction-20"
+      "faction-20",
+      "donquixote"
     ],
-    "bounty": null,
+    "bounty": 99000000,
     "fruit": {
       "name": "黏黏果实",
       "type": "paramecia",
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "北海",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "唐吉诃德家族最高干部之一。",
-    "bio": "托雷波尔（Trebol）唐吉诃德家族最高干部之一。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、维尔戈、莫奈、砂糖等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/trebol.webp"
+    "bio": "托雷波尔自多弗朗明哥年幼时便追随他，后来成为家族最高干部。在德雷斯罗萨，他守护砂糖，又参与王宫中的最后交锋。",
+    "avatar": "/avatars/trebol.webp",
+    "reference": {
+      "title": "托雷波爾",
+      "revision": 54039,
+      "debut": 700
+    },
+    "history": [
+      {
+        "chapter": 700,
+        "name": "托雷波尔",
+        "description": "在漫画第 700 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "a3d336e723eef8a6"
+    }
   },
   {
     "id": "usopp",
@@ -3725,14 +6857,53 @@ export const characters: Character[] = [
     "bounty": 500000000,
     "fruit": null,
     "haki": [],
-    "origin": "“东方蓝”西罗布村",
+    "origin": "东海·西罗布村",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "草帽海贼团狙击手，自称“GOD·乌索普”。",
-    "bio": "騙人布（Usopp）草帽海贼团狙击手，自称“GOD·乌索普”。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、耶稣布、可雅、羅羅亞·索隆等形成同船、家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/usopp.webp"
+    "bio": "乌索普在西罗布村讲述海上的冒险，以陪伴病中的可雅。真正出海之后，他学着在害怕时仍保护伙伴，并靠狙击本领多次改变战局。",
+    "avatar": "/avatars/usopp.webp",
+    "reference": {
+      "title": "騙人布",
+      "revision": 54075,
+      "debut": 23,
+      "boxRevision": 49386
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 23,
+        "name": "乌索普",
+        "description": "西罗布村的少年，常给可雅讲冒险故事。",
+        "aliases": [
+          "乌索普"
+        ]
+      },
+      {
+        "chapter": 41,
+        "factions": [
+          "faction-01"
+        ]
+      },
+      {
+        "chapter": 435,
+        "bounty": 30000000
+      },
+      {
+        "chapter": 801,
+        "bounty": 200000000
+      },
+      {
+        "chapter": 1058,
+        "bounty": 500000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5bca9c288391c76a"
+    }
   },
   {
     "id": "vergo",
@@ -3744,19 +6915,39 @@ export const characters: Character[] = [
       "vergo"
     ],
     "factions": [
-      "faction-20"
+      "faction-20",
+      "donquixote"
     ],
     "bounty": null,
     "fruit": null,
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "北海",
     "firstArc": "punk-hazard",
     "lastArc": null,
     "status": "dead",
     "importance": 6,
     "description": "唐吉诃德家族最高干部，曾潜伏海军。",
-    "bio": "维尔戈（Vergo）唐吉诃德家族最高干部，曾潜伏海军。庞克哈萨德是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、莫奈、砂糖、赛尼奥尔·皮克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/vergo.webp"
+    "bio": "维尔戈表面上在海军任职，实际为多弗朗明哥收集情报。庞克哈萨德的行动使这层身份暴露，他在研究设施内与斯摩格和罗交战。",
+    "avatar": "/avatars/vergo.webp",
+    "reference": {
+      "title": "威爾可",
+      "revision": 48395,
+      "debut": 671
+    },
+    "history": [
+      {
+        "chapter": 671,
+        "name": "维尔戈",
+        "description": "在漫画第 671 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6b88381ceed847b7"
+    }
   },
   {
     "id": "viola",
@@ -3777,14 +6968,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "德雷斯罗萨",
     "firstArc": "dressrosa",
     "lastArc": null,
     "status": "alive",
     "importance": 7,
     "description": "力库王之女，瞪瞪果实能力者，曾被迫加入唐吉诃德家族。",
-    "bio": "维奥莱特（Viola）力库王之女，瞪瞪果实能力者，曾被迫加入唐吉诃德家族。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、蕾贝卡、居鲁士、雷欧等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/viola.webp"
+    "bio": "维奥拉是力库王的女儿、蕾贝卡的姨母。她一度为占领王国的唐吉诃德家族办事，后来运用瞪瞪果实的视野帮助夺回自己的国家。",
+    "avatar": "/avatars/viola.webp",
+    "reference": {
+      "title": "碧歐菈",
+      "revision": 45364,
+      "debut": 703
+    },
+    "history": [
+      {
+        "chapter": 703,
+        "name": "维奥莱特",
+        "description": "在漫画第 703 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "71aba55eea4fee37"
+    }
   },
   {
     "id": "vivi",
@@ -3802,14 +7009,38 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路阿拉巴斯坦王国",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "阿拉巴斯坦王国王女，草帽海贼团永远的伙伴。",
-    "bio": "奈菲鲁塔莉·薇薇（Vivi）阿拉巴斯坦王国王女，草帽海贼团永远的伙伴。罗格镇/东海篇是其图谱登场切片，所属线索集中在阿拉巴斯坦王国，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、伊姆、奈菲鲁塔莉·寇布拉、瓦波尔等形成同盟、敌对、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/vivi.webp"
+    "bio": "薇薇为了调查祖国的危机潜入巴洛克工作社，以 Miss Wednesday 的身份出现。草帽一伙护送她返回阿拉巴斯坦，她则在国家与远航伙伴之间作出了选择。",
+    "avatar": "/avatars/vivi.webp",
+    "reference": {
+      "title": "納菲魯塔利·D·薇薇",
+      "revision": 56336,
+      "debut": 103
+    },
+    "history": [
+      {
+        "chapter": 103,
+        "name": "Miss Wednesday",
+        "description": "在漫画第 103 话登场。"
+      },
+      {
+        "chapter": 110,
+        "name": "奈菲鲁塔丽·薇薇",
+        "description": "为调查内战的幕后黑手而潜入巴洛克工作社的公主。",
+        "aliases": [
+          "奈菲鲁塔丽·薇薇"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "eac883f3613da6e2"
+    }
   },
   {
     "id": "wapol",
@@ -3830,14 +7061,30 @@ export const characters: Character[] = [
       "awakened": false
     },
     "haki": [],
-    "origin": null,
+    "origin": "伟大航路樱花王国（旧磁鼓王国）",
     "firstArc": "alabasta",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "原磁鼓王国国王，吞吞果实能力者，现为邪恶黑磁鼓王国国王。",
-    "bio": "瓦波尔（Wapol）原磁鼓王国国王，吞吞果实能力者，现为邪恶黑磁鼓王国国王。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、托尼托尼·乔巴、希鲁鲁克、库蕾哈等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/wapol.webp"
+    "bio": "瓦波尔在磁鼓岛统治期间把医疗资源集中在自己手中。试图重新掌权时，他败给保护乔巴和城堡的路飞，后来又卷入世界会议的意外事件。",
+    "avatar": "/avatars/wapol.webp",
+    "reference": {
+      "title": "瓦波爾",
+      "revision": 48571,
+      "debut": 131
+    },
+    "history": [
+      {
+        "chapter": 131,
+        "name": "瓦波尔",
+        "description": "在漫画第 131 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "55e0ac68d0587017"
+    }
   },
   {
     "id": "warcury",
@@ -3856,13 +7103,37 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [],
     "origin": null,
-    "firstArc": "egghead",
+    "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 10,
     "description": "五老星之一，法务武神。",
-    "bio": "托普曼·沃丘利圣（Warcury）五老星之一，法务武神。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与伊姆、杰加尔西亚·萨坦圣、玛卡斯·玛斯圣、赞巴龙·V·纳斯寿郎圣等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/warcury.webp"
+    "bio": "沃丘利在五老星中掌管法务事务。蛋头岛行动展现了他在公开权力之外的战斗能力，他与其他五老星共同追击试图离岛的人。",
+    "avatar": "/avatars/warcury.webp",
+    "reference": {
+      "title": "托普曼·沃裘利",
+      "revision": 54318,
+      "debut": 233
+    },
+    "history": [
+      {
+        "chapter": 233,
+        "name": "五老星（八字胡）",
+        "description": "在漫画第 233 话登场。"
+      },
+      {
+        "chapter": 1086,
+        "name": "托普曼·沃丘利圣",
+        "description": "世界政府最高权力机构五老星的成员。",
+        "factions": [
+          "faction-16"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "eff937b70f0c11cb"
+    }
   },
   {
     "id": "whitebeard",
@@ -3883,15 +7154,51 @@ export const characters: Character[] = [
       "type": "paramecia",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色",
+      "霸王色"
+    ],
+    "origin": "伟大航路斯芬克斯",
     "firstArc": "skypiea",
-    "lastArc": null,
+    "lastArc": "marineford",
     "status": "dead",
     "importance": 10,
     "description": "白胡子海贼团船长，前四皇，“世界最强男”。",
-    "bio": "爱德华·纽盖特（Whitebeard）白胡子海贼团船长，前四皇，“世界最强男”。罗格镇/东海篇是其图谱登场切片，所属线索集中在白胡子海贼团，未记录恶魔果实能力。在关系网络中，与哥尔·D·罗杰、波特卡斯·D·艾斯、马尔科、乔兹等形成对手、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/whitebeard.webp"
+    "bio": "纽盖特把同船的伙伴视作家人。得知艾斯将被处刑后，他率舰队驶入马林梵多；战场上的最后决定始终围绕怎样让自己的儿子们活下去。",
+    "avatar": "/avatars/whitebeard.webp",
+    "reference": {
+      "title": "艾德華·紐蓋特",
+      "revision": 44088,
+      "debut": 234,
+      "boxRevision": 45813
+    },
+    "history": [
+      {
+        "chapter": 234,
+        "name": "爱德华·纽盖特",
+        "description": "在漫画第 234 话登场。",
+        "factions": [
+          "faction-03"
+        ]
+      },
+      {
+        "chapter": 552,
+        "fruit": {
+          "name": "震震果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      },
+      {
+        "chapter": 576,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "5f257e560a808e70"
+    }
   },
   {
     "id": "wyper",
@@ -3903,19 +7210,41 @@ export const characters: Character[] = [
       "wyper"
     ],
     "factions": [
-      "faction-15"
+      "shandia"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "空岛·云隐村",
     "firstArc": "skypiea",
     "lastArc": null,
     "status": "alive",
     "importance": 5,
     "description": "香迪亚战士，继承祖先夺回故土的意志。",
-    "bio": "韦柏（Wyper）香迪亚战士，继承祖先夺回故土的意志。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与艾尼路、甘·福尔、蒙布朗·诺兰度、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/wyper.webp"
+    "bio": "瓦帕继承山迪亚战士对故土和黄金钟的执念。他与艾尼路对抗，也在路飞敲响钟声时见证数百年前约定传到了云海之下。",
+    "avatar": "/avatars/wyper.webp",
+    "reference": {
+      "title": "瓦夷帕",
+      "revision": 48645,
+      "debut": 237
+    },
+    "history": [
+      {
+        "chapter": 237,
+        "name": "瓦帕",
+        "description": "守护山迪亚人的战士，希望夺回族人的故土。",
+        "aliases": [
+          "瓦帕"
+        ],
+        "factions": [
+          "shandia"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d2d0a340d3d51449"
+    }
   },
   {
     "id": "x-drake",
@@ -3929,21 +7258,40 @@ export const characters: Character[] = [
     "factions": [
       "faction-11"
     ],
-    "bounty": null,
+    "bounty": 222000000,
     "fruit": {
       "name": "龙龙果实·古代种·异特龙形态",
       "type": "zoan-ancient",
       "awakened": false
     },
-    "haki": [],
-    "origin": null,
+    "haki": [
+      "见闻色",
+      "武装色"
+    ],
+    "origin": "北海",
     "firstArc": "sabaody",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "超新星之一，曾潜伏于百兽海贼团。",
-    "bio": "X·德雷克（X Drake）超新星之一，曾潜伏于百兽海贼团。香波地诸岛是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、烬、奎因、杰克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/x-drake.webp"
+    "bio": "德雷克以海贼身份活动，实际属于海军秘密部队 SWORD。潜伏百兽阵营的身份遭到怀疑后，他在鬼岛转而请求与路飞一方共同作战。",
+    "avatar": "/avatars/x-drake.webp",
+    "reference": {
+      "title": "X·多雷古",
+      "revision": 53406,
+      "debut": 498
+    },
+    "history": [
+      {
+        "chapter": 498,
+        "name": "X·德雷克",
+        "description": "在漫画第 498 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6e1eeac8d8e525e5"
+    }
   },
   {
     "id": "yamato",
@@ -3963,15 +7311,35 @@ export const characters: Character[] = [
       "type": "zoan-mythical",
       "awakened": false
     },
-    "haki": [],
+    "haki": [
+      "见闻色",
+      "武装色",
+      "霸王色"
+    ],
     "origin": null,
     "firstArc": "wano",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
     "description": "凯多之女，自称光月御田。",
-    "bio": "大和（Yamato）凯多之女，自称光月御田。罗格镇/东海篇是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与凯多、波特卡斯·D·艾斯、蒙其·D·魯夫、玉儿等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/yamato.webp"
+    "bio": "大和因崇敬御田而与父亲凯多决裂。他曾在鬼岛结识艾斯，讨伐之夜又保护桃之助，并在屋顶抵挡凯多等待路飞归来。",
+    "avatar": "/avatars/yamato.webp",
+    "reference": {
+      "title": "大和",
+      "revision": 55861,
+      "debut": 983
+    },
+    "history": [
+      {
+        "chapter": 983,
+        "name": "大和",
+        "description": "在漫画第 983 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "93994976a5926b17"
+    }
   },
   {
     "id": "yasopp",
@@ -3988,14 +7356,31 @@ export const characters: Character[] = [
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海·西罗布村",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 8,
     "description": "红发海贼团狙击手，乌索普的父亲。",
-    "bio": "耶稣布（Yasopp）红发海贼团狙击手，乌索普的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在红发海贼团，未记录恶魔果实能力。在关系网络中，与香克斯、騙人布、本·贝克曼等形成同船、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/yasopp.webp"
+    "bio": "耶稣布离开西罗布村后成为红发海贼团的狙击手。他既是香克斯的同伴，也是乌索普向往海上生活时始终惦念的父亲。",
+    "avatar": "/avatars/yasopp.webp",
+    "reference": {
+      "title": "耶穌布",
+      "revision": 53407,
+      "debut": 1
+    },
+    "bountyState": "undisclosed",
+    "history": [
+      {
+        "chapter": 1,
+        "name": "耶稣布",
+        "description": "在漫画第 1 话登场。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "51f4e7f4c8ccfc99"
+    }
   },
   {
     "id": "zeff",
@@ -4007,19 +7392,40 @@ export const characters: Character[] = [
       "zeff"
     ],
     "factions": [
-      "faction-15"
+      "baratie"
     ],
     "bounty": null,
     "fruit": null,
     "haki": [],
-    "origin": null,
+    "origin": "东海",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 6,
     "description": "海上餐厅巴拉蒂老板，山治的恩人与料理师父。",
-    "bio": "哲夫（Zeff）海上餐厅巴拉蒂老板，山治的恩人与料理师父。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与賓什莫克·香吉士等形成师徒关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/zeff.webp"
+    "bio": "哲夫在海难后与山治困在荒岛，把能活下去的食物留给了孩子。两人后来经营海上餐厅巴拉蒂，分别时他把寻找 All Blue 的梦想交给山治。",
+    "avatar": "/avatars/zeff.webp",
+    "reference": {
+      "title": "哲普",
+      "revision": 53490,
+      "debut": 43
+    },
+    "bountyState": "undisclosed",
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 43,
+        "name": "哲夫",
+        "description": "在漫画第 43 话登场。",
+        "factions": [
+          "baratie"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "f54fc1b33550f86f"
+    }
   },
   {
     "id": "zoro",
@@ -4040,16 +7446,60 @@ export const characters: Character[] = [
     "fruit": null,
     "haki": [
       "见闻色",
-      "武装色"
+      "武装色",
+      "霸王色"
     ],
-    "origin": "东方蓝西摩志基村",
+    "origin": "东海·霜月村",
     "firstArc": "romance-dawn",
     "lastArc": null,
     "status": "alive",
     "importance": 9,
-    "description": "草帽海贼团剑士及副船长，三刀流剑客，梦想是成为世界第一大剑豪。",
-    "bio": "羅羅亞·索隆（Roronoa Zoro）草帽海贼团剑士及副船长，三刀流剑客，梦想是成为世界第一大剑豪。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、賓什莫克·香吉士、乔拉可尔·米霍克、古伊娜等形成同船、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-    "avatar": "/avatars/zoro.webp"
+    "description": "草帽海贼团的剑士，使用三刀流，梦想成为世界第一剑豪。",
+    "bio": "索隆为完成与古伊娜的约定而想成为世界第一剑士。被路飞救出后，他作为剑士登上草帽一伙的船；在巴拉蒂败给米霍克之后，他更清楚自己要跨越怎样的距离。",
+    "avatar": "/avatars/zoro.webp",
+    "reference": {
+      "title": "羅羅亞·索隆",
+      "revision": 54638,
+      "debut": 3,
+      "boxRevision": 50453
+    },
+    "fruitState": "none",
+    "history": [
+      {
+        "chapter": 3,
+        "name": "索隆",
+        "description": "使用三把刀的剑士，在谢尔兹镇被海军拘押。",
+        "aliases": [
+          "索隆"
+        ]
+      },
+      {
+        "chapter": 6,
+        "factions": [
+          "faction-01"
+        ]
+      },
+      {
+        "chapter": 213,
+        "bounty": 60000000
+      },
+      {
+        "chapter": 435,
+        "bounty": 120000000
+      },
+      {
+        "chapter": 801,
+        "bounty": 320000000
+      },
+      {
+        "chapter": 1058,
+        "bounty": 1111000000
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "2073cfa468e22a54"
+    }
   }
 ];
 
@@ -4058,4457 +7508,4306 @@ export const relations: Relation[] = [
     "source": "luffy",
     "target": "zoro",
     "type": "crew",
-    "label": "船员 / 副船长",
-    "sinceArc": "romance-dawn"
+    "label": "索隆答应成为路飞的伙伴，以剑士身份出海",
+    "sinceArc": "romance-dawn",
+    "chapter": 6
   },
   {
     "source": "luffy",
     "target": "nami",
     "type": "crew",
-    "label": "航海士",
-    "sinceArc": "romance-dawn"
+    "label": "阿龙落败后，娜美正式与草帽一伙继续航行",
+    "sinceArc": "romance-dawn",
+    "chapter": 94
   },
   {
     "source": "luffy",
     "target": "usopp",
     "type": "crew",
-    "label": "狙击手",
-    "sinceArc": "romance-dawn"
+    "label": "乌索普带着出海的梦想登上黄金梅丽号",
+    "sinceArc": "romance-dawn",
+    "chapter": 41
   },
   {
     "source": "luffy",
     "target": "sanji",
     "type": "crew",
-    "label": "厨师",
-    "sinceArc": "romance-dawn"
+    "label": "山治向哲夫告别，出任草帽一伙的厨师",
+    "sinceArc": "romance-dawn",
+    "chapter": 68
   },
   {
     "source": "luffy",
     "target": "chopper",
     "type": "crew",
-    "label": "船医",
-    "sinceArc": "alabasta"
+    "label": "乔巴接受路飞的邀请，作为船医离开冬岛",
+    "sinceArc": "alabasta",
+    "chapter": 153
   },
   {
     "source": "luffy",
     "target": "robin",
     "type": "crew",
-    "label": "考古学家",
-    "sinceArc": "alabasta"
+    "label": "罗宾主动请求同行，路飞接纳了她",
+    "sinceArc": "skypiea",
+    "chapter": 218
   },
   {
     "source": "luffy",
     "target": "franky",
     "type": "crew",
-    "label": "船匠",
-    "sinceArc": "enies-lobby"
+    "label": "弗兰奇把千阳号和自己的造船梦想一同带上船",
+    "sinceArc": "enies-lobby",
+    "chapter": 437
   },
   {
     "source": "luffy",
     "target": "brook",
     "type": "crew",
-    "label": "音乐家",
-    "sinceArc": "thriller-bark"
+    "label": "布鲁克加入草帽一伙，担任音乐家",
+    "sinceArc": "thriller-bark",
+    "chapter": 489
   },
   {
     "source": "luffy",
     "target": "jinbe",
     "type": "crew",
-    "label": "舵手",
-    "sinceArc": "marineford"
+    "label": "甚平在和之国会合，以草帽一伙舵手身份报到",
+    "sinceArc": "wano",
+    "chapter": 976
   },
   {
     "source": "luffy",
     "target": "vivi",
     "type": "ally",
-    "label": "永远的伙伴",
-    "sinceArc": "alabasta"
+    "label": "分别时一行人以手臂上的记号回应薇薇",
+    "sinceArc": "alabasta",
+    "chapter": 216
   },
   {
     "source": "zoro",
     "target": "sanji",
     "type": "rival",
-    "label": "欢喜冤家",
-    "sinceArc": "romance-dawn"
+    "label": "在小花园较量谁能猎到更大的猎物",
+    "sinceArc": "alabasta",
+    "chapter": 115
   },
   {
     "source": "luffy",
     "target": "shanks",
     "type": "ally",
-    "label": "憧憬对象/救命恩人",
-    "sinceArc": "romance-dawn"
+    "label": "香克斯从近海之王口中救下路飞，托付草帽",
+    "sinceArc": "romance-dawn",
+    "chapter": 1
   },
   {
     "source": "luffy",
     "target": "ace",
     "type": "family",
-    "label": "结拜兄弟",
-    "sinceArc": "alabasta"
+    "label": "艾斯在阿拉巴斯坦以路飞哥哥的身份现身",
+    "sinceArc": "alabasta",
+    "chapter": 159
   },
   {
     "source": "luffy",
     "target": "sabo",
     "type": "family",
-    "label": "结拜兄弟",
-    "sinceArc": "marineford"
+    "label": "童年回忆揭示三人举杯结为兄弟",
+    "sinceArc": "fishman-island",
+    "chapter": 585
+  },
+  {
+    "source": "sabo",
+    "target": "ace",
+    "type": "family",
+    "label": "艾斯与萨博、路飞共同饮下结义酒",
+    "sinceArc": "fishman-island",
+    "chapter": 585
   },
   {
     "source": "luffy",
     "target": "garp",
     "type": "family",
-    "label": "亲生爷爷",
-    "sinceArc": "enies-lobby"
+    "label": "卡普在水之都揭晓他是路飞的祖父",
+    "sinceArc": "enies-lobby",
+    "chapter": 431
   },
   {
     "source": "luffy",
     "target": "dragon",
     "type": "family",
-    "label": "亲生父亲",
-    "sinceArc": "romance-dawn"
+    "label": "卡普向路飞提起其父亲龙",
+    "sinceArc": "enies-lobby",
+    "chapter": 432
+  },
+  {
+    "source": "hancock",
+    "target": "luffy",
+    "type": "lover",
+    "label": "汉库克对路飞产生恋慕，决定随他前往推进城",
+    "sinceArc": "marineford",
+    "chapter": 523
   },
   {
     "source": "luffy",
     "target": "hancock",
     "type": "ally",
-    "label": "被其深深爱慕",
-    "sinceArc": "marineford"
+    "label": "汉库克借受召的机会帮助路飞潜入推进城",
+    "sinceArc": "marineford",
+    "chapter": 525
   },
   {
     "source": "luffy",
     "target": "law",
     "type": "ally",
-    "label": "海贼同盟",
-    "sinceArc": "sabaody"
+    "label": "在庞克哈萨德同意结成海贼同盟",
+    "sinceArc": "punk-hazard",
+    "chapter": 668
   },
   {
     "source": "luffy",
     "target": "kid",
     "type": "rival",
-    "label": "同世代竞争对手",
-    "sinceArc": "sabaody"
+    "label": "两位船长在香波地海军包围中互相较劲",
+    "sinceArc": "sabaody",
+    "chapter": 505
   },
   {
-    "source": "luffy",
-    "target": "rayleigh",
-    "type": "ally",
-    "label": "霸气师父",
-    "sinceArc": "sabaody"
+    "source": "rayleigh",
+    "target": "luffy",
+    "type": "mentor",
+    "label": "雷利在鲁斯卡伊那向路飞传授霸气",
+    "sinceArc": "fishman-island",
+    "chapter": 597
   },
   {
     "source": "luffy",
     "target": "koby",
-    "type": "rival",
-    "label": "朋友/劲敌",
-    "sinceArc": "romance-dawn"
+    "type": "ally",
+    "label": "路飞帮助克比独立作出加入海军的选择",
+    "sinceArc": "romance-dawn",
+    "chapter": 7
   },
   {
-    "source": "luffy",
-    "target": "smoker",
+    "source": "smoker",
+    "target": "luffy",
     "type": "enemy",
-    "label": "亦敌亦友/追捕者",
-    "sinceArc": "romance-dawn"
+    "label": "斯摩格在罗格镇追捕即将驶入伟大航路的路飞",
+    "sinceArc": "romance-dawn",
+    "chapter": 100
   },
   {
     "source": "roger",
     "target": "rayleigh",
     "type": "crew",
-    "label": "右腕/副船长",
-    "sinceArc": "sabaody"
+    "label": "雷利向草帽一伙讲述自己担任罗杰副船长的过去",
+    "sinceArc": "sabaody",
+    "chapter": 506
   },
   {
     "source": "roger",
     "target": "oden",
     "type": "crew",
-    "label": "以极大魅力挖角的伙伴",
-    "sinceArc": "wano"
+    "label": "罗杰请求御田登船，协助解读历史正文",
+    "sinceArc": "wano",
+    "chapter": 966
   },
   {
     "source": "roger",
     "target": "shanks",
     "type": "crew",
-    "label": "见习生/草帽传承者",
-    "sinceArc": "romance-dawn"
+    "label": "雷利证实香克斯曾是罗杰船上的见习船员",
+    "sinceArc": "sabaody",
+    "chapter": 506
   },
   {
     "source": "roger",
     "target": "buggy",
     "type": "crew",
-    "label": "见习生",
-    "sinceArc": "romance-dawn"
+    "label": "雷利回忆与见习船员巴基的旧日航程",
+    "sinceArc": "sabaody",
+    "chapter": 506
   },
   {
     "source": "roger",
     "target": "whitebeard",
     "type": "rival",
-    "label": "一生的宿敌与挚友",
-    "sinceArc": "skypiea"
+    "label": "两位船长相遇后交锋，随后船员又交换物资",
+    "sinceArc": "wano",
+    "chapter": 966
   },
   {
     "source": "roger",
     "target": "garp",
     "type": "rival",
-    "label": "数度交锋的宿敌",
-    "sinceArc": "enies-lobby"
+    "label": "罗杰临终前向多次交手的卡普托付孩子",
+    "sinceArc": "marineford",
+    "chapter": 551
   },
   {
     "source": "whitebeard",
     "target": "ace",
     "type": "crew",
-    "label": "干爹",
-    "sinceArc": "skypiea"
+    "label": "艾斯认同白胡子并成为他船上的队长",
+    "sinceArc": "marineford",
+    "chapter": 552
   },
   {
     "source": "whitebeard",
     "target": "marco",
     "type": "crew",
-    "label": "视为亲儿",
-    "sinceArc": "marineford"
+    "label": "马尔科作为白胡子船上的队长出场",
+    "sinceArc": "skypiea",
+    "chapter": 234
   },
   {
     "source": "whitebeard",
     "target": "jozu",
     "type": "crew",
-    "label": "信任的队长",
-    "sinceArc": "marineford"
+    "label": "乔兹作为白胡子船上的队长出场",
+    "sinceArc": "skypiea",
+    "chapter": 234
   },
   {
     "source": "whitebeard",
     "target": "oden",
     "type": "crew",
-    "label": "曾结拜为兄弟",
-    "sinceArc": "wano"
+    "label": "御田通过考验，和白胡子一行航行",
+    "sinceArc": "wano",
+    "chapter": 964
   },
   {
     "source": "whitebeard",
     "target": "blackbeard",
     "type": "enemy",
-    "label": "叛徒/杀父仇人",
-    "sinceArc": "skypiea"
+    "label": "蒂奇带领部下在马林梵多攻击白胡子",
+    "sinceArc": "marineford",
+    "chapter": 576
   },
   {
     "source": "ace",
     "target": "blackbeard",
     "type": "enemy",
-    "label": "宿敌(顶上战争导火索)",
-    "sinceArc": "skypiea"
+    "label": "为追究萨奇之死，两人在巴纳罗岛决斗",
+    "sinceArc": "enies-lobby",
+    "chapter": 441
   },
   {
     "source": "akainu",
     "target": "ace",
     "type": "enemy",
-    "label": "直接杀害",
-    "sinceArc": "marineford"
+    "label": "艾斯保护路飞时受到萨卡斯基的致命攻击",
+    "sinceArc": "marineford",
+    "chapter": 574
   },
   {
     "source": "akainu",
     "target": "whitebeard",
     "type": "enemy",
-    "label": "顶上战争死斗",
-    "sinceArc": "marineford"
+    "label": "艾斯倒下后，白胡子转身迎击萨卡斯基",
+    "sinceArc": "marineford",
+    "chapter": 575
   },
   {
     "source": "buggy",
     "target": "mihawk",
     "type": "ally",
-    "label": "名义上的手下(实际合作)",
-    "sinceArc": "romance-dawn"
+    "label": "十字公会将巴基推到台前，米霍克是实际合作者",
+    "sinceArc": "egghead",
+    "chapter": 1058
   },
   {
     "source": "buggy",
     "target": "crocodile",
     "type": "ally",
-    "label": "名义上的手下(实际债主)",
-    "sinceArc": "alabasta"
+    "label": "克洛克达尔追讨旧债，巴基的组织被卷入十字公会",
+    "sinceArc": "egghead",
+    "chapter": 1058
   },
   {
     "source": "buggy",
     "target": "shanks",
-    "type": "rival",
-    "label": "同门师兄弟/欢喜冤家",
-    "sinceArc": "romance-dawn"
+    "type": "crew",
+    "label": "巴基回忆两人仍是同船见习生时的争执",
+    "sinceArc": "romance-dawn",
+    "chapter": 19
   },
   {
     "source": "zoro",
     "target": "mihawk",
     "type": "rival",
-    "label": "亦师亦敌",
-    "sinceArc": "romance-dawn"
+    "label": "巴拉蒂一战后，索隆誓言超越米霍克",
+    "sinceArc": "romance-dawn",
+    "chapter": 52
+  },
+  {
+    "source": "mihawk",
+    "target": "zoro",
+    "type": "mentor",
+    "label": "米霍克答应训练向自己请求指导的索隆",
+    "sinceArc": "fishman-island",
+    "chapter": 597
   },
   {
     "source": "garp",
     "target": "sengoku",
     "type": "ally",
-    "label": "一生挚友/战友",
-    "sinceArc": "marineford"
+    "label": "战国拦住悲痛的卡普，两人在战场上共同承担海军职责",
+    "sinceArc": "marineford",
+    "chapter": 574
   },
   {
     "source": "akainu",
     "target": "aokiji",
-    "type": "enemy",
-    "label": "元帅之争/理念决裂",
-    "sinceArc": "marineford"
+    "type": "rival",
+    "label": "为争夺海军元帅之位，两人在庞克哈萨德决斗",
+    "sinceArc": "fishman-island",
+    "chapter": 650
   },
   {
     "source": "akainu",
     "target": "kizaru",
     "type": "ally",
-    "label": "同僚",
-    "sinceArc": "marineford"
+    "label": "三大将共同挡下袭向处刑台的冲击",
+    "sinceArc": "marineford",
+    "chapter": 564
   },
   {
     "source": "garp",
     "target": "koby",
-    "type": "ally",
-    "label": "得意门生",
-    "sinceArc": "enies-lobby"
+    "type": "mentor",
+    "label": "克比在水之都展示接受卡普训练后的成长",
+    "sinceArc": "enies-lobby",
+    "chapter": 432
   },
   {
     "source": "akainu",
     "target": "fujitora",
     "type": "rival",
-    "label": "理念相左",
-    "sinceArc": "dressrosa"
+    "label": "两人因德雷斯罗萨事件后的公开致歉发生争执",
+    "sinceArc": "dressrosa",
+    "chapter": 793
   },
   {
     "source": "dragon",
     "target": "sabo",
-    "type": "crew",
-    "label": "器重的二把手",
-    "sinceArc": "marineford"
+    "type": "ally",
+    "label": "龙一方救起受伤的萨博",
+    "sinceArc": "fishman-island",
+    "chapter": 589
   },
   {
     "source": "dragon",
     "target": "ivankov",
-    "type": "crew",
-    "label": "信赖的军队长",
-    "sinceArc": "marineford"
+    "type": "ally",
+    "label": "龙、伊万科夫与熊共同奠定革命军的起点",
+    "sinceArc": "egghead",
+    "chapter": 1097
   },
   {
     "source": "dragon",
     "target": "kuma",
     "type": "ally",
-    "label": "同志/挚交",
-    "sinceArc": "skypiea"
+    "label": "熊在索尔贝王国的变故后与龙共同行动",
+    "sinceArc": "egghead",
+    "chapter": 1097
   },
   {
     "source": "bonney",
     "target": "kuma",
     "type": "family",
-    "label": "挚爱的养父",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "luffy",
-    "target": "bonney",
-    "type": "ally",
-    "label": "共患难的盟友",
-    "sinceArc": "sabaody"
+    "label": "熊收养波妮，为替女儿治病接受改造条件",
+    "sinceArc": "egghead",
+    "chapter": 1102
   },
   {
     "source": "luffy",
     "target": "crocodile",
     "type": "enemy",
-    "label": "击败(阿拉巴斯坦)",
-    "sinceArc": "alabasta"
+    "label": "路飞在王宫地下击败操纵内战的克洛克达尔",
+    "sinceArc": "alabasta",
+    "chapter": 210
   },
   {
     "source": "luffy",
     "target": "doflamingo",
     "type": "enemy",
-    "label": "击败(德雷斯罗萨)",
-    "sinceArc": "skypiea"
+    "label": "路飞击败制造鸟笼的多弗朗明哥",
+    "sinceArc": "dressrosa",
+    "chapter": 790
   },
   {
     "source": "law",
     "target": "doflamingo",
     "type": "enemy",
-    "label": "手刃恩人之血仇",
-    "sinceArc": "sabaody"
+    "label": "罗听见多弗朗明哥向保护自己的柯拉松开枪",
+    "sinceArc": "dressrosa",
+    "chapter": 767
   },
   {
     "source": "law",
     "target": "bepo",
     "type": "crew",
-    "label": "绝对信任的伙伴",
-    "sinceArc": "sabaody"
+    "label": "贝波随红心海贼团船长罗抵达香波地",
+    "sinceArc": "sabaody",
+    "chapter": 498
   },
   {
     "source": "kid",
     "target": "killer",
     "type": "crew",
-    "label": "出生入死的发小",
-    "sinceArc": "sabaody"
+    "label": "基拉与基德同属基德海贼团",
+    "sinceArc": "sabaody",
+    "chapter": 498,
+    "basis": "profiles"
   },
   {
     "source": "luffy",
     "target": "kaido",
     "type": "enemy",
-    "label": "将其拉下神坛(和之国)",
-    "sinceArc": "dressrosa"
+    "label": "路飞在和之国迎战凯多，遭对方反击",
+    "sinceArc": "wano",
+    "chapter": 923
   },
   {
     "source": "luffy",
     "target": "bigmom",
     "type": "enemy",
-    "label": "大闹其地盘",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "luffy",
-    "target": "blackbeard",
-    "type": "enemy",
-    "label": "黑白对称的宿命之敌",
-    "sinceArc": "skypiea"
+    "label": "茶会计划失败后，路飞与大妈正面交锋",
+    "sinceArc": "whole-cake",
+    "chapter": 871
   },
   {
     "source": "luffy",
     "target": "lucci",
     "type": "enemy",
-    "label": "死斗(司法岛)",
-    "sinceArc": "enies-lobby"
+    "label": "路飞在司法岛与路奇决出胜负",
+    "sinceArc": "enies-lobby",
+    "chapter": 427
   },
   {
     "source": "robin",
     "target": "spandam",
     "type": "enemy",
-    "label": "极其痛恨的仇人",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "imu",
-    "target": "saturn",
-    "type": "ally",
-    "label": "直属主子",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "imu",
-    "target": "mars",
-    "type": "ally",
-    "label": "直属主子",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "imu",
-    "target": "warcury",
-    "type": "ally",
-    "label": "直属主子",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "imu",
-    "target": "nusjuro",
-    "type": "ally",
-    "label": "直属主子",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "imu",
-    "target": "jupiter",
-    "type": "ally",
-    "label": "直属主子",
-    "sinceArc": "egghead"
+    "label": "斯潘达姆要将罗宾押送至正义之门",
+    "sinceArc": "enies-lobby",
+    "chapter": 398
   },
   {
     "source": "imu",
     "target": "cobra",
     "type": "enemy",
-    "label": "将其杀害",
-    "sinceArc": "whole-cake"
+    "label": "寇布拉在虚空王座前遭伊姆和五老星袭击",
+    "sinceArc": "egghead",
+    "chapter": 1085
   },
   {
     "source": "saturn",
     "target": "kuma",
     "type": "enemy",
-    "label": "将其改造并奴役",
-    "sinceArc": "egghead"
+    "label": "萨坦为波妮的治疗提出剥夺熊自由意志的条件",
+    "sinceArc": "egghead",
+    "chapter": 1100
   },
   {
     "source": "kong",
     "target": "sengoku",
     "type": "ally",
-    "label": "上级",
-    "sinceArc": "marineford"
+    "label": "战国退任时向全军总帅空报告",
+    "sinceArc": "fishman-island",
+    "chapter": 594
   },
   {
     "source": "lucci",
     "target": "kaku",
-    "type": "crew",
-    "label": "最信赖的同僚",
-    "sinceArc": "enies-lobby"
+    "type": "ally",
+    "label": "路奇与卡库在水之都共同执行 CP9 任务",
+    "sinceArc": "enies-lobby",
+    "chapter": 348
   },
   {
     "source": "spandam",
     "target": "lucci",
     "type": "ally",
-    "label": "曾将其视为棋子",
-    "sinceArc": "enies-lobby"
+    "label": "斯潘达姆在司法岛指挥路奇所在的 CP9",
+    "sinceArc": "enies-lobby",
+    "chapter": 382
   },
   {
     "source": "kaido",
     "target": "bigmom",
     "type": "ally",
-    "label": "曾同属洛克斯海贼团",
-    "sinceArc": "dressrosa"
+    "label": "凯多与玲玲在鬼岛宣布联手",
+    "sinceArc": "wano",
+    "chapter": 954
   },
   {
     "source": "shanks",
     "target": "blackbeard",
     "type": "enemy",
-    "label": "伤痕的结怨",
-    "sinceArc": "skypiea"
+    "label": "香克斯向白胡子说明脸上的伤是蒂奇留下的",
+    "sinceArc": "enies-lobby",
+    "chapter": 434
   },
   {
     "source": "bigmom",
     "target": "katakuri",
     "type": "family",
-    "label": "亲子",
-    "sinceArc": "whole-cake"
+    "label": "卡塔库栗以夏洛特家次子的身份参加茶会",
+    "sinceArc": "whole-cake",
+    "chapter": 860
   },
   {
     "source": "luffy",
     "target": "katakuri",
     "type": "rival",
-    "label": "值得尊敬的对手",
-    "sinceArc": "whole-cake"
+    "label": "镜世界的决斗结束，卡塔库栗询问路飞会否再来挑战",
+    "sinceArc": "whole-cake",
+    "chapter": 896
   },
   {
     "source": "kaido",
     "target": "king",
     "type": "crew",
-    "label": "被其拯救并效忠",
-    "sinceArc": "wano"
+    "label": "凯多与烬回忆逃离实验设施后结伴出海",
+    "sinceArc": "wano",
+    "chapter": 1035
+  },
+  {
+    "source": "kaido",
+    "target": "yamato",
+    "type": "family",
+    "label": "大和向路飞说明自己与凯多的亲子关系",
+    "sinceArc": "wano",
+    "chapter": 984
   },
   {
     "source": "kaido",
     "target": "yamato",
     "type": "enemy",
-    "label": "理念不合的父女",
-    "sinceArc": "wano"
+    "label": "大和在鬼岛屋顶阻挡父亲凯多",
+    "sinceArc": "wano",
+    "chapter": 1025
   },
   {
     "source": "shanks",
     "target": "beckman",
     "type": "crew",
-    "label": "最信赖的副手",
-    "sinceArc": "romance-dawn"
+    "label": "贝克曼随红发海贼团停泊在风车村",
+    "sinceArc": "romance-dawn",
+    "chapter": 1
   },
   {
     "source": "shanks",
     "target": "yasopp",
     "type": "crew",
-    "label": "得力干将",
-    "sinceArc": "romance-dawn"
+    "label": "耶稣布是停泊在风车村的红发船员",
+    "sinceArc": "romance-dawn",
+    "chapter": 1
   },
   {
     "source": "usopp",
     "target": "yasopp",
     "type": "family",
-    "label": "崇拜的父亲",
-    "sinceArc": "romance-dawn"
+    "label": "路飞认出乌索普是红发船员耶稣布的儿子",
+    "sinceArc": "romance-dawn",
+    "chapter": 25
   },
   {
     "source": "imu",
     "target": "vivi",
     "type": "enemy",
-    "label": "特别关注其存在",
-    "sinceArc": "whole-cake"
+    "label": "伊姆向五老星表示想得到薇薇",
+    "sinceArc": "egghead",
+    "chapter": 1086
   },
   {
     "source": "cobra",
     "target": "vivi",
     "type": "family",
-    "label": "父女",
-    "sinceArc": "alabasta"
+    "label": "寇布拉和幼年薇薇卷入寇沙一家的往事",
+    "sinceArc": "alabasta",
+    "chapter": 163
   },
   {
     "source": "neptune",
     "target": "shirahoshi",
     "type": "family",
-    "label": "父女",
-    "sinceArc": "fishman-island"
+    "label": "白星是龙宫王国的公主，尼普顿是她的父亲",
+    "sinceArc": "fishman-island",
+    "chapter": 613
   },
   {
     "source": "riku",
     "target": "viola",
     "type": "family",
-    "label": "父女",
-    "sinceArc": "dressrosa"
+    "label": "德雷斯罗萨旧王家的往事揭示二人的父女关系",
+    "sinceArc": "dressrosa",
+    "chapter": 728
   },
   {
     "source": "riku",
     "target": "rebecca",
     "type": "family",
-    "label": "祖孙",
-    "sinceArc": "dressrosa"
+    "label": "蕾贝卡经由母亲斯卡莱特与力库王相连，是他的外孙女",
+    "sinceArc": "dressrosa",
+    "chapter": 742
   },
   {
     "source": "luffy",
     "target": "shirahoshi",
     "type": "ally",
-    "label": "誓言的约定",
-    "sinceArc": "fishman-island"
+    "label": "离开鱼人岛前，路飞与白星约好将来再见",
+    "sinceArc": "fishman-island",
+    "chapter": 653
   },
   {
     "source": "luffy",
     "target": "rebecca",
     "type": "ally",
-    "label": "救命恩人/盟友",
-    "sinceArc": "dressrosa"
+    "label": "在竞技场得知蕾贝卡的处境后，路飞帮助她",
+    "sinceArc": "dressrosa",
+    "chapter": 722
   },
   {
     "source": "wapol",
     "target": "vivi",
     "type": "enemy",
-    "label": "曾恶意欺辱",
-    "sinceArc": "alabasta"
+    "label": "世界会议的童年回忆中，瓦波尔打了幼年薇薇",
+    "sinceArc": "alabasta",
+    "chapter": 142
   },
   {
     "source": "wapol",
     "target": "chopper",
     "type": "enemy",
-    "label": "深恶痛绝的旧王",
-    "sinceArc": "alabasta"
+    "label": "乔巴和路飞在城堡迎击瓦波尔",
+    "sinceArc": "alabasta",
+    "chapter": 151
   },
   {
     "source": "blackbeard",
     "target": "shiryu",
     "type": "crew",
-    "label": "船长与麾下剑士",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "shiryu",
-    "target": "aokiji",
-    "type": "ally",
-    "label": "同为黑胡子海贼团干部",
-    "sinceArc": "marineford"
+    "label": "希留给黑胡子一伙带去解毒剂并加入队伍",
+    "sinceArc": "marineford",
+    "chapter": 549
   },
   {
     "source": "shiryu",
     "target": "garp",
     "type": "enemy",
-    "label": "在蜂巢岛重创其",
-    "sinceArc": "marineford"
+    "label": "希留借克比作诱饵，刺中前来保护弟子的卡普",
+    "sinceArc": "egghead",
+    "chapter": 1087
   },
   {
     "source": "kaido",
     "target": "moria",
     "type": "enemy",
-    "label": "曾经在新世界的宿敌",
-    "sinceArc": "dressrosa"
+    "label": "莫利亚谈及自己在新世界败给凯多的往事",
+    "sinceArc": "dressrosa",
+    "chapter": 456
   },
   {
     "source": "luffy",
     "target": "moria",
     "type": "enemy",
-    "label": "击败(恐怖三桅帆船)",
-    "sinceArc": "thriller-bark"
+    "label": "路飞以吸入影子的力量反击莫利亚",
+    "sinceArc": "thriller-bark",
+    "chapter": 481
   },
   {
     "source": "jinbe",
     "target": "moria",
     "type": "enemy",
-    "label": "前同僚(王下七武海)/顶上战争交手",
-    "sinceArc": "marineford"
+    "label": "甚平在马林梵多击退莫利亚与僵尸",
+    "sinceArc": "marineford",
+    "chapter": 559
   },
   {
     "source": "doflamingo",
     "target": "moria",
     "type": "enemy",
-    "label": "顶上战争受命抹杀其",
-    "sinceArc": "thriller-bark"
+    "label": "多弗朗明哥在大战后奉命清除莫利亚",
+    "sinceArc": "fishman-island",
+    "chapter": 581
   },
   {
     "source": "blackbeard",
     "target": "moria",
     "type": "enemy",
-    "label": "在其地盘发生冲突/剥夺手下能力",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "sabo",
-    "target": "ace",
-    "type": "family",
-    "label": "结拜兄弟",
-    "sinceArc": "marineford"
+    "label": "莫利亚为寻找阿布萨罗姆而闯入黑胡子的大本营",
+    "sinceArc": "wano",
+    "chapter": 925
   },
   {
     "source": "roger",
     "target": "ace",
     "type": "family",
-    "label": "亲生父子",
-    "sinceArc": "alabasta"
+    "label": "战国在处刑台前宣布艾斯是罗杰的儿子",
+    "sinceArc": "marineford",
+    "chapter": 550
   },
   {
     "source": "garp",
     "target": "ace",
     "type": "family",
-    "label": "将其代为抚养长大",
-    "sinceArc": "enies-lobby"
+    "label": "罗杰临终托付，卡普保护并安排抚养艾斯",
+    "sinceArc": "marineford",
+    "chapter": 551
   },
   {
     "source": "marco",
     "target": "ace",
     "type": "crew",
-    "label": "同生共死战友",
-    "sinceArc": "marineford"
+    "label": "马尔科回忆艾斯逐渐接受白胡子船团",
+    "sinceArc": "marineford",
+    "chapter": 552
   },
   {
     "source": "jinbe",
     "target": "ace",
     "type": "ally",
-    "label": "大战五天五夜后成挚友",
-    "sinceArc": "marineford"
+    "label": "回忆中，甚平为白胡子的名誉与艾斯决斗",
+    "sinceArc": "marineford",
+    "chapter": 552
   },
   {
     "source": "ace",
     "target": "shanks",
     "type": "ally",
-    "label": "曾特意登门拜访道谢",
-    "sinceArc": "alabasta"
+    "label": "艾斯特意向救过路飞的香克斯道谢",
+    "sinceArc": "marineford",
+    "chapter": 552
   },
   {
     "source": "ace",
     "target": "yamato",
     "type": "ally",
-    "label": "在和之国结下深厚友谊",
-    "sinceArc": "wano"
+    "label": "两人在鬼岛交手后成为朋友",
+    "sinceArc": "wano",
+    "chapter": 999
   },
   {
     "source": "smoker",
     "target": "ace",
-    "type": "rival",
-    "label": "阿拉巴斯坦短暂交手",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "buggy",
-    "target": "ace",
-    "type": "ally",
-    "label": "曾误入其船开宴会",
-    "sinceArc": "alabasta"
+    "type": "enemy",
+    "label": "艾斯以火焰阻拦斯摩格追击路飞",
+    "sinceArc": "alabasta",
+    "chapter": 159
   },
   {
     "source": "aokiji",
     "target": "ace",
     "type": "enemy",
-    "label": "顶上战争短暂交锋",
-    "sinceArc": "enies-lobby"
+    "label": "艾斯脱离处刑台后，以火焰抵挡库赞的冰",
+    "sinceArc": "marineford",
+    "chapter": 572
   },
   {
     "source": "zoro",
     "target": "kuina",
     "type": "rival",
-    "label": "童年剑术对手与誓言源头",
-    "sinceArc": "romance-dawn"
+    "label": "两人立下成为世界第一剑士的约定",
+    "sinceArc": "romance-dawn",
+    "chapter": 5
   },
   {
     "source": "zoro",
     "target": "tashigi",
     "type": "rival",
-    "label": "外貌相似引发的剑士纠葛",
-    "sinceArc": "romance-dawn"
+    "label": "两位剑士在罗格镇因刀相识，达斯琪后来追捕索隆",
+    "sinceArc": "romance-dawn",
+    "chapter": 97
   },
   {
-    "source": "sanji",
-    "target": "zeff",
+    "source": "zeff",
+    "target": "sanji",
     "type": "mentor",
-    "label": "料理与骑士道的恩师",
-    "sinceArc": "romance-dawn"
+    "label": "哲夫在孤岛把食物留给山治，后来教导他做厨师",
+    "sinceArc": "romance-dawn",
+    "chapter": 58
   },
   {
     "source": "usopp",
     "target": "kaya",
     "type": "ally",
-    "label": "西罗布村时期的重要友人",
-    "sinceArc": "romance-dawn"
+    "label": "乌索普探望可雅，为她讲述海上的冒险",
+    "sinceArc": "romance-dawn",
+    "chapter": 24
   },
   {
     "source": "nami",
     "target": "arlong",
     "type": "enemy",
-    "label": "可可亚西村压迫者与被压迫者",
-    "sinceArc": "romance-dawn"
+    "label": "阿龙用可可亚西村的自由逼娜美绘图",
+    "sinceArc": "romance-dawn",
+    "chapter": 79
   },
   {
     "source": "chopper",
     "target": "hiriluk",
     "type": "family",
-    "label": "精神上的父子",
-    "sinceArc": "alabasta"
+    "label": "希鲁鲁克收留乔巴，带给他家庭般的归属",
+    "sinceArc": "alabasta",
+    "chapter": 145
   },
   {
-    "source": "chopper",
-    "target": "kureha",
+    "source": "kureha",
+    "target": "chopper",
     "type": "mentor",
-    "label": "医学导师",
-    "sinceArc": "alabasta"
+    "label": "古蕾娃在希鲁鲁克去世后接手教导乔巴医术",
+    "sinceArc": "alabasta",
+    "chapter": 154
   },
   {
-    "source": "law",
-    "target": "corazon",
+    "source": "corazon",
+    "target": "law",
     "type": "mentor",
-    "label": "改变罗命运的恩人",
-    "sinceArc": "dressrosa"
+    "label": "柯拉松为罗取得手术果实，掩护他离开",
+    "sinceArc": "dressrosa",
+    "chapter": 767
   },
   {
-    "source": "sanji",
-    "target": "pudding",
+    "source": "pudding",
+    "target": "sanji",
     "type": "lover",
-    "label": "万国篇情感纠葛",
-    "sinceArc": "whole-cake"
+    "label": "布琳告别山治，并留下只由自己保存的记忆",
+    "sinceArc": "whole-cake",
+    "chapter": 902
   },
   {
     "source": "momonosuke",
     "target": "hiyori",
     "type": "family",
-    "label": "光月兄妹",
-    "sinceArc": "wano"
+    "label": "日和向索隆提起寻找兄长桃之助",
+    "sinceArc": "wano",
+    "chapter": 938
   },
   {
     "source": "oden",
     "target": "toki",
     "type": "lover",
-    "label": "夫妻",
-    "sinceArc": "wano"
+    "label": "航海往事交代御田与时组成家庭",
+    "sinceArc": "wano",
+    "chapter": 965
   },
   {
     "source": "oden",
     "target": "momonosuke",
     "type": "family",
-    "label": "父子",
-    "sinceArc": "wano"
+    "label": "桃之助在佐乌以御田之子的身份承担责任",
+    "sinceArc": "wano",
+    "chapter": 819
   },
   {
     "source": "oden",
     "target": "hiyori",
     "type": "family",
-    "label": "父女",
-    "sinceArc": "wano"
+    "label": "航海回忆记录御田与时的女儿日和出生",
+    "sinceArc": "wano",
+    "chapter": 965
   },
   {
     "source": "kaido",
     "target": "orochi",
     "type": "ally",
-    "label": "和之国长期统治同盟",
-    "sinceArc": "wano"
+    "label": "两人以共同的军力阻击御田和家臣",
+    "sinceArc": "wano",
+    "chapter": 970
   },
   {
     "source": "kaido",
     "target": "momonosuke",
     "type": "enemy",
-    "label": "光月家与百兽的核心敌对",
-    "sinceArc": "wano"
+    "label": "凯多在处刑台前逼问桃之助的名字",
+    "sinceArc": "wano",
+    "chapter": 986
   },
   {
     "source": "bigmom",
     "target": "pudding",
     "type": "family",
-    "label": "母女",
-    "sinceArc": "whole-cake"
+    "label": "布琳是夏洛特家安排参加政治婚姻的女儿",
+    "sinceArc": "whole-cake",
+    "chapter": 845
   },
   {
-    "source": "neptune",
-    "target": "fisher-tiger",
-    "type": "ally",
-    "label": "鱼人族解放与王国关联",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "jinbe",
-    "target": "fisher-tiger",
-    "type": "mentor",
-    "label": "太阳海贼团的继承关系",
-    "sinceArc": "fishman-island"
+    "source": "fisher-tiger",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "甚平是太阳海贼团的一员，随泰格护送克尔拉",
+    "sinceArc": "fishman-island",
+    "chapter": 623
   },
   {
     "source": "koala",
     "target": "fisher-tiger",
     "type": "ally",
-    "label": "被太阳海贼团保护的少女",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "zoro",
-    "target": "nami",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "zoro",
-    "target": "usopp",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "zoro",
-    "target": "sanji",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "zoro",
-    "target": "chopper",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "zoro",
-    "target": "robin",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "zoro",
-    "target": "franky",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "zoro",
-    "target": "brook",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "zoro",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "nami",
-    "target": "usopp",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "nami",
-    "target": "sanji",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "nami",
-    "target": "chopper",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "nami",
-    "target": "robin",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "nami",
-    "target": "franky",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "nami",
-    "target": "brook",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "nami",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "usopp",
-    "target": "sanji",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "usopp",
-    "target": "chopper",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "usopp",
-    "target": "robin",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "usopp",
-    "target": "franky",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "usopp",
-    "target": "brook",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "usopp",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sanji",
-    "target": "chopper",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "sanji",
-    "target": "robin",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "sanji",
-    "target": "franky",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "sanji",
-    "target": "brook",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "sanji",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "chopper",
-    "target": "robin",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "chopper",
-    "target": "franky",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "chopper",
-    "target": "brook",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "chopper",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "robin",
-    "target": "franky",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "robin",
-    "target": "brook",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "robin",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "franky",
-    "target": "brook",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "franky",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "brook",
-    "target": "jinbe",
-    "type": "crew",
-    "label": "草帽一伙同船伙伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "rayleigh",
-    "target": "oden",
-    "type": "crew",
-    "label": "罗杰海贼团成员",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "rayleigh",
-    "target": "shanks",
-    "type": "crew",
-    "label": "罗杰海贼团成员",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "rayleigh",
-    "target": "buggy",
-    "type": "crew",
-    "label": "罗杰海贼团成员",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "oden",
-    "target": "shanks",
-    "type": "crew",
-    "label": "罗杰海贼团成员",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "buggy",
-    "type": "crew",
-    "label": "罗杰海贼团成员",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "shanks",
-    "target": "buggy",
-    "type": "crew",
-    "label": "罗杰海贼团成员",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "whitebeard",
-    "target": "izo",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "marco",
-    "target": "jozu",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "marco",
-    "target": "izo",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "marco",
-    "target": "oden",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "jozu",
-    "target": "ace",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "jozu",
-    "target": "izo",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "jozu",
-    "target": "oden",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "ace",
-    "target": "izo",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "ace",
-    "target": "oden",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "izo",
-    "target": "oden",
-    "type": "crew",
-    "label": "白胡子海贼团同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "beckman",
-    "target": "yasopp",
-    "type": "crew",
-    "label": "红发海贼团同伴",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "akainu",
-    "target": "aokiji",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "akainu",
-    "target": "fujitora",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "akainu",
-    "target": "greenbull",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "akainu",
-    "target": "garp",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "akainu",
-    "target": "sengoku",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "akainu",
-    "target": "smoker",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "akainu",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "akainu",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "akainu",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "akainu",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "aokiji",
-    "target": "kizaru",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "aokiji",
-    "target": "fujitora",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "aokiji",
-    "target": "greenbull",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "aokiji",
-    "target": "garp",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "aokiji",
-    "target": "sengoku",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "aokiji",
-    "target": "smoker",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "aokiji",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "aokiji",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "aokiji",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "aokiji",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "kizaru",
-    "target": "fujitora",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "kizaru",
-    "target": "greenbull",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kizaru",
-    "target": "garp",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "kizaru",
-    "target": "sengoku",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "kizaru",
-    "target": "smoker",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "kizaru",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "kizaru",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "kizaru",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "kizaru",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "fujitora",
-    "target": "greenbull",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "fujitora",
-    "target": "garp",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "fujitora",
-    "target": "sengoku",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "fujitora",
-    "target": "smoker",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "fujitora",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "fujitora",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "fujitora",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "fujitora",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "greenbull",
-    "target": "garp",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "greenbull",
-    "target": "sengoku",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "greenbull",
-    "target": "smoker",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "greenbull",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "greenbull",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "greenbull",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "greenbull",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "garp",
-    "target": "smoker",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "garp",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "garp",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "garp",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sengoku",
-    "target": "smoker",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sengoku",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sengoku",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sengoku",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "smoker",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "smoker",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "smoker",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "smoker",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "tashigi",
-    "target": "koby",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "tashigi",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "tashigi",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "koby",
-    "target": "helmeppo",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "koby",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "helmeppo",
-    "target": "kong",
-    "type": "ally",
-    "label": "海军体系同僚",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "dragon",
-    "target": "kuma",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "dragon",
-    "target": "koala",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sabo",
-    "target": "ivankov",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sabo",
-    "target": "kuma",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "sabo",
-    "target": "koala",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "ivankov",
-    "target": "kuma",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "ivankov",
-    "target": "koala",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "kuma",
-    "target": "koala",
-    "type": "crew",
-    "label": "革命军同伴",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "saturn",
-    "target": "mars",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "saturn",
-    "target": "warcury",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "saturn",
-    "target": "nusjuro",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "saturn",
-    "target": "jupiter",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "mars",
-    "target": "warcury",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "mars",
-    "target": "nusjuro",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "mars",
-    "target": "jupiter",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "warcury",
-    "target": "nusjuro",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "warcury",
-    "target": "jupiter",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "nusjuro",
-    "target": "jupiter",
-    "type": "ally",
-    "label": "世界政府最高权力体系",
-    "sinceArc": "egghead"
-  },
-  {
-    "source": "lucci",
-    "target": "kaku",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "lucci",
-    "target": "kalifa",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "lucci",
-    "target": "blueno",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "lucci",
-    "target": "jabra",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "kaku",
-    "target": "kalifa",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "kaku",
-    "target": "blueno",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "kaku",
-    "target": "jabra",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "kaku",
-    "target": "spandam",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "kalifa",
-    "target": "blueno",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "kalifa",
-    "target": "jabra",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "kalifa",
-    "target": "spandam",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "blueno",
-    "target": "jabra",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "blueno",
-    "target": "spandam",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "jabra",
-    "target": "spandam",
-    "type": "ally",
-    "label": "CP机关相关成员",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "vivi",
-    "target": "cobra",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "vivi",
-    "target": "pell",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "vivi",
-    "target": "igaram",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "vivi",
-    "target": "kohza",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "cobra",
-    "target": "pell",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "cobra",
-    "target": "igaram",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "cobra",
-    "target": "kohza",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "pell",
-    "target": "igaram",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "pell",
-    "target": "kohza",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "igaram",
-    "target": "kohza",
-    "type": "ally",
-    "label": "阿拉巴斯坦王国阵营",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "crocodile",
-    "target": "mr-1-daz-bones",
-    "type": "ally",
-    "label": "巴洛克工作社相关成员",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "crocodile",
-    "target": "mr-2-bon-clay",
-    "type": "ally",
-    "label": "巴洛克工作社相关成员",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "crocodile",
-    "target": "mr-3-galdino",
-    "type": "ally",
-    "label": "巴洛克工作社相关成员",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "mr-1-daz-bones",
-    "target": "mr-2-bon-clay",
-    "type": "ally",
-    "label": "巴洛克工作社相关成员",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "mr-1-daz-bones",
-    "target": "mr-3-galdino",
-    "type": "ally",
-    "label": "巴洛克工作社相关成员",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "mr-2-bon-clay",
-    "target": "mr-3-galdino",
-    "type": "ally",
-    "label": "巴洛克工作社相关成员",
-    "sinceArc": "alabasta"
-  },
-  {
-    "source": "doflamingo",
-    "target": "vergo",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "doflamingo",
-    "target": "monet",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "doflamingo",
-    "target": "sugar",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "doflamingo",
-    "target": "senor-pink",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "doflamingo",
-    "target": "trebol",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "doflamingo",
-    "target": "pica",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "doflamingo",
-    "target": "diamante",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "doflamingo",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "vergo",
-    "target": "monet",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "vergo",
-    "target": "sugar",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "vergo",
-    "target": "senor-pink",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "vergo",
-    "target": "trebol",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "vergo",
-    "target": "pica",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "vergo",
-    "target": "diamante",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "vergo",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "monet",
-    "target": "sugar",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "monet",
-    "target": "senor-pink",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "monet",
-    "target": "trebol",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "monet",
-    "target": "pica",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "monet",
-    "target": "diamante",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "monet",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "sugar",
-    "target": "senor-pink",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "sugar",
-    "target": "trebol",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "sugar",
-    "target": "pica",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "sugar",
-    "target": "diamante",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "sugar",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "senor-pink",
-    "target": "trebol",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "senor-pink",
-    "target": "pica",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "senor-pink",
-    "target": "diamante",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "senor-pink",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "trebol",
-    "target": "pica",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "trebol",
-    "target": "diamante",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "trebol",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "pica",
-    "target": "diamante",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "pica",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "diamante",
-    "target": "corazon",
-    "type": "ally",
-    "label": "唐吉诃德家族相关成员",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "riku",
-    "target": "viola",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "riku",
-    "target": "rebecca",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "riku",
-    "target": "kyros",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "riku",
-    "target": "leo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "riku",
-    "target": "cavendish",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "riku",
-    "target": "bartolomeo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "riku",
-    "target": "sai",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "viola",
-    "target": "rebecca",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "viola",
-    "target": "kyros",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "viola",
-    "target": "leo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "viola",
-    "target": "cavendish",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "viola",
-    "target": "bartolomeo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "viola",
-    "target": "sai",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "rebecca",
-    "target": "kyros",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "rebecca",
-    "target": "leo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "rebecca",
-    "target": "cavendish",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "rebecca",
-    "target": "bartolomeo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "rebecca",
-    "target": "sai",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "kyros",
-    "target": "leo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "kyros",
-    "target": "cavendish",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "kyros",
-    "target": "bartolomeo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "kyros",
-    "target": "sai",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "leo",
-    "target": "cavendish",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "leo",
-    "target": "bartolomeo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "leo",
-    "target": "sai",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "cavendish",
-    "target": "bartolomeo",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "cavendish",
-    "target": "sai",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "bartolomeo",
-    "target": "sai",
-    "type": "ally",
-    "label": "德雷斯罗萨解放同盟",
-    "sinceArc": "dressrosa"
-  },
-  {
-    "source": "bigmom",
-    "target": "perospero",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "bigmom",
-    "target": "cracker",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "bigmom",
-    "target": "smoothie",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "bigmom",
-    "target": "oven",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "bigmom",
-    "target": "daifuku",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "katakuri",
-    "target": "perospero",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "katakuri",
-    "target": "cracker",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "katakuri",
-    "target": "smoothie",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "katakuri",
-    "target": "oven",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "katakuri",
-    "target": "daifuku",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "katakuri",
-    "target": "pudding",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "perospero",
-    "target": "cracker",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "perospero",
-    "target": "smoothie",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "perospero",
-    "target": "oven",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "perospero",
-    "target": "daifuku",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "perospero",
-    "target": "pudding",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "cracker",
-    "target": "smoothie",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "cracker",
-    "target": "oven",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "cracker",
-    "target": "daifuku",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "cracker",
-    "target": "pudding",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "smoothie",
-    "target": "oven",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "smoothie",
-    "target": "daifuku",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "smoothie",
-    "target": "pudding",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "oven",
-    "target": "daifuku",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "oven",
-    "target": "pudding",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "daifuku",
-    "target": "pudding",
-    "type": "family",
-    "label": "夏洛特家族成员",
-    "sinceArc": "whole-cake"
-  },
-  {
-    "source": "kaido",
-    "target": "king",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kaido",
-    "target": "queen",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kaido",
-    "target": "jack",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kaido",
-    "target": "x-drake",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kaido",
-    "target": "apoo",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kaido",
-    "target": "hawkins",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "king",
-    "target": "queen",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "king",
-    "target": "jack",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "king",
-    "target": "x-drake",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "king",
-    "target": "apoo",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "king",
-    "target": "hawkins",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "king",
-    "target": "orochi",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "queen",
-    "target": "jack",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "queen",
-    "target": "x-drake",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "queen",
-    "target": "apoo",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "queen",
-    "target": "hawkins",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "queen",
-    "target": "orochi",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "jack",
-    "target": "x-drake",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "jack",
-    "target": "apoo",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "jack",
-    "target": "hawkins",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "jack",
-    "target": "orochi",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "x-drake",
-    "target": "apoo",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "x-drake",
-    "target": "hawkins",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "x-drake",
-    "target": "orochi",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "apoo",
-    "target": "hawkins",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "apoo",
-    "target": "orochi",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hawkins",
-    "target": "orochi",
-    "type": "ally",
-    "label": "百兽海贼团及和之国盟友",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "hiyori",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "toki",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "kanjuro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "raizo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "inuarashi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "oden",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "hiyori",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "toki",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "kanjuro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "raizo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "inuarashi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "momonosuke",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "toki",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "kanjuro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "raizo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "inuarashi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "hiyori",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "kanjuro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "raizo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "inuarashi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "toki",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "kanjuro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "raizo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "inuarashi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kinemon",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kanjuro",
-    "target": "raizo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kanjuro",
-    "target": "inuarashi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kanjuro",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kanjuro",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kanjuro",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kanjuro",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kanjuro",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "raizo",
-    "target": "inuarashi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "raizo",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "raizo",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "raizo",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "raizo",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "raizo",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "inuarashi",
-    "target": "nekomamushi",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "inuarashi",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "inuarashi",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "inuarashi",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "inuarashi",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "nekomamushi",
-    "target": "ashura-doji",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "nekomamushi",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "nekomamushi",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "nekomamushi",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "ashura-doji",
-    "target": "denjiro",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "ashura-doji",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "ashura-doji",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "denjiro",
-    "target": "kawamatsu",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "denjiro",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "kawamatsu",
-    "target": "izo",
-    "type": "ally",
-    "label": "光月家与赤鞘阵营",
-    "sinceArc": "wano"
-  },
-  {
-    "source": "blackbeard",
-    "target": "aokiji",
-    "type": "crew",
-    "label": "黑胡子海贼团相关成员",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "shiryu",
-    "target": "aokiji",
-    "type": "crew",
-    "label": "黑胡子海贼团相关成员",
-    "sinceArc": "marineford"
-  },
-  {
-    "source": "arlong",
-    "target": "hatchan",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "arlong",
-    "target": "hody-jones",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "arlong",
-    "target": "fisher-tiger",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "arlong",
-    "target": "jinbe",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "hatchan",
-    "target": "hody-jones",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "hatchan",
-    "target": "fisher-tiger",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "hatchan",
-    "target": "jinbe",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "hody-jones",
-    "target": "fisher-tiger",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "hody-jones",
-    "target": "jinbe",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "fisher-tiger",
-    "target": "jinbe",
-    "type": "ally",
-    "label": "鱼人族与太阳海贼团相关人物",
-    "sinceArc": "fishman-island"
-  },
-  {
-    "source": "moria",
-    "target": "perona",
-    "type": "ally",
-    "label": "恐怖三桅帆船相关成员",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "moria",
-    "target": "hogback",
-    "type": "ally",
-    "label": "恐怖三桅帆船相关成员",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "perona",
-    "target": "hogback",
-    "type": "ally",
-    "label": "恐怖三桅帆船相关成员",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "enel",
-    "target": "wyper",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "enel",
-    "target": "gan-fall",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "enel",
-    "target": "noland",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "enel",
-    "target": "kalgara",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "wyper",
-    "target": "gan-fall",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "wyper",
-    "target": "noland",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "wyper",
-    "target": "kalgara",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "gan-fall",
-    "target": "noland",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
-  },
-  {
-    "source": "gan-fall",
-    "target": "kalgara",
-    "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
+    "label": "泰格与太阳海贼团帮助年幼的克尔拉回乡",
+    "sinceArc": "fishman-island",
+    "chapter": 623
   },
   {
     "source": "noland",
     "target": "kalgara",
     "type": "ally",
-    "label": "空岛篇核心关联人物",
-    "sinceArc": "skypiea"
+    "label": "卡尔葛拉许诺以黄金钟声迎接诺兰度再次来到加亚",
+    "sinceArc": "skypiea",
+    "chapter": 291
   },
   {
-    "source": "law",
-    "target": "kid",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "enel",
+    "target": "wyper",
+    "type": "enemy",
+    "label": "瓦帕用海楼石和排击贝迎战艾尼路",
+    "sinceArc": "skypiea",
+    "chapter": 275
   },
   {
-    "source": "law",
-    "target": "killer",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "enel",
+    "target": "gan-fall",
+    "type": "enemy",
+    "label": "前任的神与夺走其位置的艾尼路在神之社交手",
+    "sinceArc": "skypiea",
+    "chapter": 274
   },
   {
-    "source": "law",
-    "target": "bonney",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "luffy",
+    "target": "enel",
+    "type": "enemy",
+    "label": "路飞以橡胶身体抵御雷电，开始与艾尼路的对决",
+    "sinceArc": "skypiea",
+    "chapter": 279
   },
   {
-    "source": "law",
-    "target": "bege",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "luffy",
+    "target": "wyper",
+    "type": "ally",
+    "label": "瓦帕得知路飞敲钟的目的，协力放倒通往黄金钟的巨大藤蔓",
+    "sinceArc": "skypiea",
+    "chapter": 296
   },
   {
-    "source": "law",
-    "target": "x-drake",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "gan-fall",
+    "target": "wyper",
+    "type": "ally",
+    "label": "大战结束后，空岛与山迪亚人迎来和解",
+    "sinceArc": "skypiea",
+    "chapter": 300
   },
   {
-    "source": "law",
-    "target": "apoo",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "wyper",
+    "target": "kalgara",
+    "type": "family",
+    "label": "瓦帕继承先祖卡尔葛拉要让钟声传到青海的心愿",
+    "sinceArc": "skypiea",
+    "chapter": 292,
+    "basis": "profiles"
   },
   {
-    "source": "law",
-    "target": "hawkins",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "fisher-tiger",
+    "target": "hancock",
+    "type": "ally",
+    "label": "泰格解放玛丽乔亚的奴隶，汉库克姐妹由此逃脱",
+    "sinceArc": "marineford",
+    "chapter": 521
   },
   {
-    "source": "kid",
-    "target": "killer",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "jinbe",
+    "target": "luffy",
+    "type": "ally",
+    "label": "甚平护送路飞冲入马林梵多，协助营救艾斯",
+    "sinceArc": "marineford",
+    "chapter": 557
   },
   {
-    "source": "kid",
-    "target": "bonney",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "jinbe",
+    "target": "law",
+    "type": "ally",
+    "label": "罗的潜水艇接应受伤的甚平和路飞",
+    "sinceArc": "marineford",
+    "chapter": 578
   },
   {
-    "source": "kid",
-    "target": "bege",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "shanks",
+    "target": "koby",
+    "type": "ally",
+    "label": "香克斯挡下攻击克比的拳头，并要求停战",
+    "sinceArc": "marineford",
+    "chapter": 580
   },
   {
-    "source": "kid",
-    "target": "x-drake",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "garp",
+    "target": "helmeppo",
+    "type": "mentor",
+    "label": "贝鲁梅伯与克比回忆卡普的训练，在蜂巢岛参与救援",
+    "sinceArc": "egghead",
+    "chapter": 1088
   },
   {
-    "source": "kid",
-    "target": "apoo",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "koby",
+    "target": "helmeppo",
+    "type": "ally",
+    "label": "蜂巢岛撤离时贝鲁梅伯保护克比完成一击",
+    "sinceArc": "egghead",
+    "chapter": 1088
   },
   {
-    "source": "kid",
-    "target": "hawkins",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "garp",
+    "target": "aokiji",
+    "type": "mentor",
+    "label": "两人的训练回忆揭示库赞曾跟随卡普练拳",
+    "sinceArc": "egghead",
+    "chapter": 1088
   },
   {
-    "source": "killer",
-    "target": "bonney",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "garp",
+    "target": "aokiji",
+    "type": "enemy",
+    "label": "昔日师徒在蜂巢岛正面交手",
+    "sinceArc": "egghead",
+    "chapter": 1087
   },
   {
-    "source": "killer",
-    "target": "bege",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "killer",
-    "target": "x-drake",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "killer",
-    "target": "apoo",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "killer",
-    "target": "hawkins",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "kuma",
+    "target": "kizaru",
+    "type": "ally",
+    "label": "回忆中黄猿与熊、波妮等人在蛋头岛共度时光",
+    "sinceArc": "egghead",
+    "chapter": 1100
   },
   {
     "source": "bonney",
-    "target": "bege",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "target": "kizaru",
+    "type": "ally",
+    "label": "黄猿曾与波妮和她的父亲一起度过在蛋头岛的日子",
+    "sinceArc": "egghead",
+    "chapter": 1100
   },
   {
     "source": "bonney",
-    "target": "x-drake",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "target": "saturn",
+    "type": "enemy",
+    "label": "波妮得知萨坦对母亲和自己所做的事",
+    "sinceArc": "egghead",
+    "chapter": 1103
   },
   {
     "source": "bonney",
-    "target": "apoo",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "target": "luffy",
+    "type": "ally",
+    "label": "路飞迎战海军时，波妮亲眼看见他展现尼卡形态",
+    "sinceArc": "egghead",
+    "chapter": 1106
   },
   {
-    "source": "bonney",
-    "target": "hawkins",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "luffy",
+    "target": "saturn",
+    "type": "enemy",
+    "label": "路飞在蛋头岛正面阻拦萨坦",
+    "sinceArc": "egghead",
+    "chapter": 1109
   },
   {
-    "source": "bege",
-    "target": "x-drake",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "luffy",
+    "target": "kizaru",
+    "type": "enemy",
+    "label": "路飞在蛋头岛迎战前来的海军大将",
+    "sinceArc": "egghead",
+    "chapter": 1092
   },
   {
-    "source": "bege",
-    "target": "apoo",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "luffy",
+    "target": "don-krieg",
+    "type": "enemy",
+    "label": "路飞为保护海上餐厅迎战克利克舰队",
+    "sinceArc": "romance-dawn",
+    "chapter": 66
   },
   {
-    "source": "bege",
-    "target": "hawkins",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "x-drake",
-    "target": "apoo",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "x-drake",
-    "target": "hawkins",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
-  },
-  {
-    "source": "apoo",
-    "target": "hawkins",
-    "type": "rival",
-    "label": "最恶世代同期竞争者",
-    "sinceArc": "sabaody"
+    "source": "luffy",
+    "target": "kuro",
+    "type": "enemy",
+    "label": "路飞在西罗布村击败企图夺取可雅财产的克洛",
+    "sinceArc": "romance-dawn",
+    "chapter": 40
   },
   {
     "source": "luffy",
     "target": "alvida",
     "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
+    "label": "路飞在海上击败亚尔丽塔，克比脱离她的船",
+    "sinceArc": "romance-dawn",
+    "chapter": 2
   },
   {
     "source": "luffy",
+    "target": "arlong",
+    "type": "enemy",
+    "label": "路飞摧毁阿龙的测绘室与阿龙公园",
+    "sinceArc": "romance-dawn",
+    "chapter": 93
+  },
+  {
+    "source": "zoro",
+    "target": "hatchan",
+    "type": "enemy",
+    "label": "索隆在阿龙公园与使用六刀流的小八交锋",
+    "sinceArc": "romance-dawn",
+    "chapter": 85
+  },
+  {
+    "source": "usopp",
+    "target": "leo",
+    "type": "ally",
+    "label": "乌索普与咚塔塔族着手破坏玩具工厂",
+    "sinceArc": "dressrosa",
+    "chapter": 732
+  },
+  {
+    "source": "usopp",
+    "target": "sugar",
+    "type": "enemy",
+    "label": "乌索普隔着城墙狙击砂糖，保护前进中的同伴",
+    "sinceArc": "dressrosa",
+    "chapter": 758
+  },
+  {
+    "source": "franky",
+    "target": "senor-pink",
+    "type": "enemy",
+    "label": "两人在 SMILE 工厂前一对一交锋",
+    "sinceArc": "dressrosa",
+    "chapter": 775
+  },
+  {
+    "source": "kyros",
+    "target": "diamante",
+    "type": "enemy",
+    "label": "居鲁士在向日葵花田迎战杀害妻子的迪亚曼蒂",
+    "sinceArc": "dressrosa",
+    "chapter": 777
+  },
+  {
+    "source": "kyros",
+    "target": "rebecca",
+    "type": "family",
+    "label": "士兵的回忆揭示他是蕾贝卡的父亲",
+    "sinceArc": "dressrosa",
+    "chapter": 742
+  },
+  {
+    "source": "viola",
+    "target": "rebecca",
+    "type": "family",
+    "label": "维奥拉和蕾贝卡同属力库王家，是姨母与外甥女",
+    "sinceArc": "dressrosa",
+    "chapter": 728
+  },
+  {
+    "source": "zoro",
+    "target": "fujitora",
+    "type": "ally",
+    "label": "藤虎与索隆等人分别合力阻挡收紧的鸟笼",
+    "sinceArc": "dressrosa",
+    "chapter": 788
+  },
+  {
+    "source": "zoro",
+    "target": "pica",
+    "type": "enemy",
+    "label": "索隆拦截直逼旧王高地的琵卡",
+    "sinceArc": "dressrosa",
+    "chapter": 778
+  },
+  {
+    "source": "riku",
+    "target": "fujitora",
+    "type": "ally",
+    "label": "藤虎以海军大将身份向力库王和国民致歉",
+    "sinceArc": "dressrosa",
+    "chapter": 793
+  },
+  {
+    "source": "robin",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "巴托俱乐部护送草帽一行前往佐乌",
+    "sinceArc": "zou",
+    "chapter": 803
+  },
+  {
+    "source": "luffy",
+    "target": "bege",
+    "type": "ally",
+    "label": "路飞与贝基在托特兰商议共同破坏婚礼的计划",
+    "sinceArc": "whole-cake",
+    "chapter": 858
+  },
+  {
+    "source": "luffy",
+    "target": "cracker",
+    "type": "enemy",
+    "label": "诱惑森林中路飞迎战克力架的饼干士兵",
+    "sinceArc": "whole-cake",
+    "chapter": 838
+  },
+  {
+    "source": "nami",
+    "target": "cracker",
+    "type": "enemy",
+    "label": "娜美用雨水软化饼干，为路飞创造取胜机会",
+    "sinceArc": "whole-cake",
+    "chapter": 842
+  },
+  {
+    "source": "pedro",
+    "target": "perospero",
+    "type": "enemy",
+    "label": "佩德洛为帮助千阳号脱困，紧抱佩罗斯佩罗引爆炸药",
+    "sinceArc": "whole-cake",
+    "chapter": 878
+  },
+  {
+    "source": "carrot",
+    "target": "daifuku",
+    "type": "enemy",
+    "label": "加洛特以月狮形态扰乱大福的舰队",
+    "sinceArc": "whole-cake",
+    "chapter": 888
+  },
+  {
+    "source": "toki",
+    "target": "momonosuke",
+    "type": "family",
+    "label": "御田的航海回忆中，时与两个孩子在和之国下船",
+    "sinceArc": "wano",
+    "chapter": 967
+  },
+  {
+    "source": "toki",
+    "target": "hiyori",
+    "type": "family",
+    "label": "日和是时与御田航海期间出生的女儿",
+    "sinceArc": "wano",
+    "chapter": 967
+  },
+  {
+    "source": "zoro",
+    "target": "hiyori",
+    "type": "ally",
+    "label": "索隆保护逃离罗刹镇的日和",
+    "sinceArc": "wano",
+    "chapter": 943
+  },
+  {
+    "source": "kawamatsu",
+    "target": "hiyori",
+    "type": "ally",
+    "label": "日和与河松重逢，提起儿时被他保护的往事",
+    "sinceArc": "wano",
+    "chapter": 953
+  },
+  {
+    "source": "denjiro",
+    "target": "hiyori",
+    "type": "ally",
+    "label": "传次郎以狂死郎的身份暗中守护日和",
+    "sinceArc": "wano",
+    "chapter": 973
+  },
+  {
+    "source": "kanjuro",
+    "target": "kinemon",
+    "type": "enemy",
+    "label": "堪十郎在前往鬼岛前向锦卫门暴露自己的立场",
+    "sinceArc": "wano",
+    "chapter": 974
+  },
+  {
+    "source": "zoro",
+    "target": "killer",
+    "type": "enemy",
+    "label": "索隆认出镰藏与基拉为同一人",
+    "sinceArc": "wano",
+    "chapter": 945
+  },
+  {
+    "source": "killer",
+    "target": "hawkins",
+    "type": "enemy",
+    "label": "基拉击败以基德性命作人质的霍金斯",
+    "sinceArc": "wano",
+    "chapter": 1029
+  },
+  {
+    "source": "sanji",
+    "target": "queen",
+    "type": "enemy",
+    "label": "山治在鬼岛迎战奎因，保护岛上的女性",
+    "sinceArc": "wano",
+    "chapter": 1034
+  },
+  {
+    "source": "zoro",
+    "target": "king",
+    "type": "enemy",
+    "label": "索隆判断烬的弱点并战胜百兽的大看板",
+    "sinceArc": "wano",
+    "chapter": 1035
+  },
+  {
+    "source": "marco",
+    "target": "bigmom",
+    "type": "enemy",
+    "label": "马尔科在鬼岛外阻拦大妈，双方发生冲突",
+    "sinceArc": "wano",
+    "chapter": 995
+  },
+  {
+    "source": "marco",
+    "target": "zoro",
+    "type": "ally",
+    "label": "马尔科挡下烬的攻击，为索隆重返战场赢得机会",
+    "sinceArc": "wano",
+    "chapter": 1022
+  },
+  {
+    "source": "marco",
+    "target": "sanji",
+    "type": "ally",
+    "label": "马尔科掩护山治和索隆迎击两位大看板",
+    "sinceArc": "wano",
+    "chapter": 1022
+  },
+  {
+    "source": "inuarashi",
+    "target": "jack",
+    "type": "enemy",
+    "label": "犬岚在鬼岛的满月下与入侵佐乌的杰克再度交锋",
+    "sinceArc": "wano",
+    "chapter": 1026
+  },
+  {
+    "source": "nekomamushi",
+    "target": "perospero",
+    "type": "enemy",
+    "label": "猫蝮蛇在鬼岛为佩德洛向佩罗斯佩罗讨还血债",
+    "sinceArc": "wano",
+    "chapter": 1026
+  },
+  {
+    "source": "brook",
+    "target": "bigmom",
+    "type": "enemy",
+    "label": "布鲁克在宝物间直面大妈，设法带走历史正文拓本",
+    "sinceArc": "whole-cake",
+    "chapter": 849
+  },
+  {
+    "source": "zoro",
+    "target": "kuma",
+    "type": "enemy",
+    "label": "索隆为保护船长和同伴，承担路飞身体的痛苦",
+    "sinceArc": "thriller-bark",
+    "chapter": 484
+  },
+  {
+    "source": "rayleigh",
+    "target": "luffy",
+    "type": "ally",
+    "label": "雷利挺身拦住黄猿，保护草帽一伙",
+    "sinceArc": "sabaody",
+    "chapter": 512
+  },
+  {
+    "source": "rayleigh",
+    "target": "kizaru",
+    "type": "enemy",
+    "label": "雷利在香波地挡住黄猿的光剑",
+    "sinceArc": "sabaody",
+    "chapter": 512
+  },
+  {
+    "source": "sanji",
+    "target": "don-krieg",
+    "type": "enemy",
+    "label": "山治拒绝让海贼舰队夺走巴拉蒂",
+    "sinceArc": "romance-dawn",
+    "chapter": 64
+  },
+  {
+    "source": "usopp",
     "target": "kuro",
     "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
+    "label": "乌索普决定保护可雅和村庄，阻止克洛的阴谋",
+    "sinceArc": "romance-dawn",
+    "chapter": 35
   },
   {
-    "source": "luffy",
-    "target": "don-krieg",
-    "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "luffy",
-    "target": "arlong",
-    "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "alvida",
+    "source": "kaya",
     "target": "kuro",
     "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
+    "label": "可雅发现管家的真实身份，面对克洛的背叛",
+    "sinceArc": "romance-dawn",
+    "chapter": 36
   },
   {
-    "source": "alvida",
-    "target": "don-krieg",
-    "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "alvida",
-    "target": "arlong",
-    "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "kuro",
-    "target": "don-krieg",
-    "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "kuro",
-    "target": "arlong",
-    "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "don-krieg",
-    "target": "arlong",
-    "type": "enemy",
-    "label": "东海篇直接敌对",
-    "sinceArc": "romance-dawn"
-  },
-  {
-    "source": "luffy",
+    "source": "hatchan",
     "target": "camie",
     "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "label": "同伴为营救被拍卖的凯米赶到会场",
+    "sinceArc": "sabaody",
+    "chapter": 501
   },
   {
     "source": "luffy",
     "target": "hatchan",
     "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "label": "小八中枪后，路飞为他打倒天龙人",
+    "sinceArc": "sabaody",
+    "chapter": 502
+  },
+  {
+    "source": "sanji",
+    "target": "duval",
+    "type": "ally",
+    "label": "两人解开通缉画像引起的误会，迪巴鲁开始协助草帽一伙",
+    "sinceArc": "sabaody",
+    "chapter": 495
   },
   {
     "source": "luffy",
-    "target": "duval",
-    "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "target": "hody-jones",
+    "type": "enemy",
+    "label": "路飞在诺亚方舟上迎战霍迪",
+    "sinceArc": "fishman-island",
+    "chapter": 640
   },
   {
-    "source": "camie",
-    "target": "hatchan",
-    "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "source": "neptune",
+    "target": "hody-jones",
+    "type": "enemy",
+    "label": "霍迪企图夺取龙宫政权，危及尼普顿一家",
+    "sinceArc": "fishman-island",
+    "chapter": 617
   },
   {
-    "source": "camie",
-    "target": "duval",
-    "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "source": "hiriluk",
+    "target": "wapol",
+    "type": "enemy",
+    "label": "希鲁鲁克明知受骗仍前往城堡面对瓦波尔",
+    "sinceArc": "alabasta",
+    "chapter": 145
   },
   {
-    "source": "camie",
-    "target": "rayleigh",
-    "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "source": "luffy",
+    "target": "wapol",
+    "type": "enemy",
+    "label": "路飞阻止瓦波尔夺回城堡",
+    "sinceArc": "alabasta",
+    "chapter": 152
   },
   {
-    "source": "hatchan",
-    "target": "duval",
-    "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "source": "hiriluk",
+    "target": "chopper",
+    "type": "mentor",
+    "label": "希鲁鲁克将以医术拯救人心的梦想留给乔巴",
+    "sinceArc": "alabasta",
+    "chapter": 148
   },
   {
-    "source": "hatchan",
-    "target": "rayleigh",
-    "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "source": "tom",
+    "target": "franky",
+    "type": "mentor",
+    "label": "汤姆传授弗兰奇造船技术，也教他怎样看待自己的船",
+    "sinceArc": "enies-lobby",
+    "chapter": 355
   },
   {
-    "source": "duval",
-    "target": "rayleigh",
-    "type": "ally",
-    "label": "香波地群岛协同行动",
-    "sinceArc": "sabaody"
+    "source": "tom",
+    "target": "iceburg",
+    "type": "mentor",
+    "label": "冰山与弗兰奇曾共同在汤姆的工坊学习",
+    "sinceArc": "enies-lobby",
+    "chapter": 355
   },
   {
-    "source": "franky",
+    "source": "spandam",
     "target": "tom",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
+    "type": "enemy",
+    "label": "斯潘达姆陷害汤姆，使他被司法船带走",
+    "sinceArc": "enies-lobby",
+    "chapter": 357
   },
   {
     "source": "franky",
-    "target": "iceburg",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
+    "target": "spandam",
+    "type": "enemy",
+    "label": "弗兰奇冲击司法船，试图夺回被带走的汤姆",
+    "sinceArc": "enies-lobby",
+    "chapter": 357
   },
   {
-    "source": "franky",
-    "target": "paulie",
+    "source": "kokoro",
+    "target": "luffy",
     "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
+    "label": "可可罗驾驶火箭人海列车载众人追往司法岛",
+    "sinceArc": "enies-lobby",
+    "chapter": 366
   },
   {
-    "source": "franky",
-    "target": "kokoro",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
+    "source": "sanji",
+    "target": "jabra",
+    "type": "enemy",
+    "label": "山治接下对决，击败使用狼形态的加布拉",
+    "sinceArc": "enies-lobby",
+    "chapter": 413
   },
   {
-    "source": "tom",
-    "target": "iceburg",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
+    "source": "zoro",
+    "target": "kaku",
+    "type": "enemy",
+    "label": "索隆与卡库在司法岛争夺手铐钥匙",
+    "sinceArc": "enies-lobby",
+    "chapter": 417
   },
   {
-    "source": "tom",
-    "target": "paulie",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "tom",
-    "target": "kokoro",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "iceburg",
-    "target": "paulie",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "iceburg",
-    "target": "kokoro",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
-  },
-  {
-    "source": "paulie",
-    "target": "kokoro",
-    "type": "ally",
-    "label": "水之都造船师关联",
-    "sinceArc": "enies-lobby"
+    "source": "nami",
+    "target": "kalifa",
+    "type": "enemy",
+    "label": "娜美利用天气棒应对泡沫，击败卡莉法",
+    "sinceArc": "enies-lobby",
+    "chapter": 411
   },
   {
     "source": "luffy",
-    "target": "smoker",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
+    "target": "blueno",
+    "type": "enemy",
+    "label": "路飞使用二档突破布鲁诺的防守",
+    "sinceArc": "enies-lobby",
+    "chapter": 388
   },
   {
-    "source": "luffy",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
+    "source": "usopp",
+    "target": "perona",
+    "type": "enemy",
+    "label": "乌索普破解消极幽灵的优势，迎战佩罗娜",
+    "sinceArc": "thriller-bark",
+    "chapter": 466
   },
   {
-    "source": "luffy",
-    "target": "caesar-clown",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
+    "source": "chopper",
+    "target": "hogback",
+    "type": "enemy",
+    "label": "乔巴质疑霍古巴克对生命与医术的态度",
+    "sinceArc": "thriller-bark",
+    "chapter": 468
   },
   {
-    "source": "luffy",
-    "target": "monet",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "luffy",
-    "target": "vergo",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "luffy",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "luffy",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "law",
-    "target": "smoker",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "law",
-    "target": "tashigi",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "law",
-    "target": "caesar-clown",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "law",
-    "target": "monet",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "law",
-    "target": "vergo",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "law",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "law",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "smoker",
-    "target": "caesar-clown",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "smoker",
-    "target": "monet",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "smoker",
-    "target": "vergo",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "smoker",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "smoker",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "tashigi",
-    "target": "caesar-clown",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "tashigi",
-    "target": "monet",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "tashigi",
-    "target": "vergo",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "tashigi",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "tashigi",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "caesar-clown",
-    "target": "monet",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "caesar-clown",
-    "target": "vergo",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "caesar-clown",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "caesar-clown",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "monet",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "monet",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "vergo",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "vergo",
-    "target": "momonosuke",
-    "type": "ally",
-    "label": "庞克哈萨德事件关联",
-    "sinceArc": "punk-hazard"
-  },
-  {
-    "source": "inuarashi",
-    "target": "carrot",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "inuarashi",
-    "target": "pedro",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "nekomamushi",
-    "target": "carrot",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "nekomamushi",
-    "target": "pedro",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "carrot",
-    "target": "pedro",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "carrot",
-    "target": "raizo",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "carrot",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "pedro",
-    "target": "raizo",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
-  },
-  {
-    "source": "pedro",
-    "target": "kinemon",
-    "type": "ally",
-    "label": "佐乌与毛皮族关联",
-    "sinceArc": "zou"
+    "source": "robin",
+    "target": "hogback",
+    "type": "enemy",
+    "label": "罗宾与乔巴共同应对霍古巴克操纵的僵尸",
+    "sinceArc": "thriller-bark",
+    "chapter": 468
   },
   {
     "source": "zoro",
     "target": "ryuma",
-    "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "type": "enemy",
+    "label": "索隆在恐怖三桅帆船与持有布鲁克影子的龙马交手",
+    "sinceArc": "thriller-bark",
+    "chapter": 467
+  },
+  {
+    "source": "brook",
+    "target": "ryuma",
+    "type": "enemy",
+    "label": "布鲁克试图从僵尸剑士手里取回自己的影子",
+    "sinceArc": "thriller-bark",
+    "chapter": 459
+  },
+  {
+    "source": "law",
+    "target": "vergo",
+    "type": "enemy",
+    "label": "罗在研究所与掌握自己心脏的维尔戈对峙",
+    "sinceArc": "punk-hazard",
+    "chapter": 672
+  },
+  {
+    "source": "smoker",
+    "target": "vergo",
+    "type": "enemy",
+    "label": "斯摩格为部下与维尔戈交锋，为罗制造机会",
+    "sinceArc": "punk-hazard",
+    "chapter": 690
   },
   {
     "source": "zoro",
-    "target": "moria",
+    "target": "monet",
+    "type": "enemy",
+    "label": "索隆在庞克哈萨德挡住莫奈",
+    "sinceArc": "punk-hazard",
+    "chapter": 687
+  },
+  {
+    "source": "tashigi",
+    "target": "monet",
+    "type": "enemy",
+    "label": "达斯琪与索隆一同保护研究所中的孩子",
+    "sinceArc": "punk-hazard",
+    "chapter": 687
+  },
+  {
+    "source": "luffy",
+    "target": "caesar-clown",
+    "type": "enemy",
+    "label": "路飞击败利用毒气和儿童实验的凯撒",
+    "sinceArc": "punk-hazard",
+    "chapter": 692
+  },
+  {
+    "source": "law",
+    "target": "smoker",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "两人在庞克哈萨德的行动暂时交汇",
+    "sinceArc": "punk-hazard",
+    "chapter": 698
+  },
+  {
+    "source": "aokiji",
+    "target": "smoker",
+    "type": "ally",
+    "label": "库赞在庞克哈萨德阻止多弗朗明哥继续攻击斯摩格",
+    "sinceArc": "punk-hazard",
+    "chapter": 699
+  },
+  {
+    "source": "aokiji",
+    "target": "doflamingo",
+    "type": "enemy",
+    "label": "库赞以冰阻止多弗朗明哥攻击海军",
+    "sinceArc": "punk-hazard",
+    "chapter": 699
+  },
+  {
+    "source": "jinbe",
+    "target": "shirahoshi",
+    "type": "ally",
+    "label": "甚平讲述鱼人岛的往事，与白星一同维护族人间的未来",
+    "sinceArc": "fishman-island",
+    "chapter": 626
   },
   {
     "source": "zoro",
-    "target": "perona",
-    "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "target": "nami",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "romance-dawn",
+    "chapter": 94,
+    "basis": "profiles"
   },
   {
     "source": "zoro",
-    "target": "hogback",
+    "target": "usopp",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "romance-dawn",
+    "chapter": 41,
+    "basis": "profiles"
+  },
+  {
+    "source": "zoro",
+    "target": "sanji",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "romance-dawn",
+    "chapter": 68,
+    "basis": "profiles"
+  },
+  {
+    "source": "zoro",
+    "target": "chopper",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "alabasta",
+    "chapter": 153,
+    "basis": "profiles"
+  },
+  {
+    "source": "zoro",
+    "target": "robin",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "skypiea",
+    "chapter": 218,
+    "basis": "profiles"
+  },
+  {
+    "source": "zoro",
+    "target": "franky",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "enies-lobby",
+    "chapter": 437,
+    "basis": "profiles"
+  },
+  {
+    "source": "zoro",
+    "target": "brook",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "thriller-bark",
+    "chapter": 489,
+    "basis": "profiles"
+  },
+  {
+    "source": "zoro",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "nami",
+    "target": "usopp",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "romance-dawn",
+    "chapter": 94,
+    "basis": "profiles"
+  },
+  {
+    "source": "nami",
+    "target": "sanji",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "romance-dawn",
+    "chapter": 94,
+    "basis": "profiles"
+  },
+  {
+    "source": "nami",
+    "target": "chopper",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "alabasta",
+    "chapter": 153,
+    "basis": "profiles"
+  },
+  {
+    "source": "nami",
+    "target": "robin",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "skypiea",
+    "chapter": 218,
+    "basis": "profiles"
+  },
+  {
+    "source": "nami",
+    "target": "franky",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "enies-lobby",
+    "chapter": 437,
+    "basis": "profiles"
+  },
+  {
+    "source": "nami",
+    "target": "brook",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "thriller-bark",
+    "chapter": 489,
+    "basis": "profiles"
+  },
+  {
+    "source": "nami",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "sanji",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "romance-dawn",
+    "chapter": 68,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "chopper",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "alabasta",
+    "chapter": 153,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "robin",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "skypiea",
+    "chapter": 218,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "franky",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "enies-lobby",
+    "chapter": 437,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "brook",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "thriller-bark",
+    "chapter": 489,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "sanji",
+    "target": "chopper",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "alabasta",
+    "chapter": 153,
+    "basis": "profiles"
+  },
+  {
+    "source": "sanji",
+    "target": "robin",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "skypiea",
+    "chapter": 218,
+    "basis": "profiles"
+  },
+  {
+    "source": "sanji",
+    "target": "franky",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "enies-lobby",
+    "chapter": 437,
+    "basis": "profiles"
+  },
+  {
+    "source": "sanji",
+    "target": "brook",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "thriller-bark",
+    "chapter": 489,
+    "basis": "profiles"
+  },
+  {
+    "source": "sanji",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "chopper",
+    "target": "robin",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "skypiea",
+    "chapter": 218,
+    "basis": "profiles"
+  },
+  {
+    "source": "chopper",
+    "target": "franky",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "enies-lobby",
+    "chapter": 437,
+    "basis": "profiles"
+  },
+  {
+    "source": "chopper",
+    "target": "brook",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "thriller-bark",
+    "chapter": 489,
+    "basis": "profiles"
+  },
+  {
+    "source": "chopper",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "robin",
+    "target": "franky",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "enies-lobby",
+    "chapter": 437,
+    "basis": "profiles"
+  },
+  {
+    "source": "robin",
+    "target": "brook",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "thriller-bark",
+    "chapter": 489,
+    "basis": "profiles"
+  },
+  {
+    "source": "robin",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "franky",
+    "target": "brook",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "thriller-bark",
+    "chapter": 489,
+    "basis": "profiles"
+  },
+  {
+    "source": "franky",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "brook",
+    "target": "jinbe",
+    "type": "crew",
+    "label": "二人作为草帽海贼团成员共同航行",
+    "sinceArc": "wano",
+    "chapter": 976,
+    "basis": "profiles"
+  },
+  {
+    "source": "rayleigh",
+    "target": "oden",
+    "type": "crew",
+    "label": "罗杰海贼团的共同航行",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "rayleigh",
+    "target": "shanks",
+    "type": "crew",
+    "label": "罗杰海贼团的共同航行",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "rayleigh",
+    "target": "buggy",
+    "type": "crew",
+    "label": "罗杰海贼团的共同航行",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "oden",
+    "target": "shanks",
+    "type": "crew",
+    "label": "罗杰海贼团的共同航行",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "oden",
+    "target": "buggy",
+    "type": "crew",
+    "label": "罗杰海贼团的共同航行",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "whitebeard",
+    "target": "izo",
+    "type": "crew",
+    "label": "御田出海时曾同属白胡子海贼团",
+    "sinceArc": "wano",
+    "chapter": 964,
+    "basis": "profiles"
+  },
+  {
+    "source": "marco",
+    "target": "jozu",
+    "type": "crew",
+    "label": "御田出海时曾同属白胡子海贼团",
+    "sinceArc": "wano",
+    "chapter": 964,
+    "basis": "profiles"
+  },
+  {
+    "source": "marco",
+    "target": "izo",
+    "type": "crew",
+    "label": "御田出海时曾同属白胡子海贼团",
+    "sinceArc": "wano",
+    "chapter": 964,
+    "basis": "profiles"
+  },
+  {
+    "source": "marco",
+    "target": "oden",
+    "type": "crew",
+    "label": "御田出海时曾同属白胡子海贼团",
+    "sinceArc": "wano",
+    "chapter": 964,
+    "basis": "profiles"
+  },
+  {
+    "source": "jozu",
+    "target": "izo",
+    "type": "crew",
+    "label": "御田出海时曾同属白胡子海贼团",
+    "sinceArc": "wano",
+    "chapter": 964,
+    "basis": "profiles"
+  },
+  {
+    "source": "jozu",
+    "target": "oden",
+    "type": "crew",
+    "label": "御田出海时曾同属白胡子海贼团",
+    "sinceArc": "wano",
+    "chapter": 964,
+    "basis": "profiles"
+  },
+  {
+    "source": "izo",
+    "target": "oden",
+    "type": "crew",
+    "label": "御田出海时曾同属白胡子海贼团",
+    "sinceArc": "wano",
+    "chapter": 964,
+    "basis": "profiles"
+  },
+  {
+    "source": "jozu",
+    "target": "ace",
+    "type": "crew",
+    "label": "作为白胡子海贼团的成员参加马林梵多战争",
+    "sinceArc": "marineford",
+    "chapter": 553
+  },
+  {
+    "source": "izo",
+    "target": "ace",
+    "type": "crew",
+    "label": "作为白胡子海贼团的成员参加马林梵多战争",
+    "sinceArc": "marineford",
+    "chapter": 553
+  },
+  {
+    "source": "beckman",
+    "target": "yasopp",
+    "type": "crew",
+    "label": "作为红发海贼团的船员一同停靠风车村",
+    "sinceArc": "romance-dawn",
+    "chapter": 1,
+    "basis": "profiles"
+  },
+  {
+    "source": "blackbeard",
+    "target": "aokiji",
+    "type": "crew",
+    "label": "在黑胡子海贼团中共事",
+    "sinceArc": "egghead",
+    "chapter": 1081,
+    "basis": "profiles"
+  },
+  {
+    "source": "shiryu",
+    "target": "aokiji",
+    "type": "crew",
+    "label": "在黑胡子海贼团中共事",
+    "sinceArc": "egghead",
+    "chapter": 1081,
+    "basis": "profiles"
+  },
+  {
+    "source": "doflamingo",
+    "target": "trebol",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "doflamingo",
+    "target": "diamante",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "doflamingo",
+    "target": "pica",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "doflamingo",
+    "target": "senor-pink",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "trebol",
+    "target": "diamante",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "trebol",
+    "target": "pica",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "trebol",
+    "target": "senor-pink",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "diamante",
+    "target": "pica",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "diamante",
+    "target": "senor-pink",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "pica",
+    "target": "senor-pink",
+    "type": "crew",
+    "label": "同属唐吉诃德海贼团的干部，在家族行动中担任不同岗位",
+    "sinceArc": "dressrosa",
+    "chapter": 767,
+    "basis": "profiles"
+  },
+  {
+    "source": "doflamingo",
+    "target": "sugar",
+    "type": "crew",
+    "label": "德雷斯罗萨时期同属唐吉诃德海贼团",
+    "sinceArc": "dressrosa",
+    "chapter": 755,
+    "basis": "profiles"
+  },
+  {
+    "source": "trebol",
+    "target": "sugar",
+    "type": "crew",
+    "label": "德雷斯罗萨时期同属唐吉诃德海贼团",
+    "sinceArc": "dressrosa",
+    "chapter": 755,
+    "basis": "profiles"
+  },
+  {
+    "source": "diamante",
+    "target": "sugar",
+    "type": "crew",
+    "label": "德雷斯罗萨时期同属唐吉诃德海贼团",
+    "sinceArc": "dressrosa",
+    "chapter": 755,
+    "basis": "profiles"
+  },
+  {
+    "source": "pica",
+    "target": "sugar",
+    "type": "crew",
+    "label": "德雷斯罗萨时期同属唐吉诃德海贼团",
+    "sinceArc": "dressrosa",
+    "chapter": 755,
+    "basis": "profiles"
+  },
+  {
+    "source": "doflamingo",
+    "target": "vergo",
+    "type": "crew",
+    "label": "庞克哈萨德事件前同为唐吉诃德海贼团干部",
+    "sinceArc": "dressrosa",
+    "chapter": 700,
+    "basis": "profiles"
+  },
+  {
+    "source": "doflamingo",
+    "target": "monet",
+    "type": "crew",
+    "label": "庞克哈萨德事件前同为唐吉诃德海贼团干部",
+    "sinceArc": "dressrosa",
+    "chapter": 700,
+    "basis": "profiles"
+  },
+  {
+    "source": "vergo",
+    "target": "monet",
+    "type": "crew",
+    "label": "庞克哈萨德事件前同为唐吉诃德海贼团干部",
+    "sinceArc": "dressrosa",
+    "chapter": 700,
+    "basis": "profiles"
+  },
+  {
+    "source": "king",
+    "target": "queen",
+    "type": "crew",
+    "label": "烬、奎因和杰克同列百兽海贼团大看板",
+    "sinceArc": "wano",
+    "chapter": 925,
+    "basis": "profiles"
+  },
+  {
+    "source": "king",
+    "target": "jack",
+    "type": "crew",
+    "label": "烬、奎因和杰克同列百兽海贼团大看板",
+    "sinceArc": "wano",
+    "chapter": 925,
+    "basis": "profiles"
+  },
+  {
+    "source": "queen",
+    "target": "jack",
+    "type": "crew",
+    "label": "烬、奎因和杰克同列百兽海贼团大看板",
+    "sinceArc": "wano",
+    "chapter": 925,
+    "basis": "profiles"
+  },
+  {
+    "source": "fisher-tiger",
+    "target": "arlong",
+    "type": "crew",
+    "label": "共同在太阳海贼团船上航行",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "fisher-tiger",
+    "target": "hatchan",
+    "type": "crew",
+    "label": "共同在太阳海贼团船上航行",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "jinbe",
+    "target": "arlong",
+    "type": "crew",
+    "label": "共同在太阳海贼团船上航行",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "jinbe",
+    "target": "hatchan",
+    "type": "crew",
+    "label": "共同在太阳海贼团船上航行",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "arlong",
+    "target": "hatchan",
+    "type": "crew",
+    "label": "共同在太阳海贼团船上航行",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "bigmom",
+    "target": "perospero",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "bigmom",
+    "target": "cracker",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "bigmom",
+    "target": "smoothie",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "bigmom",
+    "target": "oven",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "bigmom",
+    "target": "daifuku",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "katakuri",
+    "target": "perospero",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "katakuri",
+    "target": "cracker",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "katakuri",
+    "target": "smoothie",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "katakuri",
+    "target": "oven",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "katakuri",
+    "target": "daifuku",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "katakuri",
+    "target": "pudding",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "perospero",
+    "target": "cracker",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "perospero",
+    "target": "smoothie",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "perospero",
+    "target": "oven",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "perospero",
+    "target": "daifuku",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "perospero",
+    "target": "pudding",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "cracker",
+    "target": "smoothie",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "cracker",
+    "target": "oven",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "cracker",
+    "target": "daifuku",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "cracker",
+    "target": "pudding",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "smoothie",
+    "target": "oven",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "smoothie",
+    "target": "daifuku",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "smoothie",
+    "target": "pudding",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "oven",
+    "target": "daifuku",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "oven",
+    "target": "pudding",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "daifuku",
+    "target": "pudding",
+    "type": "family",
+    "label": "同属夏洛特家族，经共同的母亲玲玲相连",
+    "sinceArc": "whole-cake",
+    "chapter": 869,
+    "basis": "profiles"
+  },
+  {
+    "source": "kinemon",
+    "target": "denjiro",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kinemon",
+    "target": "raizo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kinemon",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kinemon",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kinemon",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kinemon",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kinemon",
+    "target": "izo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "denjiro",
+    "target": "raizo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "denjiro",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "denjiro",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "denjiro",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "denjiro",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "denjiro",
+    "target": "izo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "raizo",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "raizo",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "raizo",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "raizo",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "raizo",
+    "target": "izo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "inuarashi",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "inuarashi",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "inuarashi",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "inuarashi",
+    "target": "izo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "nekomamushi",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "nekomamushi",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "nekomamushi",
+    "target": "izo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "ashura-doji",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "ashura-doji",
+    "target": "izo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kawamatsu",
+    "target": "izo",
+    "type": "ally",
+    "label": "在鬼岛屋顶携手向凯多发起攻势",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "luffy",
+    "target": "zoro",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "luffy",
+    "target": "kid",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "luffy",
+    "target": "killer",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "zoro",
+    "target": "law",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "zoro",
+    "target": "kid",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "zoro",
+    "target": "killer",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "law",
+    "target": "kid",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "law",
+    "target": "killer",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "kid",
+    "target": "killer",
+    "type": "ally",
+    "label": "在鬼岛屋顶共同迎战凯多与夏洛特·玲玲",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "akainu",
+    "target": "aokiji",
+    "type": "ally",
+    "label": "在马林梵多并肩保护处刑台",
+    "sinceArc": "marineford",
+    "chapter": 564
+  },
+  {
+    "source": "aokiji",
+    "target": "kizaru",
+    "type": "ally",
+    "label": "在马林梵多并肩保护处刑台",
+    "sinceArc": "marineford",
+    "chapter": 564
+  },
+  {
+    "source": "ivankov",
+    "target": "kuma",
+    "type": "ally",
+    "label": "共同奠定革命军的起点",
+    "sinceArc": "egghead",
+    "chapter": 1097
+  },
+  {
+    "source": "cavendish",
+    "target": "bartolomeo",
+    "type": "ally",
+    "label": "作为船团船长共同饮酒，宣誓在需要时驰援路飞",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "cavendish",
+    "target": "sai",
+    "type": "ally",
+    "label": "作为船团船长共同饮酒，宣誓在需要时驰援路飞",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "cavendish",
+    "target": "leo",
+    "type": "ally",
+    "label": "作为船团船长共同饮酒，宣誓在需要时驰援路飞",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "bartolomeo",
+    "target": "sai",
+    "type": "ally",
+    "label": "作为船团船长共同饮酒，宣誓在需要时驰援路飞",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "bartolomeo",
+    "target": "leo",
+    "type": "ally",
+    "label": "作为船团船长共同饮酒，宣誓在需要时驰援路飞",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "sai",
+    "target": "leo",
+    "type": "ally",
+    "label": "作为船团船长共同饮酒，宣誓在需要时驰援路飞",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "saturn",
+    "target": "mars",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "saturn",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "saturn",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "saturn",
+    "target": "warcury",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "mars",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "mars",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "mars",
+    "target": "warcury",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "jupiter",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "jupiter",
+    "target": "warcury",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "nusjuro",
+    "target": "warcury",
+    "type": "ally",
+    "label": "共同应对发现虚空王座秘密的寇布拉与萨博",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "zoro",
+    "target": "vivi",
+    "type": "ally",
+    "label": "草帽伙伴与薇薇利用伪装分头进入王都，设法阻止内战",
+    "sinceArc": "alabasta",
+    "chapter": 181
+  },
+  {
+    "source": "nami",
+    "target": "vivi",
+    "type": "ally",
+    "label": "草帽伙伴与薇薇利用伪装分头进入王都，设法阻止内战",
+    "sinceArc": "alabasta",
+    "chapter": 181
+  },
+  {
+    "source": "usopp",
+    "target": "vivi",
+    "type": "ally",
+    "label": "草帽伙伴与薇薇利用伪装分头进入王都，设法阻止内战",
+    "sinceArc": "alabasta",
+    "chapter": 181
+  },
+  {
+    "source": "sanji",
+    "target": "vivi",
+    "type": "ally",
+    "label": "草帽伙伴与薇薇利用伪装分头进入王都，设法阻止内战",
+    "sinceArc": "alabasta",
+    "chapter": 181
+  },
+  {
+    "source": "chopper",
+    "target": "vivi",
+    "type": "ally",
+    "label": "草帽伙伴与薇薇利用伪装分头进入王都，设法阻止内战",
+    "sinceArc": "alabasta",
+    "chapter": 181
+  },
+  {
+    "source": "luffy",
+    "target": "robin",
+    "type": "ally",
+    "label": "在司法岛向世界政府宣战，站到罗宾一边",
+    "sinceArc": "enies-lobby",
+    "chapter": 398
+  },
+  {
+    "source": "zoro",
+    "target": "robin",
+    "type": "ally",
+    "label": "在司法岛向世界政府宣战，站到罗宾一边",
+    "sinceArc": "enies-lobby",
+    "chapter": 398
+  },
+  {
+    "source": "nami",
+    "target": "robin",
+    "type": "ally",
+    "label": "在司法岛向世界政府宣战，站到罗宾一边",
+    "sinceArc": "enies-lobby",
+    "chapter": 398
+  },
+  {
+    "source": "usopp",
+    "target": "robin",
+    "type": "ally",
+    "label": "在司法岛向世界政府宣战，站到罗宾一边",
+    "sinceArc": "enies-lobby",
+    "chapter": 398
+  },
+  {
+    "source": "sanji",
+    "target": "robin",
+    "type": "ally",
+    "label": "在司法岛向世界政府宣战，站到罗宾一边",
+    "sinceArc": "enies-lobby",
+    "chapter": 398
+  },
+  {
+    "source": "chopper",
+    "target": "robin",
+    "type": "ally",
+    "label": "在司法岛向世界政府宣战，站到罗宾一边",
+    "sinceArc": "enies-lobby",
+    "chapter": 398
+  },
+  {
+    "source": "zoro",
+    "target": "franky",
+    "type": "ally",
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
   },
   {
     "source": "zoro",
     "target": "brook",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
   },
   {
-    "source": "ryuma",
-    "target": "moria",
+    "source": "nami",
+    "target": "franky",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
   },
   {
-    "source": "ryuma",
-    "target": "perona",
-    "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "ryuma",
-    "target": "hogback",
-    "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
-  },
-  {
-    "source": "ryuma",
+    "source": "nami",
     "target": "brook",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
   },
   {
-    "source": "moria",
-    "target": "brook",
+    "source": "usopp",
+    "target": "franky",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
   },
   {
-    "source": "perona",
+    "source": "usopp",
     "target": "brook",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
   },
   {
-    "source": "hogback",
+    "source": "sanji",
+    "target": "franky",
+    "type": "ally",
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
+  },
+  {
+    "source": "sanji",
     "target": "brook",
     "type": "ally",
-    "label": "恐怖三桅帆船事件关联",
-    "sinceArc": "thriller-bark"
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
+  },
+  {
+    "source": "chopper",
+    "target": "franky",
+    "type": "ally",
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
+  },
+  {
+    "source": "chopper",
+    "target": "brook",
+    "type": "ally",
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
+  },
+  {
+    "source": "robin",
+    "target": "franky",
+    "type": "ally",
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
+  },
+  {
+    "source": "robin",
+    "target": "brook",
+    "type": "ally",
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
+  },
+  {
+    "source": "franky",
+    "target": "brook",
+    "type": "ally",
+    "label": "在恐怖三桅帆船并肩抵抗奥兹",
+    "sinceArc": "thriller-bark",
+    "chapter": 480
+  },
+  {
+    "source": "zoro",
+    "target": "kuina",
+    "type": "compatriot",
+    "label": "曾在东海霜月村同一座道场练剑",
+    "sinceArc": "romance-dawn",
+    "chapter": 5,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "kaya",
+    "type": "compatriot",
+    "label": "同出西罗布村",
+    "sinceArc": "romance-dawn",
+    "chapter": 25,
+    "basis": "profiles"
+  },
+  {
+    "source": "usopp",
+    "target": "yasopp",
+    "type": "compatriot",
+    "label": "同出西罗布村",
+    "sinceArc": "romance-dawn",
+    "chapter": 25,
+    "basis": "profiles"
+  },
+  {
+    "source": "kaya",
+    "target": "yasopp",
+    "type": "compatriot",
+    "label": "同出西罗布村",
+    "sinceArc": "romance-dawn",
+    "chapter": 25,
+    "basis": "profiles"
+  },
+  {
+    "source": "tom",
+    "target": "iceburg",
+    "type": "compatriot",
+    "label": "在水之都汤姆工作室共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 355,
+    "basis": "profiles"
+  },
+  {
+    "source": "tom",
+    "target": "franky",
+    "type": "compatriot",
+    "label": "在水之都汤姆工作室共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 355,
+    "basis": "profiles"
+  },
+  {
+    "source": "tom",
+    "target": "kokoro",
+    "type": "compatriot",
+    "label": "在水之都汤姆工作室共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 355,
+    "basis": "profiles"
+  },
+  {
+    "source": "iceburg",
+    "target": "franky",
+    "type": "compatriot",
+    "label": "在水之都汤姆工作室共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 355,
+    "basis": "profiles"
+  },
+  {
+    "source": "iceburg",
+    "target": "kokoro",
+    "type": "compatriot",
+    "label": "在水之都汤姆工作室共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 355,
+    "basis": "profiles"
+  },
+  {
+    "source": "franky",
+    "target": "kokoro",
+    "type": "compatriot",
+    "label": "在水之都汤姆工作室共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 355,
+    "basis": "profiles"
   },
   {
     "source": "luffy",
     "target": "ace",
-    "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "type": "compatriot",
+    "label": "童年同在哥雅王国生活",
+    "sinceArc": "fishman-island",
+    "chapter": 587,
+    "basis": "profiles"
   },
   {
     "source": "luffy",
-    "target": "tama",
+    "target": "sabo",
+    "type": "compatriot",
+    "label": "童年同在哥雅王国生活",
+    "sinceArc": "fishman-island",
+    "chapter": 587,
+    "basis": "profiles"
+  },
+  {
+    "source": "ace",
+    "target": "sabo",
+    "type": "compatriot",
+    "label": "童年同在哥雅王国生活",
+    "sinceArc": "fishman-island",
+    "chapter": 587,
+    "basis": "profiles"
+  },
+  {
+    "source": "jinbe",
+    "target": "arlong",
+    "type": "compatriot",
+    "label": "出身鱼人街",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "jinbe",
+    "target": "fisher-tiger",
+    "type": "compatriot",
+    "label": "出身鱼人街",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "jinbe",
+    "target": "hody-jones",
+    "type": "compatriot",
+    "label": "出身鱼人街",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "arlong",
+    "target": "fisher-tiger",
+    "type": "compatriot",
+    "label": "出身鱼人街",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "arlong",
+    "target": "hody-jones",
+    "type": "compatriot",
+    "label": "出身鱼人街",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "fisher-tiger",
+    "target": "hody-jones",
+    "type": "compatriot",
+    "label": "出身鱼人街",
+    "sinceArc": "fishman-island",
+    "chapter": 623,
+    "basis": "profiles"
+  },
+  {
+    "source": "lucci",
+    "target": "kaku",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "lucci",
+    "target": "kalifa",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "lucci",
+    "target": "blueno",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "lucci",
+    "target": "jabra",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "kaku",
+    "target": "kalifa",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "kaku",
+    "target": "blueno",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "kaku",
+    "target": "jabra",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "kalifa",
+    "target": "blueno",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "kalifa",
+    "target": "jabra",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "blueno",
+    "target": "jabra",
+    "type": "compatriot",
+    "label": "在 CP9 共事",
+    "sinceArc": "enies-lobby",
+    "chapter": 389,
+    "basis": "profiles"
+  },
+  {
+    "source": "imu",
+    "target": "saturn",
     "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "label": "五老星在虚空王座前向伊姆俯首",
+    "sinceArc": "wano",
+    "chapter": 908
+  },
+  {
+    "source": "imu",
+    "target": "mars",
+    "type": "ally",
+    "label": "五老星在虚空王座前向伊姆俯首",
+    "sinceArc": "wano",
+    "chapter": 908
+  },
+  {
+    "source": "imu",
+    "target": "jupiter",
+    "type": "ally",
+    "label": "五老星在虚空王座前向伊姆俯首",
+    "sinceArc": "wano",
+    "chapter": 908
+  },
+  {
+    "source": "imu",
+    "target": "nusjuro",
+    "type": "ally",
+    "label": "五老星在虚空王座前向伊姆俯首",
+    "sinceArc": "wano",
+    "chapter": 908
+  },
+  {
+    "source": "imu",
+    "target": "warcury",
+    "type": "ally",
+    "label": "五老星在虚空王座前向伊姆俯首",
+    "sinceArc": "wano",
+    "chapter": 908
+  },
+  {
+    "source": "oden",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "oden",
+    "target": "raizo",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "oden",
+    "target": "denjiro",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "oden",
+    "target": "ashura-doji",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "oden",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "oden",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "oden",
+    "target": "kawamatsu",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "oden",
+    "target": "kanjuro",
+    "type": "ally",
+    "label": "御田与九位家臣一同出发，讨伐凯多",
+    "sinceArc": "wano",
+    "chapter": 970
+  },
+  {
+    "source": "kaido",
+    "target": "kinemon",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "denjiro",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "raizo",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "ashura-doji",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "inuarashi",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "nekomamushi",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "kawamatsu",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "izo",
+    "type": "enemy",
+    "label": "光月家的讨伐队在鬼岛屋顶与凯多交战",
+    "sinceArc": "wano",
+    "chapter": 992
+  },
+  {
+    "source": "kaido",
+    "target": "zoro",
+    "type": "enemy",
+    "label": "在鬼岛屋顶迎战讨伐军的五位前锋",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "kaido",
+    "target": "law",
+    "type": "enemy",
+    "label": "在鬼岛屋顶迎战讨伐军的五位前锋",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "kaido",
+    "target": "kid",
+    "type": "enemy",
+    "label": "在鬼岛屋顶迎战讨伐军的五位前锋",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "kaido",
+    "target": "killer",
+    "type": "enemy",
+    "label": "在鬼岛屋顶迎战讨伐军的五位前锋",
+    "sinceArc": "wano",
+    "chapter": 1001
+  },
+  {
+    "source": "bigmom",
+    "target": "zoro",
+    "type": "enemy",
+    "label": "大妈对鬼岛屋顶的五位超新星发动攻击",
+    "sinceArc": "wano",
+    "chapter": 1002
+  },
+  {
+    "source": "bigmom",
+    "target": "law",
+    "type": "enemy",
+    "label": "大妈对鬼岛屋顶的五位超新星发动攻击",
+    "sinceArc": "wano",
+    "chapter": 1002
+  },
+  {
+    "source": "bigmom",
+    "target": "kid",
+    "type": "enemy",
+    "label": "大妈对鬼岛屋顶的五位超新星发动攻击",
+    "sinceArc": "wano",
+    "chapter": 1002
+  },
+  {
+    "source": "bigmom",
+    "target": "killer",
+    "type": "enemy",
+    "label": "大妈对鬼岛屋顶的五位超新星发动攻击",
+    "sinceArc": "wano",
+    "chapter": 1002
   },
   {
     "source": "luffy",
-    "target": "yamato",
+    "target": "cavendish",
     "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "label": "在德雷斯罗萨战后结成草帽大船团",
+    "sinceArc": "dressrosa",
+    "chapter": 800
   },
   {
-    "source": "ace",
-    "target": "tama",
+    "source": "luffy",
+    "target": "bartolomeo",
     "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "label": "在德雷斯罗萨战后结成草帽大船团",
+    "sinceArc": "dressrosa",
+    "chapter": 800
   },
   {
-    "source": "ace",
-    "target": "momonosuke",
+    "source": "luffy",
+    "target": "sai",
     "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "label": "在德雷斯罗萨战后结成草帽大船团",
+    "sinceArc": "dressrosa",
+    "chapter": 800
   },
   {
-    "source": "tama",
-    "target": "yamato",
+    "source": "luffy",
+    "target": "leo",
     "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "label": "在德雷斯罗萨战后结成草帽大船团",
+    "sinceArc": "dressrosa",
+    "chapter": 800
   },
   {
-    "source": "tama",
-    "target": "momonosuke",
+    "source": "kaido",
+    "target": "queen",
+    "type": "crew",
+    "label": "三位大看板作为百兽海贼团干部听命于凯多",
+    "sinceArc": "wano",
+    "chapter": 951,
+    "basis": "profiles"
+  },
+  {
+    "source": "kaido",
+    "target": "jack",
+    "type": "crew",
+    "label": "三位大看板作为百兽海贼团干部听命于凯多",
+    "sinceArc": "wano",
+    "chapter": 951,
+    "basis": "profiles"
+  },
+  {
+    "source": "sabo",
+    "target": "cobra",
     "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "label": "萨博试图带受伤的寇布拉逃出王座间",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "sabo",
+    "target": "imu",
+    "type": "enemy",
+    "label": "萨博在虚空王座前袭击守卫者，掩护寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "sabo",
+    "target": "saturn",
+    "type": "enemy",
+    "label": "萨博在虚空王座前袭击守卫者，掩护寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "sabo",
+    "target": "mars",
+    "type": "enemy",
+    "label": "萨博在虚空王座前袭击守卫者，掩护寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "sabo",
+    "target": "jupiter",
+    "type": "enemy",
+    "label": "萨博在虚空王座前袭击守卫者，掩护寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "sabo",
+    "target": "nusjuro",
+    "type": "enemy",
+    "label": "萨博在虚空王座前袭击守卫者，掩护寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "sabo",
+    "target": "warcury",
+    "type": "enemy",
+    "label": "萨博在虚空王座前袭击守卫者，掩护寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "cobra",
+    "target": "saturn",
+    "type": "enemy",
+    "label": "王座间的问答结束后，五老星参与围攻寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "cobra",
+    "target": "mars",
+    "type": "enemy",
+    "label": "王座间的问答结束后，五老星参与围攻寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "cobra",
+    "target": "jupiter",
+    "type": "enemy",
+    "label": "王座间的问答结束后，五老星参与围攻寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "cobra",
+    "target": "nusjuro",
+    "type": "enemy",
+    "label": "王座间的问答结束后，五老星参与围攻寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "cobra",
+    "target": "warcury",
+    "type": "enemy",
+    "label": "王座间的问答结束后，五老星参与围攻寇布拉",
+    "sinceArc": "egghead",
+    "chapter": 1085
+  },
+  {
+    "source": "momonosuke",
+    "target": "luffy",
+    "type": "ally",
+    "label": "在佐乌联合海贼、毛皮族与武士，准备讨伐凯多",
+    "sinceArc": "zou",
+    "chapter": 822
+  },
+  {
+    "source": "momonosuke",
+    "target": "law",
+    "type": "ally",
+    "label": "在佐乌联合海贼、毛皮族与武士，准备讨伐凯多",
+    "sinceArc": "zou",
+    "chapter": 822
+  },
+  {
+    "source": "momonosuke",
+    "target": "inuarashi",
+    "type": "ally",
+    "label": "在佐乌联合海贼、毛皮族与武士，准备讨伐凯多",
+    "sinceArc": "zou",
+    "chapter": 822
+  },
+  {
+    "source": "momonosuke",
+    "target": "nekomamushi",
+    "type": "ally",
+    "label": "在佐乌联合海贼、毛皮族与武士，准备讨伐凯多",
+    "sinceArc": "zou",
+    "chapter": 822
+  },
+  {
+    "source": "momonosuke",
+    "target": "kinemon",
+    "type": "ally",
+    "label": "在佐乌联合海贼、毛皮族与武士，准备讨伐凯多",
+    "sinceArc": "zou",
+    "chapter": 822
+  },
+  {
+    "source": "moria",
+    "target": "hogback",
+    "type": "ally",
+    "label": "恐怖三桅帆船的部下负责制造或守卫僵尸",
+    "sinceArc": "thriller-bark",
+    "chapter": 449
+  },
+  {
+    "source": "moria",
+    "target": "perona",
+    "type": "ally",
+    "label": "恐怖三桅帆船的部下负责制造或守卫僵尸",
+    "sinceArc": "thriller-bark",
+    "chapter": 449
+  },
+  {
+    "source": "iceburg",
+    "target": "paulie",
+    "type": "ally",
+    "label": "冰山与多年信任的船工巴里共同面对 CP9 的背叛",
+    "sinceArc": "enies-lobby",
+    "chapter": 365
+  },
+  {
+    "source": "carrot",
+    "target": "luffy",
+    "type": "ally",
+    "label": "在佐乌与草帽一伙相遇，随后一起前往托特兰",
+    "sinceArc": "zou",
+    "chapter": 804
+  },
+  {
+    "source": "luffy",
+    "target": "ivankov",
+    "type": "ally",
+    "label": "同从推进城逃出的成员乘军舰赶赴马林梵多",
+    "sinceArc": "marineford",
+    "chapter": 556
+  },
+  {
+    "source": "luffy",
+    "target": "mr-3-galdino",
+    "type": "ally",
+    "label": "同从推进城逃出的成员乘军舰赶赴马林梵多",
+    "sinceArc": "marineford",
+    "chapter": 556
+  },
+  {
+    "source": "luffy",
+    "target": "buggy",
+    "type": "ally",
+    "label": "同从推进城逃出的成员乘军舰赶赴马林梵多",
+    "sinceArc": "marineford",
+    "chapter": 556
+  },
+  {
+    "source": "luffy",
+    "target": "crocodile",
+    "type": "ally",
+    "label": "同从推进城逃出的成员乘军舰赶赴马林梵多",
+    "sinceArc": "marineford",
+    "chapter": 556
+  },
+  {
+    "source": "luffy",
+    "target": "mr-2-bon-clay",
+    "type": "ally",
+    "label": "在推进城中拼命为路飞求医，守在他身旁",
+    "sinceArc": "marineford",
+    "chapter": 537
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "jinbe",
+    "type": "ally",
+    "label": "冯·克雷为同伴开启正义之门，留在推进城",
+    "sinceArc": "marineford",
+    "chapter": 548
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "ivankov",
+    "type": "ally",
+    "label": "冯·克雷为同伴开启正义之门，留在推进城",
+    "sinceArc": "marineford",
+    "chapter": 548
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "buggy",
+    "type": "ally",
+    "label": "冯·克雷为同伴开启正义之门，留在推进城",
+    "sinceArc": "marineford",
+    "chapter": 548
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "nami",
+    "type": "ally",
+    "label": "冯·克雷引走追兵，掩护草帽一伙离开阿拉巴斯坦",
+    "sinceArc": "alabasta",
+    "chapter": 215
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "sanji",
+    "type": "ally",
+    "label": "冯·克雷引走追兵，掩护草帽一伙离开阿拉巴斯坦",
+    "sinceArc": "alabasta",
+    "chapter": 215
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "zoro",
+    "type": "ally",
+    "label": "冯·克雷引走追兵，掩护草帽一伙离开阿拉巴斯坦",
+    "sinceArc": "alabasta",
+    "chapter": 215
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "chopper",
+    "type": "ally",
+    "label": "冯·克雷引走追兵，掩护草帽一伙离开阿拉巴斯坦",
+    "sinceArc": "alabasta",
+    "chapter": 215
+  },
+  {
+    "source": "mr-2-bon-clay",
+    "target": "usopp",
+    "type": "ally",
+    "label": "冯·克雷引走追兵，掩护草帽一伙离开阿拉巴斯坦",
+    "sinceArc": "alabasta",
+    "chapter": 215
+  },
+  {
+    "source": "crocodile",
+    "target": "mihawk",
+    "type": "ally",
+    "label": "三人的势力纳入十字公会，公开身份与实际决策权不同",
+    "sinceArc": "egghead",
+    "chapter": 1058
+  },
+  {
+    "source": "vivi",
+    "target": "kohza",
+    "type": "ally",
+    "label": "青梅竹马的两人都试图让阿尔巴那的交战者停手",
+    "sinceArc": "alabasta",
+    "chapter": 207
+  },
+  {
+    "source": "crocodile",
+    "target": "vivi",
+    "type": "enemy",
+    "label": "克洛克达尔操纵王国的内战，企图夺取政权",
+    "sinceArc": "alabasta",
+    "chapter": 211
+  },
+  {
+    "source": "crocodile",
+    "target": "cobra",
+    "type": "enemy",
+    "label": "克洛克达尔操纵王国的内战，企图夺取政权",
+    "sinceArc": "alabasta",
+    "chapter": 211
+  },
+  {
+    "source": "zoro",
+    "target": "mr-1-daz-bones",
+    "type": "enemy",
+    "label": "阿尔巴那街头的对决迫使索隆领悟斩铁",
+    "sinceArc": "alabasta",
+    "chapter": 195
+  },
+  {
+    "source": "sanji",
+    "target": "mr-2-bon-clay",
+    "type": "enemy",
+    "label": "两人围绕草帽一行的行动在阿尔巴那对决",
+    "sinceArc": "alabasta",
+    "chapter": 188
+  },
+  {
+    "source": "luffy",
+    "target": "mr-3-galdino",
+    "type": "enemy",
+    "label": "路飞在小花园破坏蜡烛机关，救回同伴",
+    "sinceArc": "alabasta",
+    "chapter": 124
   },
   {
     "source": "yamato",
     "target": "momonosuke",
     "type": "ally",
-    "label": "和之国承诺与继承关联",
-    "sinceArc": "wano"
+    "label": "大和在鬼岛保护桃之助，向他讲起与艾斯有关的回忆",
+    "sinceArc": "wano",
+    "chapter": 1000
   },
   {
-    "source": "chopper",
-    "target": "hiriluk",
+    "source": "luffy",
+    "target": "tama",
     "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "label": "路飞营救被掳走的小玉，并将食物送到村中",
+    "sinceArc": "wano",
+    "chapter": 918
   },
   {
-    "source": "chopper",
-    "target": "kureha",
+    "source": "tama",
+    "target": "ace",
     "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "label": "小玉回忆艾斯到访编笠村时的承诺",
+    "sinceArc": "wano",
+    "chapter": 911
   },
   {
-    "source": "chopper",
-    "target": "dalton",
-    "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "source": "kid",
+    "target": "apoo",
+    "type": "enemy",
+    "label": "基德在鬼岛袭击曾背叛同盟的阿普",
+    "sinceArc": "wano",
+    "chapter": 980
   },
   {
-    "source": "chopper",
-    "target": "wapol",
-    "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "source": "apoo",
+    "target": "luffy",
+    "type": "enemy",
+    "label": "阿普的声波击中路飞，打乱潜入行动",
+    "sinceArc": "wano",
+    "chapter": 980
   },
   {
-    "source": "hiriluk",
-    "target": "kureha",
-    "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "source": "x-drake",
+    "target": "apoo",
+    "type": "enemy",
+    "label": "德雷克化为异特龙，阻止阿普夺回解毒剂",
+    "sinceArc": "wano",
+    "chapter": 998
   },
   {
-    "source": "hiriluk",
-    "target": "dalton",
+    "source": "x-drake",
+    "target": "luffy",
     "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "label": "身份暴露的德雷克向路飞请求并肩作战",
+    "sinceArc": "wano",
+    "chapter": 990
   },
   {
-    "source": "hiriluk",
-    "target": "wapol",
-    "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "source": "momonosuke",
+    "target": "greenbull",
+    "type": "enemy",
+    "label": "桃之助用热息迎击入境和之国的荒牧",
+    "sinceArc": "wano",
+    "chapter": 1055
   },
   {
-    "source": "kureha",
-    "target": "dalton",
-    "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "source": "shanks",
+    "target": "greenbull",
+    "type": "enemy",
+    "label": "香克斯从海上释放霸气，荒牧选择撤离",
+    "sinceArc": "wano",
+    "chapter": 1055
   },
   {
-    "source": "kureha",
-    "target": "wapol",
+    "source": "yamato",
+    "target": "greenbull",
+    "type": "enemy",
+    "label": "大和为保护和之国打击荒牧",
+    "sinceArc": "wano",
+    "chapter": 1054
+  },
+  {
+    "source": "dragon",
+    "target": "shanks",
     "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "label": "神之谷回忆中，年轻的龙试图把婴儿香克斯与孪生兄弟带离险境",
+    "sinceArc": "elbaf",
+    "chapter": 1160
+  },
+  {
+    "source": "rayleigh",
+    "target": "garp",
+    "type": "ally",
+    "label": "神之谷沉没之际，雷利和贾巴带着卡普、罗杰撤离",
+    "sinceArc": "elbaf",
+    "chapter": 1166
+  },
+  {
+    "source": "garp",
+    "target": "dragon",
+    "type": "family",
+    "label": "卡普在水之都向路飞揭示龙的父子身份",
+    "sinceArc": "enies-lobby",
+    "chapter": 432
   },
   {
     "source": "dalton",
     "target": "wapol",
+    "type": "enemy",
+    "label": "目睹希鲁鲁克之死后，多尔顿违抗瓦波尔的命令",
+    "sinceArc": "alabasta",
+    "chapter": 145
+  },
+  {
+    "source": "igaram",
+    "target": "vivi",
     "type": "ally",
-    "label": "磁鼓岛事件关联",
-    "sinceArc": "alabasta"
+    "label": "两人以巴洛克工作社代号调查王国危机，身份暴露后遭工作社追杀",
+    "sinceArc": "alabasta",
+    "chapter": 110
+  },
+  {
+    "source": "pell",
+    "target": "vivi",
+    "type": "ally",
+    "label": "贝尔接过薇薇发现的炸弹，飞离广场以保护王都",
+    "sinceArc": "alabasta",
+    "chapter": 208
   }
 ];
 
 export const factions: Faction[] = [
+  {
+    "id": "arlong-crew",
+    "name": "阿龙海贼团",
+    "color": "#539798"
+  },
+  {
+    "id": "baratie",
+    "name": "海上餐厅巴拉蒂",
+    "color": "#e5a86c"
+  },
+  {
+    "id": "baroque",
+    "name": "巴洛克工作社",
+    "color": "#ae8b64"
+  },
+  {
+    "id": "black-cat",
+    "name": "黑猫海贼团",
+    "color": "#828ca2"
+  },
+  {
+    "id": "bonney-pirates",
+    "name": "波妮海贼团",
+    "color": "#c58190"
+  },
+  {
+    "id": "donquixote",
+    "name": "唐吉诃德家族",
+    "color": "#aa7188"
+  },
+  {
+    "id": "drum",
+    "name": "磁鼓岛与樱花王国",
+    "color": "#be91a4"
+  },
   {
     "id": "faction-01",
     "name": "草帽海贼团",
@@ -8608,6 +11907,71 @@ export const factions: Faction[] = [
     "id": "faction-20",
     "name": "德雷斯罗萨",
     "color": "#f43f5e"
+  },
+  {
+    "id": "firetank",
+    "name": "火焰坦克海贼团",
+    "color": "#788b9a"
+  },
+  {
+    "id": "flying-fish",
+    "name": "飞鱼骑士团",
+    "color": "#6cabb3"
+  },
+  {
+    "id": "galley-la",
+    "name": "卡雷拉公司",
+    "color": "#569dad"
+  },
+  {
+    "id": "god-army",
+    "name": "神官军团",
+    "color": "#c6b56b"
+  },
+  {
+    "id": "grand-fleet",
+    "name": "草帽大船团",
+    "color": "#bd8c53"
+  },
+  {
+    "id": "krieg-fleet",
+    "name": "克利克海贼团",
+    "color": "#aa8a66"
+  },
+  {
+    "id": "kuja",
+    "name": "九蛇海贼团",
+    "color": "#9c5a7d"
+  },
+  {
+    "id": "minks",
+    "name": "毛茸茸公国",
+    "color": "#8abd92"
+  },
+  {
+    "id": "new-fishman",
+    "name": "新鱼人海贼团",
+    "color": "#517688"
+  },
+  {
+    "id": "shandia",
+    "name": "山迪亚战士",
+    "color": "#dba970"
+  },
+  {
+    "id": "skypiea-guards",
+    "name": "空岛卫队",
+    "color": "#75adbd"
+  },
+  {
+    "id": "sun-pirates",
+    "name": "太阳海贼团",
+    "color": "#df935a"
+  },
+  {
+    "id": "thriller-bark-crew",
+    "name": "恐怖三桅帆船",
+    "color": "#9c83c2"
   }
 ];
 
@@ -8705,6 +12069,13 @@ export const arcs: Arc[] = [
 ];
 
 export const FACTION_COLORS: Record<string, string> = {
+  "arlong-crew": "#539798",
+  "baratie": "#e5a86c",
+  "baroque": "#ae8b64",
+  "black-cat": "#828ca2",
+  "bonney-pirates": "#c58190",
+  "donquixote": "#aa7188",
+  "drum": "#be91a4",
   "faction-01": "#ef4444",
   "faction-02": "#3b82f6",
   "faction-03": "#06b6d4",
@@ -8724,7 +12095,20 @@ export const FACTION_COLORS: Record<string, string> = {
   "faction-17": "#1f2937",
   "faction-18": "#fde047",
   "faction-19": "#38bdf8",
-  "faction-20": "#f43f5e"
+  "faction-20": "#f43f5e",
+  "firetank": "#788b9a",
+  "flying-fish": "#6cabb3",
+  "galley-la": "#569dad",
+  "god-army": "#c6b56b",
+  "grand-fleet": "#bd8c53",
+  "krieg-fleet": "#aa8a66",
+  "kuja": "#9c5a7d",
+  "minks": "#8abd92",
+  "new-fishman": "#517688",
+  "shandia": "#dba970",
+  "skypiea-guards": "#75adbd",
+  "sun-pirates": "#df935a",
+  "thriller-bark-crew": "#9c83c2"
 };
 
 export const nodes = characters;

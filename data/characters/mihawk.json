@@ -9,6 +9,7 @@
     "Dracule Mihawk"
   ],
   "factions": [
+    "faction-13",
     "faction-07"
   ],
   "bounty": 3590000000,
@@ -20,6 +21,23 @@
   "status": "alive",
   "importance": 10,
   "description": "“鹰眼”，世界第一大剑豪。",
-  "bio": "乔拉可尔·米霍克（Mihawk）“鹰眼”，世界第一大剑豪。罗格镇/东海篇是其图谱登场切片，所属线索集中在十字工会，未记录恶魔果实能力。在关系网络中，与巴基、羅羅亞·索隆等形成同盟、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/mihawk.webp"
+  "bio": "米霍克在巴拉蒂轻易击败索隆，却记住了这个不肯背向对手的剑士。后来索隆向他请求修行，他从追赶的目标变成亲自教导索隆的人。",
+  "avatar": "/avatars/mihawk.webp",
+  "reference": {
+    "title": "喬拉可爾·密佛格",
+    "revision": 55084,
+    "debut": 49
+  },
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 49,
+      "name": "乔拉可尔·米霍克",
+      "description": "在漫画第 49 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "650504990675b9a2"
+  }
 }

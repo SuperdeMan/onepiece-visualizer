@@ -10,7 +10,7 @@
   "factions": [
     "faction-12"
   ],
-  "bounty": null,
+  "bounty": 300000000,
   "fruit": {
     "name": "蒸腾果实",
     "type": "paramecia",
@@ -23,6 +23,22 @@
   "status": "alive",
   "importance": 5,
   "description": "夏洛特家族成员，蒸腾魔人能力者。",
-  "bio": "夏洛特·大福是夏洛特家族成员，拥有蒸腾魔人相关能力，是BIG MOM海贼团的重要战斗人员。他与卡塔库栗、克力架、斯慕吉、佩罗斯佩罗、布琳等同属万国亲族网络。图谱中，大福强化了夏洛特家族的群像结构，体现BIG MOM势力以血缘组织战力的特点。",
-  "avatar": "/avatars/daifuku.webp"
+  "bio": "大福是夏洛特家族的一员，能通过摩擦身体召唤魔人。他参与了婚礼风波后的追击，在海上与逃离托特兰的草帽一方交锋。",
+  "avatar": "/avatars/daifuku.webp",
+  "reference": {
+    "title": "夏洛特·代佛克",
+    "revision": 34337,
+    "debut": 861
+  },
+  "history": [
+    {
+      "chapter": 861,
+      "name": "夏洛特·大福",
+      "description": "在漫画第 861 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "9f1cd0a6002d2aa1"
+  }
 }

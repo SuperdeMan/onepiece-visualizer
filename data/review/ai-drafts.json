@@ -1,0 +1,49 @@
+{
+  "relation:luffy:zoro": {
+    "kind": "relation",
+    "ids": [
+      "luffy",
+      "zoro"
+    ],
+    "model": "MiniMax-M3.1-Flash",
+    "inputHash": "48fd7898c6446f3d",
+    "text": "第6话，索隆答应以剑士身份和路飞一起出海。早年在东海结成的伙伴，在第1001话又并肩站到鬼岛屋顶，共同迎战凯多与夏洛特·玲玲。到了艾尔巴夫，两人仍和伙伴们一起寻找走出积木布景的路。",
+    "usage": {
+      "input": 3779,
+      "output": 276,
+      "cacheWrite": 0,
+      "cacheRead": 128
+    }
+  },
+  "compare:luffy:zoro": {
+    "kind": "compare",
+    "ids": [
+      "luffy",
+      "zoro"
+    ],
+    "model": "MiniMax-M3.1-Flash",
+    "inputHash": "64236adaa207805f",
+    "text": "路飞与索隆同为草帽海贼团成员：路飞受香克斯影响出海，梦想找到大秘宝、成为海贼王；索隆则使用三刀流，目标是成为世界第一剑豪。力量方面，路飞拥有已觉醒的尼卡形态和三种霸气，索隆没有果实能力，但同样掌握见闻色、武装色与霸王色。两人的赏金也分别升至30亿和11.11亿。",
+    "usage": {
+      "input": 3908,
+      "output": 143,
+      "cacheWrite": 0,
+      "cacheRead": 0
+    }
+  },
+  "bio:hancock": {
+    "kind": "bio",
+    "ids": [
+      "hancock"
+    ],
+    "model": "MiniMax-M3.1-Flash",
+    "inputHash": "df09b03928e524c0",
+    "text": "汉库克既是亚马逊百合的皇帝，也是九蛇海贼团船长。她拥有甜甜果实与三种霸气。漫画第521话揭示了三姐妹曾因泰格解放奴隶而逃脱的往事。路飞为她们守住秘密后，汉库克决定帮助他前往推进城。",
+    "usage": {
+      "input": 500,
+      "output": 144,
+      "cacheWrite": 0,
+      "cacheRead": 2816
+    }
+  }
+}

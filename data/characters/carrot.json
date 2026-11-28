@@ -8,17 +8,33 @@
     "carrot"
   ],
   "factions": [
-    "faction-15"
+    "minks"
   ],
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路（摩科莫公国）",
   "firstArc": "zou",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "毛皮族少女，曾随草帽一伙前往万国。",
-  "bio": "加洛特是毛皮族少女，来自佐乌，曾随草帽一伙前往万国并参与关键行动。她与犬岚、猫蝮蛇、佩德洛、雷藏、锦卫门等佐乌阵营人物关系紧密。图谱中，加洛特连接毛皮族、光月阵营和草帽临时同盟，也承载了佩德洛牺牲后继续看向未来的情感线。",
-  "avatar": "/avatars/carrot.webp"
+  "bio": "加洛特在佐乌结识草帽一伙，随后跟随他们前往托特兰。逃离蛋糕岛的途中，佩德洛的选择和她自己在月光下的战斗都为同伴争取了时间。",
+  "avatar": "/avatars/carrot.webp",
+  "reference": {
+    "title": "凱洛特",
+    "revision": 56419,
+    "debut": 804
+  },
+  "history": [
+    {
+      "chapter": 804,
+      "name": "加洛特",
+      "description": "在漫画第 804 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "89f3d161af5ffba1"
+  }
 }

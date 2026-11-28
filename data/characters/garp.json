@@ -15,11 +15,36 @@
   "fruit": null,
   "haki": [],
   "origin": null,
-  "firstArc": "enies-lobby",
+  "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "海军中将，“海军英雄”，路飞的爷爷。",
-  "bio": "蒙奇·D·卡普（Garp）海军中将，“海军英雄”，路飞的爷爷。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、哥尔·D·罗杰、战国、克比等形成家族、对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/garp.webp"
+  "bio": "卡普是路飞的祖父，也受罗杰之托照料艾斯。他在海军职责与家人的命运之间承受冲突，后来又为营救弟子克比率队前往蜂巢岛。",
+  "avatar": "/avatars/garp.webp",
+  "reference": {
+    "title": "蒙其·D·卡普",
+    "revision": 54699,
+    "debut": 92
+  },
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 92,
+      "name": "蒙面海军中将",
+      "description": "在漫画第 92 话登场。"
+    },
+    {
+      "chapter": 431,
+      "name": "蒙奇·D·卡普",
+      "description": "路飞的祖父，指导年轻海兵克比与贝鲁梅伯。",
+      "aliases": [
+        "蒙奇·D·卡普"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "9bdb89fdc4cd7cff"
+  }
 }

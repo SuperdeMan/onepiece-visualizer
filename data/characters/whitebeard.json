@@ -17,13 +17,49 @@
     "type": "paramecia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色",
+    "霸王色"
+  ],
+  "origin": "伟大航路斯芬克斯",
   "firstArc": "skypiea",
-  "lastArc": null,
+  "lastArc": "marineford",
   "status": "dead",
   "importance": 10,
   "description": "白胡子海贼团船长，前四皇，“世界最强男”。",
-  "bio": "爱德华·纽盖特（Whitebeard）白胡子海贼团船长，前四皇，“世界最强男”。罗格镇/东海篇是其图谱登场切片，所属线索集中在白胡子海贼团，未记录恶魔果实能力。在关系网络中，与哥尔·D·罗杰、波特卡斯·D·艾斯、马尔科、乔兹等形成对手、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/whitebeard.webp"
+  "bio": "纽盖特把同船的伙伴视作家人。得知艾斯将被处刑后，他率舰队驶入马林梵多；战场上的最后决定始终围绕怎样让自己的儿子们活下去。",
+  "avatar": "/avatars/whitebeard.webp",
+  "reference": {
+    "title": "艾德華·紐蓋特",
+    "revision": 44088,
+    "debut": 234,
+    "boxRevision": 45813
+  },
+  "history": [
+    {
+      "chapter": 234,
+      "name": "爱德华·纽盖特",
+      "description": "在漫画第 234 话登场。",
+      "factions": [
+        "faction-03"
+      ]
+    },
+    {
+      "chapter": 552,
+      "fruit": {
+        "name": "震震果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    },
+    {
+      "chapter": 576,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "5f257e560a808e70"
+  }
 }

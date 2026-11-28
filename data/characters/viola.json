@@ -17,12 +17,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "德雷斯罗萨",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "力库王之女，瞪瞪果实能力者，曾被迫加入唐吉诃德家族。",
-  "bio": "维奥莱特（Viola）力库王之女，瞪瞪果实能力者，曾被迫加入唐吉诃德家族。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、蕾贝卡、居鲁士、雷欧等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/viola.webp"
+  "bio": "维奥拉是力库王的女儿、蕾贝卡的姨母。她一度为占领王国的唐吉诃德家族办事，后来运用瞪瞪果实的视野帮助夺回自己的国家。",
+  "avatar": "/avatars/viola.webp",
+  "reference": {
+    "title": "碧歐菈",
+    "revision": 45364,
+    "debut": 703
+  },
+  "history": [
+    {
+      "chapter": 703,
+      "name": "维奥莱特",
+      "description": "在漫画第 703 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "71aba55eea4fee37"
+  }
 }

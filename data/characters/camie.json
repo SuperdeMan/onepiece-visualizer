@@ -13,12 +13,28 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
-  "firstArc": "sabaody",
+  "origin": "鱼人岛·龙宫王国",
+  "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "人鱼少女，香波地与鱼人岛篇的重要友人。",
-  "bio": "凯米是人鱼少女，在香波地群岛与鱼人岛相关篇章中成为草帽一伙的重要朋友。她与小八、迪巴鲁、雷利等人物一起推动路飞一行接触天龙人压迫与鱼人族现实。图谱中，凯米不是战斗核心，却是连接人鱼世界、香波地事件和草帽团友谊网络的温柔节点。",
-  "avatar": "/avatars/camie.webp"
+  "bio": "凯米是和小八同行的人鱼。香波地的人口贩卖事件使她陷入险境，也促成草帽一伙与天龙人的正面冲突。",
+  "avatar": "/avatars/camie.webp",
+  "reference": {
+    "title": "凱咪",
+    "revision": 40118,
+    "debut": 195
+  },
+  "history": [
+    {
+      "chapter": 195,
+      "name": "凯米",
+      "description": "在漫画第 195 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "81929a74b565a387"
+  }
 }

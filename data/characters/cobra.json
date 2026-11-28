@@ -14,12 +14,32 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路阿拉巴斯坦王国",
   "firstArc": "alabasta",
-  "lastArc": null,
+  "lastArc": "egghead",
   "status": "dead",
   "importance": 6,
   "description": "阿拉巴斯坦王国第12代国王，薇薇的父亲，爱民如子。",
-  "bio": "奈菲鲁塔莉·寇布拉是阿拉巴斯坦国王，也是薇薇的父亲。他以爱民形象支撑阿拉巴斯坦线，并在世界政府与伊姆相关的后期谜团中占据关键位置。图谱中，寇布拉连接薇薇、阿拉巴斯坦王国、伊姆与世界政府秘密，是从地方王权通往世界真相的重要桥梁。",
-  "avatar": "/avatars/cobra.webp"
+  "bio": "寇布拉在阿拉巴斯坦内战中追查是谁操纵了国家。参加世界会议时，他继续追问王族和历史正文的往事，这次追问把他带到虚空王座前。",
+  "avatar": "/avatars/cobra.webp",
+  "reference": {
+    "title": "納菲魯塔利·D·寇布拉",
+    "revision": 56378,
+    "debut": 142
+  },
+  "history": [
+    {
+      "chapter": 142,
+      "name": "奈菲鲁塔莉·寇布拉",
+      "description": "在漫画第 142 话登场。"
+    },
+    {
+      "chapter": 1085,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "96d2f770bbb707e0"
+  }
 }

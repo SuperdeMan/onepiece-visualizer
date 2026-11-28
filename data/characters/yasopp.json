@@ -13,12 +13,29 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "东海·西罗布村",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 8,
   "description": "红发海贼团狙击手，乌索普的父亲。",
-  "bio": "耶稣布（Yasopp）红发海贼团狙击手，乌索普的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在红发海贼团，未记录恶魔果实能力。在关系网络中，与香克斯、騙人布、本·贝克曼等形成同船、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/yasopp.webp"
+  "bio": "耶稣布离开西罗布村后成为红发海贼团的狙击手。他既是香克斯的同伴，也是乌索普向往海上生活时始终惦念的父亲。",
+  "avatar": "/avatars/yasopp.webp",
+  "reference": {
+    "title": "耶穌布",
+    "revision": 53407,
+    "debut": 1
+  },
+  "bountyState": "undisclosed",
+  "history": [
+    {
+      "chapter": 1,
+      "name": "耶稣布",
+      "description": "在漫画第 1 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "51f4e7f4c8ccfc99"
+  }
 }

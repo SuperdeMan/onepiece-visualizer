@@ -13,12 +13,29 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路福尔夏特岛",
   "firstArc": "fishman-island",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "革命军成员，童年曾受太阳海贼团保护。",
-  "bio": "克尔拉（Koala）革命军成员，童年曾受太阳海贼团保护。鱼人岛是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与费舍尔·泰格、蒙奇·D·龙、萨博、安布里奥·伊万科夫等形成同盟、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/koala.webp"
+  "bio": "年幼的克尔拉从奴役中获救，曾由太阳海贼团护送回乡。长大后她加入革命军，在德雷斯罗萨与萨博执行任务。",
+  "avatar": "/avatars/koala.webp",
+  "reference": {
+    "title": "可亞拉",
+    "revision": 53068,
+    "debut": 622
+  },
+  "bountyState": "undisclosed",
+  "history": [
+    {
+      "chapter": 622,
+      "name": "克尔拉",
+      "description": "在漫画第 622 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "3fcc4499b0b29339"
+  }
 }

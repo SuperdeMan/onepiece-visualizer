@@ -8,7 +8,7 @@
     "arlong"
   ],
   "factions": [
-    "faction-15"
+    "arlong-crew"
   ],
   "bounty": 20000000,
   "fruit": null,
@@ -19,6 +19,25 @@
   "status": "alive",
   "importance": 7,
   "description": "阿龙一伙首领，娜美故乡可可亚西村的主要压迫者。",
-  "bio": "阿龙是鱼人海贼阿龙一伙的首领，也是娜美故乡可可亚西村的压迫者。他与娜美的敌对关系推动了草帽团早期最重要的伙伴篇章之一，并与小八、甚平、费舍尔·泰格、霍迪·琼斯等鱼人角色形成历史脉络。图谱中，阿龙连接东海篇、鱼人族矛盾和娜美的个人成长。",
-  "avatar": "/avatars/arlong.webp"
+  "bio": "阿龙曾在太阳海贼团航行。来到东海后，他用武力控制可可亚西村，逼娜美为他绘制海图，最终被前来帮助娜美的路飞击败。",
+  "avatar": "/avatars/arlong.webp",
+  "reference": {
+    "title": "惡龍",
+    "revision": 56221,
+    "debut": 69
+  },
+  "history": [
+    {
+      "chapter": 69,
+      "name": "阿龙",
+      "description": "在漫画第 69 话登场。",
+      "factions": [
+        "arlong-crew"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "617f3e98358949e6"
+  }
 }

@@ -9,6 +9,7 @@
     "Nico Robin"
   ],
   "factions": [
+    "baroque",
     "faction-01"
   ],
   "bounty": 930000000,
@@ -18,12 +19,67 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "西海·奥哈拉",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "草帽海贼团考古学家，花花果实能力者，梦想是找到真正的历史正文。",
-  "bio": "妮可·罗宾（Robin）草帽海贼团考古学家，花花果实能力者，梦想是找到真正的历史正文。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、斯潘达姆、羅羅亞·索隆、娜美等形成同船、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/robin.webp"
+  "bio": "奥哈拉的毁灭迫使罗宾在各方势力间辗转。加入草帽一伙后，她第一次拥有愿意为她对抗世界政府的伙伴。探寻历史正文的航路，也为她带来与故人重逢的机会。",
+  "avatar": "/avatars/robin.webp",
+  "reference": {
+    "title": "妮可·羅賓",
+    "revision": 56381,
+    "debut": 114,
+    "boxRevision": 53838
+  },
+  "history": [
+    {
+      "chapter": 114,
+      "name": "Miss All Sunday",
+      "description": "巴洛克工作社的副社长，身份与目的尚不明朗。",
+      "aliases": [
+        "Miss All Sunday"
+      ]
+    },
+    {
+      "chapter": 170,
+      "fruit": {
+        "name": "花花果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    },
+    {
+      "chapter": 218,
+      "factions": [
+        "faction-01"
+      ],
+      "name": "妮可·罗宾",
+      "description": "离开巴洛克工作社后，请求加入草帽一伙。",
+      "aliases": [
+        "妮可·罗宾"
+      ]
+    },
+    {
+      "chapter": 398,
+      "bounty": 79000000
+    },
+    {
+      "chapter": 435,
+      "bounty": 80000000
+    },
+    {
+      "chapter": 801,
+      "bounty": 130000000
+    },
+    {
+      "chapter": 1058,
+      "bounty": 930000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d4afe7104423061c"
+  }
 }

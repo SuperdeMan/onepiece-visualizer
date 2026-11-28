@@ -17,12 +17,55 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "西海",
   "firstArc": "thriller-bark",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "草帽海贼团音乐家，黄泉果实能力者。",
-  "bio": "布鲁克是草帽海贼团音乐家，也是黄泉果实能力者。他以骷髅之身延续旧日约定，并在加入草帽团后成为团队中兼具幽默、速度与灵魂能力的成员。图谱中，布鲁克与路飞、索隆、山治、乔巴、罗宾、弗兰奇、甚平等构成草帽船员网络，也连接恐怖三桅帆船篇的记忆。",
-  "avatar": "/avatars/brook.webp"
+  "bio": "布鲁克带着与鲸鱼拉布重逢的约定航行。影子被夺后，他在恐怖三桅帆船漂泊，直到遇见草帽一伙，才以音乐家的身份重新拥有伙伴。",
+  "avatar": "/avatars/brook.webp",
+  "reference": {
+    "title": "布魯克",
+    "revision": 53400,
+    "debut": 442,
+    "boxRevision": 48561
+  },
+  "history": [
+    {
+      "chapter": 442,
+      "name": "布鲁克",
+      "description": "路飞在魔鬼三角地带的幽灵船上遇到的骷髅音乐家。",
+      "aliases": [
+        "布鲁克"
+      ]
+    },
+    {
+      "chapter": 443,
+      "fruit": {
+        "name": "黄泉果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    },
+    {
+      "chapter": 489,
+      "factions": [
+        "faction-01"
+      ],
+      "bounty": 33000000
+    },
+    {
+      "chapter": 801,
+      "bounty": 83000000
+    },
+    {
+      "chapter": 1058,
+      "bounty": 383000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "2067926aa980974e"
+  }
 }

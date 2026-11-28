@@ -17,19 +17,65 @@
   "factions": [
     "faction-01"
   ],
-  "bounty": 10050,
+  "bounty": 1000,
   "fruit": {
     "name": "人人果实",
     "type": "zoan",
     "awakened": false
   },
   "haki": [],
-  "origin": "樱花王国",
+  "origin": "伟大航路·磁鼓岛",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "草帽海贼团船医，吃了人人果实的驯鹿。",
-  "bio": "托尼托尼·乔巴是草帽海贼团船医，吃下人人果实的驯鹿。他的成长受到希鲁鲁克和库蕾哈深刻影响，也在草帽团中承担医疗与伙伴支援职责。图谱中，乔巴连接路飞一伙的船员网络、磁鼓岛人物和草帽团情感核心，是团队中善良、专业与勇气并重的角色。",
-  "avatar": "/avatars/chopper.webp"
+  "bio": "乔巴在磁鼓岛先后遇到希鲁鲁克与古蕾娃，两位医生改变了他看待自己与疾病的方式。离开冬岛后，他以船医的身份守护草帽一伙。",
+  "avatar": "/avatars/chopper.webp",
+  "reference": {
+    "title": "多尼多尼·喬巴",
+    "revision": 55972,
+    "debut": 134,
+    "boxRevision": 46971
+  },
+  "history": [
+    {
+      "chapter": 134,
+      "name": "乔巴",
+      "description": "在冬岛与古蕾娃医生一起生活的驯鹿。",
+      "aliases": [
+        "乔巴"
+      ]
+    },
+    {
+      "chapter": 139,
+      "fruit": {
+        "name": "人人果实",
+        "type": "zoan",
+        "awakened": false
+      }
+    },
+    {
+      "chapter": 153,
+      "factions": [
+        "faction-01"
+      ]
+    },
+    {
+      "chapter": 435,
+      "bounty": 50
+    },
+    {
+      "chapter": 801,
+      "bounty": 100
+    },
+    {
+      "chapter": 1058,
+      "bounty": 1000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "774a6ac22e7c037d"
+  }
 }

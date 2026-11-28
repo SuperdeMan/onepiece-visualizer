@@ -16,13 +16,41 @@
     "type": "logia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "伟大航路",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "海军中将，多次追捕路飞。",
-  "bio": "斯摩格（Smoker）海军中将，多次追捕路飞。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、波特卡斯·D·艾斯、萨卡斯基 (赤犬)、库赞 (青雉)等形成敌对、对手、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/smoker.webp"
+  "bio": "斯摩格从罗格镇起追捕路飞，但也亲眼看见草帽一伙在阿拉巴斯坦所做的事。在庞克哈萨德，保护部下与儿童要求他与海贼暂时合作。",
+  "avatar": "/avatars/smoker.webp",
+  "reference": {
+    "title": "斯摩格",
+    "revision": 51486,
+    "debut": 97,
+    "boxRevision": 52515
+  },
+  "history": [
+    {
+      "chapter": 97,
+      "name": "斯摩格",
+      "description": "在漫画第 97 话登场。"
+    },
+    {
+      "chapter": 100,
+      "fruit": {
+        "name": "烟雾果实",
+        "type": "logia",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "526317adbf9a96be"
+  }
 }

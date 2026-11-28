@@ -8,17 +8,33 @@
     "iceburg"
   ],
   "factions": [
-    "faction-15"
+    "galley-la"
   ],
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "水之七岛",
   "firstArc": "enies-lobby",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "水之七岛市长兼卡雷拉公司社长，汤姆弟子。",
-  "bio": "艾斯巴古（Iceburg）水之七岛市长兼卡雷拉公司社长，汤姆弟子。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、汤姆、包利、可可罗等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/iceburg.webp"
+  "bio": "冰山与弗兰奇师出同门。作为水之都市长和卡雷拉公司负责人，他保守古代兵器设计图的秘密，因此成为 CP9 长期潜伏的目标。",
+  "avatar": "/avatars/iceburg.webp",
+  "reference": {
+    "title": "艾斯巴古",
+    "revision": 40819,
+    "debut": 323
+  },
+  "history": [
+    {
+      "chapter": 323,
+      "name": "艾斯巴古",
+      "description": "在漫画第 323 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "bb8401a778348271"
+  }
 }

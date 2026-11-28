@@ -8,21 +8,37 @@
     "mr-2-bon-clay"
   ],
   "factions": [
-    "faction-15"
+    "baroque"
   ],
-  "bounty": null,
+  "bounty": 32000000,
   "fruit": {
     "name": "模仿果实",
     "type": "paramecia",
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "东海",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "原巴洛克工作社Mr.2，多次帮助路飞一行。",
-  "bio": "冯·克雷（Bentham）原巴洛克工作社Mr.2，多次帮助路飞一行。阿拉巴斯坦是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与克洛克达尔、达兹·波尼斯、加尔·迪诺等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/mr-2-bon-clay.webp"
+  "bio": "冯·克雷能够模仿他人容貌。他与草帽一伙本是敌对双方，后来在阿拉巴斯坦和推进城两度以自己的选择掩护路飞一方离开。",
+  "avatar": "/avatars/mr-2-bon-clay.webp",
+  "reference": {
+    "title": "班薩姆",
+    "revision": 55928,
+    "debut": 129
+  },
+  "history": [
+    {
+      "chapter": 129,
+      "name": "冯·克雷",
+      "description": "在漫画第 129 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "98ba21e6ee2ef32e"
+  }
 }

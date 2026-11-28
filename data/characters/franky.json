@@ -13,12 +13,50 @@
   "bounty": 394000000,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "南海",
   "firstArc": "enies-lobby",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "草帽海贼团船匠，改造人。",
-  "bio": "弗兰奇（Franky）草帽海贼团船匠，改造人。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、羅羅亞·索隆、娜美、騙人布等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/franky.webp"
+  "bio": "弗兰奇与冰山都曾跟随汤姆学造船。水之都的争端把他和草帽一伙带到同一阵线，后来他造出千阳号，并作为船匠登船。",
+  "avatar": "/avatars/franky.webp",
+  "reference": {
+    "title": "佛朗基",
+    "revision": 53401,
+    "debut": 329,
+    "boxRevision": 50500
+  },
+  "history": [
+    {
+      "chapter": 329,
+      "name": "弗兰奇",
+      "description": "统领弗兰奇一家的改造人，在水之都与草帽一伙相遇。",
+      "aliases": [
+        "弗兰奇"
+      ]
+    },
+    {
+      "chapter": 435,
+      "bounty": 44000000
+    },
+    {
+      "chapter": 437,
+      "factions": [
+        "faction-01"
+      ]
+    },
+    {
+      "chapter": 801,
+      "bounty": 94000000
+    },
+    {
+      "chapter": 1058,
+      "bounty": 394000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "b9d540125948ce20"
+  }
 }

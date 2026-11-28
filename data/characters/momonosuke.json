@@ -17,12 +17,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "白胡子海贼团船上",
   "firstArc": "punk-hazard",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "光月御田之子，和之国篇核心人物。",
-  "bio": "光月桃之助（Kozuki Momonosuke）光月御田之子，和之国篇核心人物。庞克哈萨德是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月日和、光月御田、凯多等形成家族、敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/momonosuke.webp"
+  "bio": "桃之助随锦卫门与草帽一伙同行，逐步承担起御田之子的身份。鬼岛大战让他必须直面凯多，也让和之国的人们重新看到光月家的继承者。",
+  "avatar": "/avatars/momonosuke.webp",
+  "reference": {
+    "title": "光月桃之助",
+    "revision": 56980,
+    "debut": 684
+  },
+  "history": [
+    {
+      "chapter": 684,
+      "name": "光月桃之助",
+      "description": "在漫画第 684 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "c18c9555d994acd6"
+  }
 }

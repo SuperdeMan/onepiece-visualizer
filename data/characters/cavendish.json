@@ -8,17 +8,36 @@
     "cavendish"
   ],
   "factions": [
-    "faction-15"
+    "grand-fleet"
   ],
-  "bounty": null,
+  "bounty": 330000000,
   "fruit": null,
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "伟大航路布尔桥王国 (过去)",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "俊美海贼团船长，草帽大船团成员。",
-  "bio": "卡文迪许是俊美海贼团船长，也是草帽大船团成员之一。他在德雷斯罗萨篇与巴托洛米奥、老蔡、雷欧等人共同成为路飞阵营的外部力量。图谱中，卡文迪许连接竞技场、德雷斯罗萨反抗阵营和大船团体系，体现路飞人格魅力对独立海贼的吸引。",
-  "avatar": "/avatars/cavendish.webp"
+  "bio": "卡文迪许在德雷斯罗萨参加争夺烧烧果实的竞技赛。受益于乌索普和同盟的行动后，他带领俊美海贼团宣誓加入草帽大船团。",
+  "avatar": "/avatars/cavendish.webp",
+  "reference": {
+    "title": "卡文迪許",
+    "revision": 52618,
+    "debut": 704
+  },
+  "history": [
+    {
+      "chapter": 704,
+      "name": "卡文迪许",
+      "description": "在漫画第 704 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "bb2bc535d6da39f1"
+  }
 }

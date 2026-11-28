@@ -16,12 +16,55 @@
   "bounty": 1032000000,
   "fruit": null,
   "haki": [],
-  "origin": "北方蓝",
+  "origin": "北海·杰尔马王国",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "草帽海贼团厨师，踢技高手，梦想是找到传说中的“ALL BLUE”。",
-  "bio": "賓什莫克·香吉士（Vinsmoke Sanji）草帽海贼团厨师，踢技高手，梦想是找到传说中的“ALL BLUE”。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、羅羅亞·索隆、哲夫、夏洛特·布琳等形成同船、对手、师徒关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/sanji.webp"
+  "bio": "山治在海上餐厅巴拉蒂追随哲夫，学到厨艺和不让饥饿者挨饿的原则。成为草帽一伙的厨师后，一场政治婚约又迫使他回头面对文斯莫克家的过去。",
+  "avatar": "/avatars/sanji.webp",
+  "reference": {
+    "title": "賓什莫克·香吉士",
+    "revision": 52040,
+    "debut": 43,
+    "boxRevision": 50499
+  },
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 43,
+      "name": "山治",
+      "description": "海上餐厅巴拉蒂的厨师，珍惜每一口食物。",
+      "aliases": [
+        "山治"
+      ]
+    },
+    {
+      "chapter": 68,
+      "factions": [
+        "faction-01"
+      ]
+    },
+    {
+      "chapter": 435,
+      "bounty": 77000000
+    },
+    {
+      "chapter": 801,
+      "bounty": 177000000
+    },
+    {
+      "chapter": 903,
+      "bounty": 330000000
+    },
+    {
+      "chapter": 1058,
+      "bounty": 1032000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "4b721b76a28c99ec"
+  }
 }

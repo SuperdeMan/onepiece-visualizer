@@ -8,17 +8,37 @@
     "vergo"
   ],
   "factions": [
-    "faction-20"
+    "faction-20",
+    "donquixote"
   ],
   "bounty": null,
   "fruit": null,
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "北海",
   "firstArc": "punk-hazard",
   "lastArc": null,
   "status": "dead",
   "importance": 6,
   "description": "唐吉诃德家族最高干部，曾潜伏海军。",
-  "bio": "维尔戈（Vergo）唐吉诃德家族最高干部，曾潜伏海军。庞克哈萨德是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与唐吉诃德·多弗朗明哥、莫奈、砂糖、赛尼奥尔·皮克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/vergo.webp"
+  "bio": "维尔戈表面上在海军任职，实际为多弗朗明哥收集情报。庞克哈萨德的行动使这层身份暴露，他在研究设施内与斯摩格和罗交战。",
+  "avatar": "/avatars/vergo.webp",
+  "reference": {
+    "title": "威爾可",
+    "revision": 48395,
+    "debut": 671
+  },
+  "history": [
+    {
+      "chapter": 671,
+      "name": "维尔戈",
+      "description": "在漫画第 671 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6b88381ceed847b7"
+  }
 }

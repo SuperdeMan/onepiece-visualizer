@@ -10,19 +10,35 @@
   "factions": [
     "faction-11"
   ],
-  "bounty": null,
+  "bounty": 350000000,
   "fruit": {
     "name": "音音果实",
     "type": "paramecia",
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路",
   "firstArc": "sabaody",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "超新星之一，和之国篇与百兽海贼团有关。",
-  "bio": "斯库拉奇曼·阿普是最恶世代成员之一，以音乐和声音能力制造战斗优势。香波地诸岛时期，他与路飞、罗、基德、波妮、贝基等人同台登场，后来在和之国篇与百兽海贼团相关联。图谱中，阿普主要连接超新星竞争网络和凯多阵营，是新生代海贼在强权下周旋的代表。",
-  "avatar": "/avatars/apoo.webp"
+  "bio": "阿普靠声音发动攻击，以广播海贼团船长的身份抵达香波地。他和基德、霍金斯商谈结盟时，暗中已经与百兽海贼团有了联系。",
+  "avatar": "/avatars/apoo.webp",
+  "reference": {
+    "title": "刮盤人·亞普",
+    "revision": 53011,
+    "debut": 498
+  },
+  "history": [
+    {
+      "chapter": 498,
+      "name": "斯库拉奇曼·阿普",
+      "description": "在漫画第 498 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "b4070bc1a658ce91"
+  }
 }

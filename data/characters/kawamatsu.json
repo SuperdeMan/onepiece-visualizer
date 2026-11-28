@@ -19,6 +19,22 @@
   "status": "alive",
   "importance": 5,
   "description": "赤鞘九侠之一，河童外形的武士。",
-  "bio": "河松（Kawamatsu）赤鞘九侠之一，河童外形的武士。和之国是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kawamatsu.webp"
+  "bio": "河松曾守护光月日和，后来在兔碗遭到长期囚禁。重获自由后，他重新加入光月家的队伍，把多年积攒的准备带进讨伐行动。",
+  "avatar": "/avatars/kawamatsu.webp",
+  "reference": {
+    "title": "河松",
+    "revision": 50811,
+    "debut": 921
+  },
+  "history": [
+    {
+      "chapter": 921,
+      "name": "河松",
+      "description": "在漫画第 921 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "08146f740406f7c7"
+  }
 }

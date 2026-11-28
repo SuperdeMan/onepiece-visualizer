@@ -15,10 +15,30 @@
   "haki": [],
   "origin": null,
   "firstArc": "wano",
-  "lastArc": null,
+  "lastArc": "wano",
   "status": "dead",
   "importance": 5,
   "description": "赤鞘九侠之一，和之国强大战士。",
-  "bio": "阿修罗童子是赤鞘九侠之一，曾追随光月御田，是和之国反抗凯多与黑炭大蛇统治的重要武士。他与锦卫门、犬岚、猫蝮蛇、传次郎、河松等人同属光月阵营。图谱中，他承担和之国旧臣网络的一环，体现御田遗志在漫长等待后的重新集结。",
-  "avatar": "/avatars/ashura-doji.webp"
+  "bio": "阿修罗童子曾与御田交手，被御田折服后成为他的家臣。在漫长的等待之后，他重新与锦卫门等人并肩作战，参加鬼岛讨伐。",
+  "avatar": "/avatars/ashura-doji.webp",
+  "reference": {
+    "title": "阿修羅童子",
+    "revision": 53034,
+    "debut": 920
+  },
+  "history": [
+    {
+      "chapter": 920,
+      "name": "阿修罗童子",
+      "description": "在漫画第 920 话登场。"
+    },
+    {
+      "chapter": 1052,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "8e872670f058d361"
+  }
 }

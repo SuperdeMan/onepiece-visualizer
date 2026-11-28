@@ -9,7 +9,8 @@
     "Donquixote Doflamingo"
   ],
   "factions": [
-    "faction-13"
+    "faction-13",
+    "donquixote"
   ],
   "bounty": 340000000,
   "fruit": {
@@ -18,12 +19,28 @@
     "awakened": true
   },
   "haki": [],
-  "origin": null,
+  "origin": "圣地玛丽乔亚",
   "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "前王下七武海，地下世界中介人“Joker”。",
-  "bio": "唐吉诃德·多弗朗明哥（Doflamingo）前王下七武海，地下世界中介人“Joker”。罗格镇/东海篇是其图谱登场切片，所属线索集中在王下七武海，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、特拉法尔加·D·瓦铁尔·罗、月光·莫利亚、维尔戈等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/doflamingo.webp"
+  "bio": "多弗朗明哥利用砂糖的能力、玩具劳工与地下交易掌控德雷斯罗萨。罗与草帽一伙联手破坏他的生意，最终迫使他在自己的王国正面迎战。",
+  "avatar": "/avatars/doflamingo.webp",
+  "reference": {
+    "title": "唐吉訶德·多佛朗明哥",
+    "revision": 53907,
+    "debut": 233
+  },
+  "history": [
+    {
+      "chapter": 233,
+      "name": "唐吉诃德·多弗朗明哥",
+      "description": "在漫画第 233 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d3aa60ada764c7c7"
+  }
 }

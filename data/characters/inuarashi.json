@@ -8,17 +8,37 @@
     "inuarashi"
   ],
   "factions": [
-    "faction-14"
+    "faction-14",
+    "minks"
   ],
   "bounty": null,
   "fruit": null,
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "摩科莫公国",
   "firstArc": "zou",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "毛皮族之王之一，赤鞘九侠成员。",
-  "bio": "犬岚（Inuarashi）毛皮族之王之一，赤鞘九侠成员。佐乌是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/inuarashi.webp"
+  "bio": "犬岚在白天治理佐乌，也是光月御田的家臣。面对杰克寻找雷藏的逼迫，他和猫蝮蛇分别率领毛皮族抵抗，并继续履行与光月家的约定。",
+  "avatar": "/avatars/inuarashi.webp",
+  "reference": {
+    "title": "犬嵐",
+    "revision": 50515,
+    "debut": 808
+  },
+  "history": [
+    {
+      "chapter": 808,
+      "name": "犬岚",
+      "description": "在漫画第 808 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "ff0b944099bdb607"
+  }
 }

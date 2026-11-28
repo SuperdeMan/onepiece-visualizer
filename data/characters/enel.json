@@ -8,7 +8,7 @@
     "enel"
   ],
   "factions": [
-    "faction-15"
+    "god-army"
   ],
   "bounty": null,
   "fruit": {
@@ -16,13 +16,42 @@
     "type": "logia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色"
+  ],
+  "origin": "空岛·碧卡",
   "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 8,
   "description": "空岛篇主要敌人，自称神的响雷果实能力者。",
-  "bio": "艾尼路（Enel）空岛篇主要敌人，自称神的响雷果实能力者。空岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与韦柏、甘·福尔、蒙布朗·诺兰度、卡尔葛拉等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/enel.webp"
+  "bio": "艾尼路凭响雷果实和心网控制空岛。他将生存试炼当作淘汰居民的手段，路飞的橡胶身体打破了他的优势，黄金钟最终再度响起。",
+  "avatar": "/avatars/enel.webp",
+  "reference": {
+    "title": "艾涅爾",
+    "revision": 49880,
+    "debut": 254
+  },
+  "history": [
+    {
+      "chapter": 254,
+      "name": "艾尼路",
+      "description": "以神的身份统治空岛，利用心网监视人们。",
+      "aliases": [
+        "艾尼路"
+      ],
+      "fruit": {
+        "name": "响雷果实",
+        "type": "logia",
+        "awakened": false
+      },
+      "factions": [
+        "god-army"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "4fc11a328626b87e"
+  }
 }

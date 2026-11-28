@@ -15,11 +15,37 @@
   "fruit": null,
   "haki": [],
   "origin": null,
-  "firstArc": "sabaody",
+  "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "罗杰海贼团前副船长，被称为“冥王”。",
-  "bio": "西尔巴兹·雷利（Rayleigh）罗杰海贼团前副船长，被称为“冥王”。罗格镇/东海篇是其图谱登场切片，所属线索集中在罗杰海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、哥尔·D·罗杰、光月御田、香克斯等形成同盟、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/rayleigh.webp"
+  "bio": "雷利曾以副船长身份陪伴罗杰完成航行。在香波地，他替草帽一伙阻拦黄猿；顶上战争之后，他又教路飞掌握霸气的基础。",
+  "avatar": "/avatars/rayleigh.webp",
+  "reference": {
+    "title": "席爾巴斯·雷利",
+    "revision": 49860,
+    "debut": 19
+  },
+  "bountyState": "undisclosed",
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 19,
+      "name": "见习船员回忆中的前辈",
+      "description": "在漫画第 19 话登场。"
+    },
+    {
+      "chapter": 500,
+      "name": "西尔巴兹·雷利",
+      "description": "曾随罗杰航行，在香波地做镀膜工匠。",
+      "aliases": [
+        "西尔巴兹·雷利"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "865496451876ca53"
+  }
 }

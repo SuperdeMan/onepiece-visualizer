@@ -17,12 +17,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "北海",
   "firstArc": "enies-lobby",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "CP9成员，犬犬果实狼形态能力者。",
-  "bio": "加布拉（Jabra）CP9成员，犬犬果实狼形态能力者。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在CP9 / CP0，未记录恶魔果实能力。在关系网络中，与罗布·路奇、卡库、卡莉法、布鲁诺等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/jabra.webp"
+  "bio": "加布拉隶属 CP9，能变成狼。他与路奇、卡库之间常有争执，在司法岛保卫钥匙的战斗中与山治交手。",
+  "avatar": "/avatars/jabra.webp",
+  "reference": {
+    "title": "賈布拉",
+    "revision": 52017,
+    "debut": 375
+  },
+  "history": [
+    {
+      "chapter": 375,
+      "name": "加布拉",
+      "description": "在漫画第 375 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d031a0a65ca3f6f5"
+  }
 }

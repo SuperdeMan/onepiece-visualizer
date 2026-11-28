@@ -8,21 +8,37 @@
     "bartolomeo"
   ],
   "factions": [
-    "faction-15"
+    "grand-fleet"
   ],
-  "bounty": null,
+  "bounty": 200000000,
   "fruit": {
     "name": "屏障果实",
     "type": "paramecia",
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "罗格镇",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "unknown",
   "importance": 6,
   "description": "草帽大船团成员，路飞的狂热崇拜者。",
-  "bio": "巴托洛米奥是草帽大船团成员，也是路飞的狂热崇拜者。他在德雷斯罗萨篇与卡文迪许、老蔡、雷欧等人共同站到草帽一方，构成路飞影响力向外扩张的重要证明。图谱中，巴托洛米奥既是同盟节点，也是草帽团声望的放大器，连接德雷斯罗萨事件与大船团体系。",
-  "avatar": "/avatars/bartolomeo.webp"
+  "bio": "在罗格镇见证路飞的经历改变了巴托洛米奥的人生。德雷斯罗萨的竞技场让他遇见仰慕的海贼，他后来率巴托俱乐部加入草帽大船团。",
+  "avatar": "/avatars/bartolomeo.webp",
+  "reference": {
+    "title": "巴特洛馬",
+    "revision": 46150,
+    "debut": 705
+  },
+  "history": [
+    {
+      "chapter": 705,
+      "name": "巴托洛米奥",
+      "description": "在漫画第 705 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "04f3f126e783455a"
+  }
 }

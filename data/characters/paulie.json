@@ -8,7 +8,7 @@
     "paulie"
   ],
   "factions": [
-    "faction-15"
+    "galley-la"
   ],
   "bounty": null,
   "fruit": null,
@@ -19,6 +19,22 @@
   "status": "alive",
   "importance": 5,
   "description": "水之七岛船匠，卡雷拉公司重要成员。",
-  "bio": "包利（Paulie）水之七岛船匠，卡雷拉公司重要成员。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、汤姆、艾斯巴古、可可罗等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/paulie.webp"
+  "bio": "巴里是卡雷拉公司的船工，信赖冰山。他在同事真实身份曝光后参加追击，与弗兰奇一家等人一起冲向司法岛。",
+  "avatar": "/avatars/paulie.webp",
+  "reference": {
+    "title": "包利",
+    "revision": 47901,
+    "debut": 323
+  },
+  "history": [
+    {
+      "chapter": 323,
+      "name": "包利",
+      "description": "在漫画第 323 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "f20327952320734f"
+  }
 }

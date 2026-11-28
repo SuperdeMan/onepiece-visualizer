@@ -8,17 +8,33 @@
     "duval"
   ],
   "factions": [
-    "faction-15"
+    "flying-fish"
   ],
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路",
   "firstArc": "sabaody",
   "lastArc": null,
   "status": "alive",
   "importance": 4,
   "description": "飞鱼骑士团首领，后来成为草帽一伙的协助者。",
-  "bio": "迪巴鲁（Duval）飞鱼骑士团首领，后来成为草帽一伙的协助者。香波地诸岛是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、凯米、小八、西尔巴兹·雷利等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/duval.webp"
+  "bio": "迪巴鲁因容貌与山治早期的通缉画像相似而遭到围捕。他最初寻仇，后来却帮助草帽一伙，并参与保护停泊在香波地的千阳号。",
+  "avatar": "/avatars/duval.webp",
+  "reference": {
+    "title": "迪巴魯",
+    "revision": 48651,
+    "debut": 491
+  },
+  "history": [
+    {
+      "chapter": 491,
+      "name": "迪巴鲁",
+      "description": "在漫画第 491 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d21c4c2f3f353455"
+  }
 }

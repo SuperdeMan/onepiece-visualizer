@@ -15,11 +15,35 @@
   "fruit": null,
   "haki": [],
   "origin": null,
-  "firstArc": "egghead",
+  "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "五老星之一，环境武神。",
-  "bio": "玛卡斯·玛斯圣（Mars）五老星之一，环境武神。罗格镇/东海篇是其图谱登场切片，所属线索集中在世界政府，未记录恶魔果实能力。在关系网络中，与伊姆、杰加尔西亚·萨坦圣、托普曼·沃丘利圣、赞巴龙·V·纳斯寿郎圣等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/mars.webp"
+  "bio": "马兹是五老星之一，掌管环境事务。在蛋头岛，他和其他五老星一起介入战斗，并追查贝加庞克向世界播送讯息的源头。",
+  "avatar": "/avatars/mars.webp",
+  "reference": {
+    "title": "馬卡司·馬茲",
+    "revision": 54316,
+    "debut": 233
+  },
+  "history": [
+    {
+      "chapter": 233,
+      "name": "五老星（长须）",
+      "description": "在漫画第 233 话登场。"
+    },
+    {
+      "chapter": 1086,
+      "name": "玛卡斯·玛斯圣",
+      "description": "世界政府最高权力机构五老星的成员。",
+      "factions": [
+        "faction-16"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "f726041ded162339"
+  }
 }

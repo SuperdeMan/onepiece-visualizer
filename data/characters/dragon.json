@@ -14,12 +14,33 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "东海哥雅王国",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "革命军首领，路飞的父亲。",
-  "bio": "蒙奇·D·龙（Dragon）革命军首领，路飞的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、萨博、安布里奥·伊万科夫、巴索罗米·熊等形成家族、同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/dragon.webp"
+  "bio": "龙率领革命军与世界政府对抗。在罗格镇他帮助路飞摆脱追捕，他与路飞的父子关系则由卡普在水之都揭晓。",
+  "avatar": "/avatars/dragon.webp",
+  "reference": {
+    "title": "蒙其·D·多拉格",
+    "revision": 55853,
+    "debut": 100
+  },
+  "bountyState": "undisclosed",
+  "history": [
+    {
+      "chapter": 100,
+      "name": "蒙奇·D·龙",
+      "description": "在漫画第 100 话登场。"
+    },
+    {
+      "chapter": 1160,
+      "description": "神之谷的往事揭示，年轻的龙曾试图带两名婴儿逃生。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "2abf41a6103fd343"
+  }
 }

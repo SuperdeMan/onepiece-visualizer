@@ -8,9 +8,10 @@
     "diamante"
   ],
   "factions": [
-    "faction-20"
+    "faction-20",
+    "donquixote"
   ],
-  "bounty": null,
+  "bounty": 99000000,
   "fruit": {
     "name": "飘扬果实",
     "type": "paramecia",
@@ -23,6 +24,22 @@
   "status": "alive",
   "importance": 6,
   "description": "唐吉诃德家族最高干部，斗牛竞技场相关敌人。",
-  "bio": "迪亚曼蒂是唐吉诃德家族最高干部之一，长期参与德雷斯罗萨的压迫体系，并与竞技场线和居鲁士、蕾贝卡等人物产生敌对关联。他与多弗朗明哥、托雷波尔、琵卡、砂糖、赛尼奥尔·皮克等同属家族干部网络。图谱中，迪亚曼蒂代表德雷斯罗萨篇的统治暴力。",
-  "avatar": "/avatars/diamante.webp"
+  "bio": "迪亚曼蒂负责唐吉诃德家族的格斗部队。他在竞技场和王宫的战斗牵动蕾贝卡一家，也让居鲁士终于有机会面对杀害妻子的仇人。",
+  "avatar": "/avatars/diamante.webp",
+  "reference": {
+    "title": "帝雅曼鐵",
+    "revision": 52209,
+    "debut": 700
+  },
+  "history": [
+    {
+      "chapter": 700,
+      "name": "迪亚曼蒂",
+      "description": "在漫画第 700 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "586d887f2530f668"
+  }
 }

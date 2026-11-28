@@ -19,7 +19,24 @@
   "lastArc": null,
   "status": "alive",
   "importance": 9,
-  "description": "红发海贼团副船长，智商极高。",
-  "bio": "本·贝克曼是红发海贼团副船长，以沉稳判断力和强大战斗力著称。他与香克斯、耶稣布同属红发阵营，是四皇势力内部最核心的支柱之一。图谱中，贝克曼通过红发海贼团连接路飞的启蒙、罗杰海贼团的余波以及新世界顶级势力格局。",
-  "avatar": "/avatars/beckman.webp"
+  "description": "红发海贼团副船长，随香克斯从东海航至新世界。",
+  "bio": "贝克曼是香克斯的副船长。红发海贼团在风车村停留时他便陪在船长身边，此后又随船抵达马林梵多，介入大战的收场。",
+  "avatar": "/avatars/beckman.webp",
+  "reference": {
+    "title": "班·貝克曼",
+    "revision": 50711,
+    "debut": 1
+  },
+  "bountyState": "undisclosed",
+  "history": [
+    {
+      "chapter": 1,
+      "name": "本·贝克曼",
+      "description": "在漫画第 1 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "5734a6ab7f8ab79a"
+  }
 }

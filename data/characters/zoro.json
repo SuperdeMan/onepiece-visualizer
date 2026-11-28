@@ -17,14 +17,58 @@
   "fruit": null,
   "haki": [
     "见闻色",
-    "武装色"
+    "武装色",
+    "霸王色"
   ],
-  "origin": "东方蓝西摩志基村",
+  "origin": "东海·霜月村",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
-  "description": "草帽海贼团剑士及副船长，三刀流剑客，梦想是成为世界第一大剑豪。",
-  "bio": "羅羅亞·索隆（Roronoa Zoro）草帽海贼团剑士及副船长，三刀流剑客，梦想是成为世界第一大剑豪。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、賓什莫克·香吉士、乔拉可尔·米霍克、古伊娜等形成同船、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/zoro.webp"
+  "description": "草帽海贼团的剑士，使用三刀流，梦想成为世界第一剑豪。",
+  "bio": "索隆为完成与古伊娜的约定而想成为世界第一剑士。被路飞救出后，他作为剑士登上草帽一伙的船；在巴拉蒂败给米霍克之后，他更清楚自己要跨越怎样的距离。",
+  "avatar": "/avatars/zoro.webp",
+  "reference": {
+    "title": "羅羅亞·索隆",
+    "revision": 54638,
+    "debut": 3,
+    "boxRevision": 50453
+  },
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 3,
+      "name": "索隆",
+      "description": "使用三把刀的剑士，在谢尔兹镇被海军拘押。",
+      "aliases": [
+        "索隆"
+      ]
+    },
+    {
+      "chapter": 6,
+      "factions": [
+        "faction-01"
+      ]
+    },
+    {
+      "chapter": 213,
+      "bounty": 60000000
+    },
+    {
+      "chapter": 435,
+      "bounty": 120000000
+    },
+    {
+      "chapter": 801,
+      "bounty": 320000000
+    },
+    {
+      "chapter": 1058,
+      "bounty": 1111000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "2073cfa468e22a54"
+  }
 }

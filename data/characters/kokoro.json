@@ -19,6 +19,22 @@
   "status": "alive",
   "importance": 4,
   "description": "海上列车站长，水之七岛篇帮助草帽一伙。",
-  "bio": "可可罗（Kokoro）海上列车站长，水之七岛篇帮助草帽一伙。司法岛（含 Water 7）是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与弗兰奇、汤姆、艾斯巴古、包利等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kokoro.webp"
+  "bio": "可可罗曾与汤姆一道参与海列车事业。司法岛危机中，她驾驶失控海列车送追兵前往目的地，并在水下救起草帽一伙。",
+  "avatar": "/avatars/kokoro.webp",
+  "reference": {
+    "title": "可可羅",
+    "revision": 32568,
+    "debut": 322
+  },
+  "history": [
+    {
+      "chapter": 322,
+      "name": "可可罗",
+      "description": "在漫画第 322 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "a4b126483084e3d3"
+  }
 }

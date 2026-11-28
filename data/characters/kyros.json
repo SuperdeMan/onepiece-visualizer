@@ -13,12 +13,28 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路德雷斯罗萨",
   "firstArc": "dressrosa",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "德雷斯罗萨传奇斗士，蕾贝卡之父。",
-  "bio": "居鲁士（Kyros）德雷斯罗萨传奇斗士，蕾贝卡之父。德雷斯罗萨是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与力库王、维奥莱特、蕾贝卡、雷欧等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kyros.webp"
+  "bio": "居鲁士曾是竞技场的不败剑斗士，也是蕾贝卡的父亲。变成玩具后，即使家人失去对他的记忆，他仍选择守在女儿身边。",
+  "avatar": "/avatars/kyros.webp",
+  "reference": {
+    "title": "居魯士",
+    "revision": 49063,
+    "debut": 702
+  },
+  "history": [
+    {
+      "chapter": 702,
+      "name": "居鲁士",
+      "description": "在漫画第 702 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "9ba3d4aa7aa51d15"
+  }
 }

@@ -13,12 +13,28 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "东海谢尔兹镇",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "海军成员，早期与克比一同接受卡普训练。",
-  "bio": "贝鲁梅伯（Helmeppo）海军成员，早期与克比一同接受卡普训练。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)、一生 (藤虎)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/helmeppo.webp"
+  "bio": "贝鲁梅伯最初倚仗父亲蒙卡的地位欺压别人。失去庇护后，他和克比一同进入海军，在卡普身边训练，并参与营救克比的行动。",
+  "avatar": "/avatars/helmeppo.webp",
+  "reference": {
+    "title": "貝魯梅伯",
+    "revision": 52142,
+    "debut": 3
+  },
+  "history": [
+    {
+      "chapter": 3,
+      "name": "贝鲁梅伯",
+      "description": "在漫画第 3 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6a0153056a4e0bcc"
+  }
 }

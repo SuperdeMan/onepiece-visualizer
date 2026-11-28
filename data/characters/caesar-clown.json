@@ -10,19 +10,35 @@
   "factions": [
     "faction-15"
   ],
-  "bounty": null,
+  "bounty": 300000000,
   "fruit": {
     "name": "瓦斯果实",
     "type": "logia",
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路",
   "firstArc": "punk-hazard",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "庞克哈萨德科学家，瓦斯果实能力者。",
-  "bio": "凯撒·库朗是庞克哈萨德篇的重要科学家，瓦斯果实能力者，曾围绕实验、武器和儿童事件制造危机。他与罗、路飞、斯摩格、达斯琪、莫奈、维尔戈等人在庞克哈萨德事件中产生密集关联。图谱中，凯撒连接科学黑幕、多弗朗明哥体系和新世界地下交易网络。",
-  "avatar": "/avatars/caesar-clown.webp"
+  "bio": "凯撒占据庞克哈萨德的研究设施，把实验建立在受骗的部下与儿童身上。罗和草帽一伙围绕他的计划联手，使他与多弗朗明哥之间的交易受到冲击。",
+  "avatar": "/avatars/caesar-clown.webp",
+  "reference": {
+    "title": "凱薩·克勞恩",
+    "revision": 45447,
+    "debut": 658
+  },
+  "history": [
+    {
+      "chapter": 658,
+      "name": "凯撒·库朗",
+      "description": "在漫画第 658 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6e6016045ba1e062"
+  }
 }

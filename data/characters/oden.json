@@ -14,13 +14,37 @@
   ],
   "bounty": null,
   "fruit": null,
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "武装色",
+    "霸王色"
+  ],
+  "origin": "伟大航路和之国",
   "firstArc": "wano",
-  "lastArc": null,
+  "lastArc": "wano",
   "status": "dead",
   "importance": 10,
   "description": "和之国九里大名，先后随白胡子与罗杰出海。",
-  "bio": "光月御田（Oden）和之国九里大名，先后随白胡子与罗杰出海。罗格镇/东海篇是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与哥尔·D·罗杰、爱德华·纽盖特、光月时、光月桃之助等形成同船、恋慕、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/oden.webp"
+  "bio": "御田离开和之国，先后登上白胡子与罗杰的船，并参与前往最终之岛的航行。归国后，他为保护百姓与家臣付出了生命。",
+  "avatar": "/avatars/oden.webp",
+  "reference": {
+    "title": "光月御田",
+    "revision": 56031,
+    "debut": 960
+  },
+  "bountyState": "undisclosed",
+  "history": [
+    {
+      "chapter": 960,
+      "name": "光月御田",
+      "description": "在漫画第 960 话登场。"
+    },
+    {
+      "chapter": 972,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "5c18cfcdd2c047e0"
+  }
 }

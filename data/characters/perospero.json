@@ -10,7 +10,7 @@
   "factions": [
     "faction-12"
   ],
-  "bounty": null,
+  "bounty": 700000000,
   "fruit": {
     "name": "舔舔果实",
     "type": "paramecia",
@@ -23,6 +23,22 @@
   "status": "alive",
   "importance": 6,
   "description": "夏洛特家族长子，糖果能力者。",
-  "bio": "夏洛特·佩罗斯佩罗（Charlotte Perospero）夏洛特家族长子，糖果能力者。全蛋岛是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、夏洛特·卡塔库栗、夏洛特·克力架、夏洛特·斯慕吉等形成家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/perospero.webp"
+  "bio": "佩罗斯佩罗是夏洛特家的长子，使用舔舔果实操纵糖果。他参与托特兰的追击，和毛皮族之间的仇怨后来一直延续到鬼岛。",
+  "avatar": "/avatars/perospero.webp",
+  "reference": {
+    "title": "夏洛特·裴洛斯培勒",
+    "revision": 53742,
+    "debut": 834
+  },
+  "history": [
+    {
+      "chapter": 834,
+      "name": "夏洛特·佩罗斯佩罗",
+      "description": "在漫画第 834 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6cd1a168bdad4140"
+  }
 }

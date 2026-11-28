@@ -16,13 +16,32 @@
     "type": "logia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
-  "firstArc": "marineford",
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "东海哥雅王国",
+  "firstArc": "fishman-island",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "革命军参谋总长，路飞与艾斯的结拜兄弟。",
-  "bio": "萨博（Sabo）革命军参谋总长，路飞与艾斯的结拜兄弟。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、蒙奇·D·龙、波特卡斯·D·艾斯、安布里奥·伊万科夫等形成家族、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/sabo.webp"
+  "bio": "萨博在哥雅王国与艾斯、路飞结义，后来在革命军成长。他在德雷斯罗萨与路飞重逢，继承烧烧果实，也继续执行革命军的任务。",
+  "avatar": "/avatars/sabo.webp",
+  "reference": {
+    "title": "薩波",
+    "revision": 56076,
+    "debut": 583
+  },
+  "history": [
+    {
+      "chapter": 583,
+      "name": "萨博",
+      "description": "在漫画第 583 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "9e7a58dfc28c7576"
+  }
 }

@@ -98,5 +98,105 @@
     "id": "faction-20",
     "name": "德雷斯罗萨",
     "color": "#f43f5e"
+  },
+  {
+    "id": "kuja",
+    "name": "九蛇海贼团",
+    "color": "#9c5a7d"
+  },
+  {
+    "id": "baroque",
+    "name": "巴洛克工作社",
+    "color": "#ae8b64"
+  },
+  {
+    "id": "sun-pirates",
+    "name": "太阳海贼团",
+    "color": "#df935a"
+  },
+  {
+    "id": "shandia",
+    "name": "山迪亚战士",
+    "color": "#dba970"
+  },
+  {
+    "id": "skypiea-guards",
+    "name": "空岛卫队",
+    "color": "#75adbd"
+  },
+  {
+    "id": "god-army",
+    "name": "神官军团",
+    "color": "#c6b56b"
+  },
+  {
+    "id": "galley-la",
+    "name": "卡雷拉公司",
+    "color": "#569dad"
+  },
+  {
+    "id": "thriller-bark-crew",
+    "name": "恐怖三桅帆船",
+    "color": "#9c83c2"
+  },
+  {
+    "id": "drum",
+    "name": "磁鼓岛与樱花王国",
+    "color": "#be91a4"
+  },
+  {
+    "id": "minks",
+    "name": "毛茸茸公国",
+    "color": "#8abd92"
+  },
+  {
+    "id": "grand-fleet",
+    "name": "草帽大船团",
+    "color": "#bd8c53"
+  },
+  {
+    "id": "flying-fish",
+    "name": "飞鱼骑士团",
+    "color": "#6cabb3"
+  },
+  {
+    "id": "baratie",
+    "name": "海上餐厅巴拉蒂",
+    "color": "#e5a86c"
+  },
+  {
+    "id": "firetank",
+    "name": "火焰坦克海贼团",
+    "color": "#788b9a"
+  },
+  {
+    "id": "arlong-crew",
+    "name": "阿龙海贼团",
+    "color": "#539798"
+  },
+  {
+    "id": "krieg-fleet",
+    "name": "克利克海贼团",
+    "color": "#aa8a66"
+  },
+  {
+    "id": "black-cat",
+    "name": "黑猫海贼团",
+    "color": "#828ca2"
+  },
+  {
+    "id": "bonney-pirates",
+    "name": "波妮海贼团",
+    "color": "#c58190"
+  },
+  {
+    "id": "new-fishman",
+    "name": "新鱼人海贼团",
+    "color": "#517688"
+  },
+  {
+    "id": "donquixote",
+    "name": "唐吉诃德家族",
+    "color": "#aa7188"
   }
 ]

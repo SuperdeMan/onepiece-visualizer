@@ -16,13 +16,33 @@
     "type": "zoan-mythical",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
-  "firstArc": "marineford",
+  "haki": [
+    "见闻色",
+    "武装色",
+    "霸王色"
+  ],
+  "origin": "南海",
+  "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "前海军元帅，“智将”。",
-  "bio": "战国（Sengoku）前海军元帅，“智将”。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与蒙奇·D·卡普、空、萨卡斯基 (赤犬)、库赞 (青雉)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/sengoku.webp"
+  "bio": "战国在海军元帅任内主持了马林梵多的公开处刑。他与卡普相识多年，也曾照料罗西南迪；退任后，他从罗口中听到了故人的最后选择。",
+  "avatar": "/avatars/sengoku.webp",
+  "reference": {
+    "title": "戰國",
+    "revision": 56307,
+    "debut": 234
+  },
+  "history": [
+    {
+      "chapter": 234,
+      "name": "战国",
+      "description": "在漫画第 234 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "9b340d90bbe89d5c"
+  }
 }

@@ -23,6 +23,22 @@
   "status": "alive",
   "importance": 8,
   "description": "海军大将，代号绿牛。",
-  "bio": "荒牧（Ryokugyu）海军大将，代号绿牛。和之国是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、波鲁萨利诺 (黄猿)、一生 (藤虎)等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/greenbull.webp"
+  "bio": "荒牧在世界会议期间以海军大将身份现身。鬼岛大战后他来到和之国，桃之助和家臣迎战，红发香克斯的介入改变了局面。",
+  "avatar": "/avatars/greenbull.webp",
+  "reference": {
+    "title": "荒卷",
+    "revision": 53462,
+    "debut": 905
+  },
+  "history": [
+    {
+      "chapter": 905,
+      "name": "绿牛",
+      "description": "在漫画第 905 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "eda53e53123346ef"
+  }
 }

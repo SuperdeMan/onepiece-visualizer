@@ -16,13 +16,32 @@
     "type": "zoan-ancient",
     "awakened": false
   },
-  "haki": [],
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
   "origin": null,
   "firstArc": "wano",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "百兽海贼团大看板之首，“炎灾”烬。",
-  "bio": "烬（King）百兽海贼团大看板之首，“炎灾”烬。罗格镇/东海篇是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、奎因、杰克、X·德雷克等形成同船、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/king.webp"
+  "bio": "烬在逃离实验设施时与凯多相遇，此后成为百兽海贼团的大看板。他在鬼岛迎战索隆，露娜利亚族的体质也是这场战斗的关键。",
+  "avatar": "/avatars/king.webp",
+  "reference": {
+    "title": "KING",
+    "revision": 56326,
+    "debut": 925
+  },
+  "history": [
+    {
+      "chapter": 925,
+      "name": "烬",
+      "description": "在漫画第 925 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "561fb74e5e27e852"
+  }
 }

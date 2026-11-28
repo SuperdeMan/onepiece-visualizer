@@ -24,6 +24,23 @@
   "status": "unknown",
   "importance": 10,
   "description": "大妈海贼团船长，前四皇，“BIG MOM”。",
-  "bio": "夏洛特·玲玲，又称BIG MOM，是前四皇之一，也是夏洛特家族和大妈海贼团的中心。她与卡塔库栗、布琳、克力架、大福等子女构成庞大家族网络，并与路飞、凯多等人发生重大冲突或同盟。图谱中，她代表以血缘、婚姻和恐惧维系的新世界皇帝势力。",
-  "avatar": "/avatars/bigmom.webp"
+  "bio": "夏洛特·玲玲以家族为核心统治托特兰，借婚姻扩大势力。在和之国，她与凯多重新结盟，成为突入鬼岛的海贼与武士共同面对的敌人。",
+  "avatar": "/avatars/bigmom.webp",
+  "reference": {
+    "title": "夏洛特·莉莉",
+    "revision": 52745,
+    "debut": 651,
+    "boxRevision": 45859
+  },
+  "history": [
+    {
+      "chapter": 651,
+      "name": "夏洛特·玲玲",
+      "description": "在漫画第 651 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "dce1ca3486a0e7ee"
+  }
 }

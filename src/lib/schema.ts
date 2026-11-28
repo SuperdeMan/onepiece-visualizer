@@ -40,7 +40,14 @@ export interface HistoryEntry {
 export interface Edition {
   throughChapter: number;
   reviewedOn: string;
-  events: { chapter: number; characters: string[]; title: string; text: string }[];
+  chapterRevisions?: Record<string, number>;
+  events: {
+    chapter: number;
+    characters: string[];
+    title: string;
+    text: string;
+    source?: string;
+  }[];
 }
 
 export interface Character {
@@ -65,8 +72,18 @@ export interface Character {
   bio: string | null;
   avatar: string;
   history?: HistoryEntry[];
-  reference?: { title: string; revision: number; debut?: number };
-  bioCredit?: { kind: 'editorial' | 'minimax'; inputHash: string; model?: string };
+  reference?: {
+    title: string;
+    revision: number;
+    boxRevision?: number;
+    debut?: number;
+  };
+  bioCredit?: {
+    kind: 'editorial' | 'minimax';
+    inputHash: string;
+    model?: string;
+    requestHash?: string;
+  };
   fruitState?: 'none' | 'undisclosed';
   bountyState?: 'undisclosed';
 }
@@ -79,6 +96,7 @@ export interface Relation {
   sinceArc: string;
   chapter?: number;
   evidence?: string;
+  basis?: 'profiles';
 }
 
 export interface Faction {
@@ -95,7 +113,13 @@ export interface Arc {
   chapters: string;
 }
 
-export interface Narrative { kind: 'relation' | 'compare'; ids: string[]; model: string; inputHash: string; text: string; }
+export interface Narrative {
+  kind: 'relation' | 'compare';
+  ids: string[];
+  model: string;
+  inputHash: string;
+  text: string;
+}
 
 export interface ProjectData {
   narratives?: Record<string, Narrative>;

@@ -14,12 +14,36 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路阿拉巴斯坦王国",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "阿拉巴斯坦王国王女，草帽海贼团永远的伙伴。",
-  "bio": "奈菲鲁塔莉·薇薇（Vivi）阿拉巴斯坦王国王女，草帽海贼团永远的伙伴。罗格镇/东海篇是其图谱登场切片，所属线索集中在阿拉巴斯坦王国，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、伊姆、奈菲鲁塔莉·寇布拉、瓦波尔等形成同盟、敌对、家族关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/vivi.webp"
+  "bio": "薇薇为了调查祖国的危机潜入巴洛克工作社，以 Miss Wednesday 的身份出现。草帽一伙护送她返回阿拉巴斯坦，她则在国家与远航伙伴之间作出了选择。",
+  "avatar": "/avatars/vivi.webp",
+  "reference": {
+    "title": "納菲魯塔利·D·薇薇",
+    "revision": 56336,
+    "debut": 103
+  },
+  "history": [
+    {
+      "chapter": 103,
+      "name": "Miss Wednesday",
+      "description": "在漫画第 103 话登场。"
+    },
+    {
+      "chapter": 110,
+      "name": "奈菲鲁塔丽·薇薇",
+      "description": "为调查内战的幕后黑手而潜入巴洛克工作社的公主。",
+      "aliases": [
+        "奈菲鲁塔丽·薇薇"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "eac883f3613da6e2"
+  }
 }

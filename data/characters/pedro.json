@@ -8,17 +8,37 @@
     "pedro"
   ],
   "factions": [
-    "faction-15"
+    "minks"
   ],
-  "bounty": null,
+  "bounty": 382000000,
   "fruit": null,
   "haki": [],
   "origin": null,
   "firstArc": "zou",
-  "lastArc": null,
+  "lastArc": "whole-cake",
   "status": "dead",
   "importance": 6,
   "description": "毛皮族战士，万国篇为伙伴开路。",
-  "bio": "佩德洛（Pedro）毛皮族战士，万国篇为伙伴开路。佐乌是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与犬岚、猫蝮蛇、加洛特、雷藏等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/pedro.webp"
+  "bio": "佩德洛来自佐乌，曾为寻找历史正文而航海。前往托特兰后，他为让草帽一伙成功起航与佩罗斯佩罗交锋，给同伴争取逃生机会。",
+  "avatar": "/avatars/pedro.webp",
+  "reference": {
+    "title": "佩特羅",
+    "revision": 53974,
+    "debut": 805
+  },
+  "history": [
+    {
+      "chapter": 805,
+      "name": "佩德洛",
+      "description": "在漫画第 805 话登场。"
+    },
+    {
+      "chapter": 878,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "32f00dd91b3f9f4c"
+  }
 }

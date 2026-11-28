@@ -8,21 +8,38 @@
     "mr-1-daz-bones"
   ],
   "factions": [
-    "faction-07"
+    "faction-07",
+    "baroque"
   ],
-  "bounty": null,
+  "bounty": 75000000,
   "fruit": {
     "name": "快斩果实",
     "type": "paramecia",
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "西海",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "原巴洛克工作社Mr.1，后与克洛克达尔一同行动。",
-  "bio": "达兹·波尼斯（Daz Bones）原巴洛克工作社Mr.1，后与克洛克达尔一同行动。阿拉巴斯坦是其图谱登场切片，所属线索集中在十字工会，未记录恶魔果实能力。在关系网络中，与克洛克达尔、冯·克雷、加尔·迪诺等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/mr-1-daz-bones.webp"
+  "bio": "达兹·波尼斯在巴洛克工作社使用 Mr.1 的代号。与索隆的对决迫使后者领悟斩铁，越狱后他继续追随克洛克达尔。",
+  "avatar": "/avatars/mr-1-daz-bones.webp",
+  "reference": {
+    "title": "達茲·波涅士",
+    "revision": 40809,
+    "debut": 160
+  },
+  "history": [
+    {
+      "chapter": 160,
+      "name": "达兹·波尼斯",
+      "description": "在漫画第 160 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "e274aac506e16650"
+  }
 }

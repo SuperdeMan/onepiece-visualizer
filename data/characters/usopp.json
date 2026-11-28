@@ -16,12 +16,51 @@
   "bounty": 500000000,
   "fruit": null,
   "haki": [],
-  "origin": "“东方蓝”西罗布村",
+  "origin": "东海·西罗布村",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "草帽海贼团狙击手，自称“GOD·乌索普”。",
-  "bio": "騙人布（Usopp）草帽海贼团狙击手，自称“GOD·乌索普”。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、耶稣布、可雅、羅羅亞·索隆等形成同船、家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/usopp.webp"
+  "bio": "乌索普在西罗布村讲述海上的冒险，以陪伴病中的可雅。真正出海之后，他学着在害怕时仍保护伙伴，并靠狙击本领多次改变战局。",
+  "avatar": "/avatars/usopp.webp",
+  "reference": {
+    "title": "騙人布",
+    "revision": 54075,
+    "debut": 23,
+    "boxRevision": 49386
+  },
+  "fruitState": "none",
+  "history": [
+    {
+      "chapter": 23,
+      "name": "乌索普",
+      "description": "西罗布村的少年，常给可雅讲冒险故事。",
+      "aliases": [
+        "乌索普"
+      ]
+    },
+    {
+      "chapter": 41,
+      "factions": [
+        "faction-01"
+      ]
+    },
+    {
+      "chapter": 435,
+      "bounty": 30000000
+    },
+    {
+      "chapter": 801,
+      "bounty": 200000000
+    },
+    {
+      "chapter": 1058,
+      "bounty": 500000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "5bca9c288391c76a"
+  }
 }

@@ -24,6 +24,22 @@
   "status": "alive",
   "importance": 9,
   "description": "大妈海贼团甜点三将星之首。",
-  "bio": "夏洛特·卡塔库栗（Katakuri）大妈海贼团甜点三将星之首。罗格镇/东海篇是其图谱登场切片，所属线索集中在大妈海贼团，未记录恶魔果实能力。在关系网络中，与夏洛特·玲玲、蒙其·D·魯夫、夏洛特·佩罗斯佩罗、夏洛特·克力架等形成家族、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/katakuri.webp"
+  "bio": "卡塔库栗承担保护夏洛特家族的责任。他在镜世界拦住路飞，两人的交锋从力量压制逐渐变成对彼此意志的认可。",
+  "avatar": "/avatars/katakuri.webp",
+  "reference": {
+    "title": "夏洛特·卡塔克利",
+    "revision": 52181,
+    "debut": 860
+  },
+  "history": [
+    {
+      "chapter": 860,
+      "name": "夏洛特·卡塔库栗",
+      "description": "在漫画第 860 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "42a1e1c214c6edf9"
+  }
 }

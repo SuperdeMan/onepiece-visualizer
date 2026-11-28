@@ -8,17 +8,33 @@
     "kuro"
   ],
   "factions": [
-    "faction-15"
+    "black-cat"
   ],
   "bounty": 16000000,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "东海",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "黑猫海贼团前船长，以管家身份潜伏在西罗布村。",
-  "bio": "克洛（Kuro）黑猫海贼团前船长，以管家身份潜伏在西罗布村。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、亚尔丽塔、克利克、阿龙等形成敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kuro.webp"
+  "bio": "克洛隐藏海贼身份，在可雅家中担任管家。他策划袭击村庄、夺取财产，乌索普与路飞的介入破坏了他的计划。",
+  "avatar": "/avatars/kuro.webp",
+  "reference": {
+    "title": "克洛",
+    "revision": 53391,
+    "debut": 23
+  },
+  "history": [
+    {
+      "chapter": 23,
+      "name": "克拉巴特尔",
+      "description": "在漫画第 23 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "84c8ab7e8d196fa3"
+  }
 }

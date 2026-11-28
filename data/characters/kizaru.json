@@ -17,13 +17,40 @@
     "type": "logia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "北海",
   "firstArc": "sabaody",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "海军大将，闪闪果实能力者。",
-  "bio": "波鲁萨利诺 (黄猿)（Kizaru）海军大将，闪闪果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在海军，未记录恶魔果实能力。在关系网络中，与萨卡斯基 (赤犬)、库赞 (青雉)、一生 (藤虎)、荒牧等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kizaru.webp"
+  "bio": "波鲁萨利诺能化作光，在香波地以压倒性实力追击超新星。在蛋头岛执行命令时，他面对的却包括战桃丸与贝加庞克等旧识。",
+  "avatar": "/avatars/kizaru.webp",
+  "reference": {
+    "title": "波爾薩利諾",
+    "revision": 54151,
+    "debut": 504
+  },
+  "history": [
+    {
+      "chapter": 504,
+      "name": "波鲁萨利诺 (黄猿)",
+      "description": "在漫画第 504 话登场。"
+    },
+    {
+      "chapter": 507,
+      "fruit": {
+        "name": "闪闪果实",
+        "type": "logia",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "5352ce7c32183089"
+  }
 }

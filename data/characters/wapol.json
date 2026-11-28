@@ -17,12 +17,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "伟大航路樱花王国（旧磁鼓王国）",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "原磁鼓王国国王，吞吞果实能力者，现为邪恶黑磁鼓王国国王。",
-  "bio": "瓦波尔（Wapol）原磁鼓王国国王，吞吞果实能力者，现为邪恶黑磁鼓王国国王。罗格镇/东海篇是其图谱登场切片，所属线索集中在未知/其他，未记录恶魔果实能力。在关系网络中，与奈菲鲁塔莉·薇薇、托尼托尼·乔巴、希鲁鲁克、库蕾哈等形成敌对、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/wapol.webp"
+  "bio": "瓦波尔在磁鼓岛统治期间把医疗资源集中在自己手中。试图重新掌权时，他败给保护乔巴和城堡的路飞，后来又卷入世界会议的意外事件。",
+  "avatar": "/avatars/wapol.webp",
+  "reference": {
+    "title": "瓦波爾",
+    "revision": 48571,
+    "debut": 131
+  },
+  "history": [
+    {
+      "chapter": 131,
+      "name": "瓦波尔",
+      "description": "在漫画第 131 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "55e0ac68d0587017"
+  }
 }

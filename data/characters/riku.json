@@ -20,6 +20,22 @@
   "status": "alive",
   "importance": 6,
   "description": "德雷斯罗萨原国王，曾被多弗朗明哥陷害而下台。",
-  "bio": "力库王（Riku）德雷斯罗萨原国王，曾被多弗朗明哥陷害而下台。罗格镇/东海篇是其图谱登场切片，所属线索集中在德雷斯罗萨，未记录恶魔果实能力。在关系网络中，与维奥莱特、蕾贝卡、居鲁士等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/riku.webp"
+  "bio": "力库王被多弗朗明哥操纵，失去了德雷斯罗萨王位和民众的信任。在鸟笼之中，他再次向国民发声，等待这场统治被终结。",
+  "avatar": "/avatars/riku.webp",
+  "reference": {
+    "title": "利克·德爾多三世",
+    "revision": 55512,
+    "debut": 706
+  },
+  "history": [
+    {
+      "chapter": 706,
+      "name": "力库王",
+      "description": "在漫画第 706 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "5d9c9e4557f2c4ed"
+  }
 }

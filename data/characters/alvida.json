@@ -8,7 +8,7 @@
     "alvida"
   ],
   "factions": [
-    "faction-15"
+    "faction-07"
   ],
   "bounty": 5000000,
   "fruit": {
@@ -17,12 +17,28 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "东海",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "路飞出海初期遭遇的海贼，后与巴基结盟。",
-  "bio": "亚尔丽塔是路飞出海初期遭遇的海贼之一，后来与巴基形成同盟关系。她在图谱中主要承担东海篇早期敌对节点的作用，与路飞、克洛、克利克、阿龙等人物共同构成草帽团起航阶段的海贼压力。虽然重要性不及四皇与大将，她仍是路飞冒险开局的标志性对手。",
-  "avatar": "/avatars/alvida.webp"
+  "bio": "亚尔丽塔原本让克比留在自己船上做杂役。路飞的出现结束了这段生活，她随后与巴基同行，并在罗格镇再次遇见路飞。",
+  "avatar": "/avatars/alvida.webp",
+  "reference": {
+    "title": "亞爾麗塔",
+    "revision": 53106,
+    "debut": 2
+  },
+  "history": [
+    {
+      "chapter": 2,
+      "name": "亚尔丽塔",
+      "description": "在漫画第 2 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "c4b89d0033057ff6"
+  }
 }

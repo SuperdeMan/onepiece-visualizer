@@ -10,19 +10,38 @@
   "factions": [
     "faction-11"
   ],
-  "bounty": null,
+  "bounty": 222000000,
   "fruit": {
     "name": "龙龙果实·古代种·异特龙形态",
     "type": "zoan-ancient",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "北海",
   "firstArc": "sabaody",
   "lastArc": null,
   "status": "alive",
   "importance": 6,
   "description": "超新星之一，曾潜伏于百兽海贼团。",
-  "bio": "X·德雷克（X Drake）超新星之一，曾潜伏于百兽海贼团。香波地诸岛是其图谱登场切片，所属线索集中在百兽海贼团，未记录恶魔果实能力。在关系网络中，与凯多、烬、奎因、杰克等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/x-drake.webp"
+  "bio": "德雷克以海贼身份活动，实际属于海军秘密部队 SWORD。潜伏百兽阵营的身份遭到怀疑后，他在鬼岛转而请求与路飞一方共同作战。",
+  "avatar": "/avatars/x-drake.webp",
+  "reference": {
+    "title": "X·多雷古",
+    "revision": 53406,
+    "debut": 498
+  },
+  "history": [
+    {
+      "chapter": 498,
+      "name": "X·德雷克",
+      "description": "在漫画第 498 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6e1eeac8d8e525e5"
+  }
 }

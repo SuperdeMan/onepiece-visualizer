@@ -13,12 +13,28 @@
   "bounty": 200000000,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "南海",
   "firstArc": "sabaody",
   "lastArc": null,
   "status": "unknown",
   "importance": 8,
   "description": "基德海贼团战斗员，“杀戮武人”。",
-  "bio": "基拉（Killer）基德海贼团战斗员，“杀戮武人”。罗格镇/东海篇是其图谱登场切片，所属线索集中在基德海贼团，未记录恶魔果实能力。在关系网络中，与尤斯塔斯·基德、特拉法尔加·D·瓦铁尔·罗、乔艾莉·波妮、卡彭·贝基等形成同船、对手关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/killer.webp"
+  "bio": "基拉是基德最信任的伙伴。来到和之国后，他被迫以镰藏的身份行动，和基德重逢后又在鬼岛迎战把伤害转移给船长的霍金斯。",
+  "avatar": "/avatars/killer.webp",
+  "reference": {
+    "title": "奇拉",
+    "revision": 55780,
+    "debut": 498
+  },
+  "history": [
+    {
+      "chapter": 498,
+      "name": "基拉",
+      "description": "在漫画第 498 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "411c15e9331c5057"
+  }
 }

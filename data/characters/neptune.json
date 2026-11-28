@@ -13,12 +13,28 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "鱼人岛·龙宫王国",
   "firstArc": "fishman-island",
   "lastArc": null,
   "status": "alive",
   "importance": 7,
   "description": "龙宫王国国王，被称作“海神”，白星的父亲。",
-  "bio": "尼普顿（Neptune）龙宫王国国王，被称作“海神”，白星的父亲。罗格镇/东海篇是其图谱登场切片，所属线索集中在龙宫王国，未记录恶魔果实能力。在关系网络中，与白星、费舍尔·泰格等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/neptune.webp"
+  "bio": "尼普顿统治龙宫王国，也是白星的父亲。他面对的不只有鱼人海贼的政变，还有怎样延续乙姬希望鱼人与人类共处的心愿。",
+  "avatar": "/avatars/neptune.webp",
+  "reference": {
+    "title": "尼普頓",
+    "revision": 47804,
+    "debut": 611
+  },
+  "history": [
+    {
+      "chapter": 611,
+      "name": "尼普顿",
+      "description": "在漫画第 611 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "957fb005922840b2"
+  }
 }

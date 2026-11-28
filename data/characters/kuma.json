@@ -18,12 +18,47 @@
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "南海·索尔贝王国",
   "firstArc": "skypiea",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "前王下七武海，革命军干部，被改造为和平主义者。",
-  "bio": "巴索罗米·熊（Kuma）前王下七武海，革命军干部，被改造为和平主义者。罗格镇/东海篇是其图谱登场切片，所属线索集中在革命军，未记录恶魔果实能力。在关系网络中，与蒙奇·D·龙、乔艾莉·波妮、杰加尔西亚·萨坦圣、萨博等形成同盟、家族、敌对关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/kuma.webp"
+  "bio": "熊曾与革命军同行，也是波妮的养父。为了给女儿换取治疗机会，他接受贝加庞克的改造与世界政府的条件；这些选择的代价在蛋头岛逐渐揭晓。",
+  "avatar": "/avatars/kuma.webp",
+  "reference": {
+    "title": "巴索羅繆·大熊",
+    "revision": 56653,
+    "debut": 233
+  },
+  "history": [
+    {
+      "chapter": 233,
+      "name": "巴索罗缪·熊",
+      "description": "受世界政府召集，在七武海会议现身。",
+      "aliases": [
+        "巴索罗缪·熊"
+      ]
+    },
+    {
+      "chapter": 484,
+      "fruit": {
+        "name": "肉球果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    },
+    {
+      "chapter": 1102,
+      "name": "巴索罗缪·熊",
+      "description": "为波妮接受治疗而签下改造条件，留下过去的记忆。",
+      "aliases": [
+        "巴索罗缪·熊"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "e2b1af22080f1b3f"
+  }
 }

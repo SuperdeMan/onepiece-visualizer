@@ -1,0 +1,637 @@
+{
+  "baseline": "0a91435",
+  "records": [
+    {
+      "id": "doflamingo",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53907
+    },
+    {
+      "id": "enel",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 49880
+    },
+    {
+      "id": "franky",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53401
+    },
+    {
+      "id": "fujitora",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56420
+    },
+    {
+      "id": "garp",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54699
+    },
+    {
+      "id": "greenbull",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53462
+    },
+    {
+      "id": "hancock",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53629
+    },
+    {
+      "id": "hawkins",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55762
+    },
+    {
+      "id": "hiriluk",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 40916
+    },
+    {
+      "id": "imu",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56947
+    },
+    {
+      "id": "ivankov",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54028
+    },
+    {
+      "id": "jabra",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 52017
+    },
+    {
+      "id": "jack",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53997
+    },
+    {
+      "id": "jinbe",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54011
+    },
+    {
+      "id": "jozu",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54062
+    },
+    {
+      "id": "jupiter",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54322
+    },
+    {
+      "id": "kaido",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56042
+    },
+    {
+      "id": "kaku",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54619
+    },
+    {
+      "id": "kalifa",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 50334
+    },
+    {
+      "id": "kanjuro",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55855
+    },
+    {
+      "id": "katakuri",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 52181
+    },
+    {
+      "id": "kid",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56680
+    },
+    {
+      "id": "killer",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55780
+    },
+    {
+      "id": "kinemon",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54143
+    },
+    {
+      "id": "king",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56326
+    },
+    {
+      "id": "kizaru",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54151
+    },
+    {
+      "id": "kong",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53744
+    },
+    {
+      "id": "kuma",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56653
+    },
+    {
+      "id": "kureha",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 48907
+    },
+    {
+      "id": "law",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56380
+    },
+    {
+      "id": "leo",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 51454
+    },
+    {
+      "id": "lucci",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56276
+    },
+    {
+      "id": "marco",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55196
+    },
+    {
+      "id": "mars",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54316
+    },
+    {
+      "id": "momonosuke",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56980
+    },
+    {
+      "id": "monet",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56344
+    },
+    {
+      "id": "moria",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56952
+    },
+    {
+      "id": "mr-1-daz-bones",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 40809
+    },
+    {
+      "id": "mr-2-bon-clay",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55928
+    },
+    {
+      "id": "mr-3-galdino",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 50199
+    },
+    {
+      "id": "neptune",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 47804
+    },
+    {
+      "id": "nusjuro",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54320
+    },
+    {
+      "id": "oden",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56031
+    },
+    {
+      "id": "orochi",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53385
+    },
+    {
+      "id": "oven",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 51069
+    },
+    {
+      "id": "pell",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54390
+    },
+    {
+      "id": "perona",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55816
+    },
+    {
+      "id": "perospero",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53742
+    },
+    {
+      "id": "pica",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54429
+    },
+    {
+      "id": "pudding",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53071
+    },
+    {
+      "id": "queen",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53994
+    },
+    {
+      "id": "raizo",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 51721
+    },
+    {
+      "id": "rayleigh",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 49860
+    },
+    {
+      "id": "rebecca",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 48507
+    },
+    {
+      "id": "riku",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55512
+    },
+    {
+      "id": "robin",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56381
+    },
+    {
+      "id": "sabo",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56076
+    },
+    {
+      "id": "saturn",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56685
+    },
+    {
+      "id": "sengoku",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56307
+    },
+    {
+      "id": "senor-pink",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 52079
+    },
+    {
+      "id": "shirahoshi",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56975
+    },
+    {
+      "id": "shiryu",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 49610
+    },
+    {
+      "id": "smoker",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 51486
+    },
+    {
+      "id": "smoothie",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 51988
+    },
+    {
+      "id": "spandam",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53819
+    },
+    {
+      "id": "sugar",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 49251
+    },
+    {
+      "id": "tama",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 52509
+    },
+    {
+      "id": "toki",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 51121
+    },
+    {
+      "id": "trebol",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54039
+    },
+    {
+      "id": "viola",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 45364
+    },
+    {
+      "id": "vivi",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 56336
+    },
+    {
+      "id": "wapol",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 48571
+    },
+    {
+      "id": "warcury",
+      "conflicts": [
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 54318
+    },
+    {
+      "id": "whitebeard",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 44088
+    },
+    {
+      "id": "x-drake",
+      "conflicts": [
+        "fruit"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 53406
+    },
+    {
+      "id": "yamato",
+      "conflicts": [
+        "fruit",
+        "firstArc"
+      ],
+      "decision": "rewritten",
+      "referenceRevision": 55861
+    }
+  ]
+}

@@ -16,13 +16,32 @@
     "type": "paramecia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "和之国兔丼",
   "firstArc": "zou",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "赤鞘九侠之一，忍者身份连接佐乌与和之国。",
-  "bio": "雷藏（Raizo）赤鞘九侠之一，忍者身份连接佐乌与和之国。佐乌是其图谱登场切片，所属线索集中在和之国，未记录恶魔果实能力。在关系网络中，与光月御田、光月桃之助、光月日和、光月时等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/raizo.webp"
+  "bio": "雷藏躲在佐乌时，毛皮族即使遭受酷刑也拒绝交出他。回到和之国后，他参与兔碗解放和鬼岛之战，并使用卷卷之术帮助同伴。",
+  "avatar": "/avatars/raizo.webp",
+  "reference": {
+    "title": "雷藏",
+    "revision": 51721,
+    "debut": 817
+  },
+  "history": [
+    {
+      "chapter": 817,
+      "name": "雷藏",
+      "description": "在漫画第 817 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "dbae6d8f1ae6f0e7"
+  }
 }

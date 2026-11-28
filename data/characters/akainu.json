@@ -17,13 +17,40 @@
     "type": "logia",
     "awakened": false
   },
-  "haki": [],
-  "origin": null,
-  "firstArc": "marineford",
+  "haki": [
+    "见闻色",
+    "武装色"
+  ],
+  "origin": "北海",
+  "firstArc": "enies-lobby",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
   "description": "现任海军元帅，岩浆果实能力者。",
-  "bio": "萨卡斯基，又称赤犬，是坚持绝对正义的海军元帅，也是岩浆果实能力者。他与艾斯、白胡子等海贼有直接敌对关系，并与青雉、黄猿、藤虎、绿牛等海军高层构成权力核心。图谱中，他代表海军强硬路线，连接顶上战争、海军内部竞争和新世界秩序的重压。",
-  "avatar": "/avatars/akainu.webp"
+  "bio": "萨卡斯基将彻底的正义贯彻到战场上。在马林梵多，他的追击改变了艾斯与路飞的命运；战争结束后，他又和库赞为海军的下一任元帅一职决斗。",
+  "avatar": "/avatars/akainu.webp",
+  "reference": {
+    "title": "盃",
+    "revision": 55388,
+    "debut": 397
+  },
+  "history": [
+    {
+      "chapter": 397,
+      "name": "萨卡斯基 (赤犬)",
+      "description": "在漫画第 397 话登场。"
+    },
+    {
+      "chapter": 550,
+      "fruit": {
+        "name": "岩浆果实",
+        "type": "logia",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "8dc13840bd3a52fb"
+  }
 }

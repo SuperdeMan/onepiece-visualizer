@@ -8,21 +8,38 @@
     "mr-3-galdino"
   ],
   "factions": [
-    "faction-07"
+    "faction-07",
+    "baroque"
   ],
-  "bounty": null,
+  "bounty": 24000000,
   "fruit": {
     "name": "蜡蜡果实",
     "type": "paramecia",
     "awakened": false
   },
   "haki": [],
-  "origin": null,
+  "origin": "南海",
   "firstArc": "alabasta",
   "lastArc": null,
   "status": "alive",
   "importance": 5,
   "description": "原巴洛克工作社Mr.3，蜡烛果实能力者。",
-  "bio": "加尔·迪诺（Galdino）原巴洛克工作社Mr.3，蜡烛果实能力者。阿拉巴斯坦是其图谱登场切片，所属线索集中在十字工会，未记录恶魔果实能力。在关系网络中，与克洛克达尔、达兹·波尼斯、冯·克雷等形成同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/mr-3-galdino.webp"
+  "bio": "加尔·迪诺凭蜡蜡果实布置陷阱，曾以 Mr.3 的身份追击薇薇。推进城越狱使他与昔日敌人同行，他的蜡制工具也在战场上派上用场。",
+  "avatar": "/avatars/mr-3-galdino.webp",
+  "reference": {
+    "title": "賈爾迪諾",
+    "revision": 50199,
+    "debut": 117
+  },
+  "history": [
+    {
+      "chapter": 117,
+      "name": "加尔·迪诺",
+      "description": "在漫画第 117 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "9dbd335cf0375ff4"
+  }
 }

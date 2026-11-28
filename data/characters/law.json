@@ -9,6 +9,7 @@
     "Trafalgar D. Water Law"
   ],
   "factions": [
+    "faction-13",
     "faction-08"
   ],
   "bounty": 3000000000,
@@ -18,12 +19,40 @@
     "awakened": true
   },
   "haki": [],
-  "origin": null,
+  "origin": "北海·弗雷凡斯",
   "firstArc": "sabaody",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "红心海贼团船长兼船医，手术果实能力者。",
-  "bio": "特拉法尔加·D·瓦铁尔·罗（Law）红心海贼团船长兼船医，手术果实能力者。罗格镇/东海篇是其图谱登场切片，所属线索集中在红心海贼团，未记录恶魔果实能力。在关系网络中，与蒙其·D·魯夫、唐吉诃德·多弗朗明哥、贝波、柯拉松等形成同盟、敌对、同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/law.webp"
+  "bio": "罗为阻止多弗朗明哥而与路飞结成同盟。他的计划既牵动地下交易和四皇势力，也承载着少年时被柯拉松救下的往事。",
+  "avatar": "/avatars/law.webp",
+  "reference": {
+    "title": "托拉法爾加·D·瓦特爾·羅",
+    "revision": 56380,
+    "debut": 498,
+    "boxRevision": 49288
+  },
+  "history": [
+    {
+      "chapter": 498,
+      "name": "特拉法尔加·D·瓦铁尔·罗",
+      "description": "在漫画第 498 话登场。",
+      "factions": [
+        "faction-08"
+      ]
+    },
+    {
+      "chapter": 504,
+      "fruit": {
+        "name": "手术果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "8c8c18307919ccff"
+  }
 }

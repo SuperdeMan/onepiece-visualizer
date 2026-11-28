@@ -25,12 +25,78 @@
     "武装色",
     "霸王色"
   ],
-  "origin": "“东方蓝”的佛夏村",
+  "origin": "东海·哥雅王国风车村",
   "firstArc": "romance-dawn",
   "lastArc": null,
   "status": "alive",
   "importance": 10,
-  "description": "草帽海贼团船长，新四皇之一，橡胶果实能力者，梦想是成为海贼王。",
-  "bio": "蒙其·D·魯夫（Monkey D. Luffy）草帽海贼团船长，新四皇之一，橡胶果实能力者，梦想是成为海贼王。罗格镇/东海篇是其图谱登场切片，所属线索集中在草帽海贼团，拥有橡胶果实。在关系网络中，与羅羅亞·索隆、娜美、騙人布、賓什莫克·香吉士等形成同船关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/luffy.webp"
+  "description": "草帽海贼团船长。为了成为海贼王，他与伙伴一同寻找大秘宝。",
+  "bio": "路飞在风车村受香克斯影响而向往大海，并答应有朝一日归还草帽。出海后，他邀请索隆等人同行，每到一座岛都要在伙伴的愿望与眼前的危机之间作出选择。为了救艾斯，他甚至独自闯入推进城。",
+  "avatar": "/avatars/luffy.webp",
+  "reference": {
+    "title": "蒙其·D·魯夫",
+    "revision": 56233,
+    "debut": 1,
+    "boxRevision": 54566
+  },
+  "history": [
+    {
+      "chapter": 1,
+      "name": "路飞",
+      "description": "受香克斯影响出海，梦想找到大秘宝，成为海贼王。",
+      "factions": [
+        "faction-01"
+      ],
+      "aliases": [
+        "路飞",
+        "草帽小子"
+      ],
+      "fruit": {
+        "name": "橡胶果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    },
+    {
+      "chapter": 96,
+      "bounty": 30000000
+    },
+    {
+      "chapter": 213,
+      "bounty": 100000000
+    },
+    {
+      "chapter": 435,
+      "bounty": 300000000
+    },
+    {
+      "chapter": 601,
+      "bounty": 400000000
+    },
+    {
+      "chapter": 801,
+      "bounty": 500000000
+    },
+    {
+      "chapter": 903,
+      "bounty": 1500000000
+    },
+    {
+      "chapter": 1044,
+      "fruit": {
+        "name": "人人果实·幻兽种·尼卡形态",
+        "type": "zoan-mythical",
+        "awakened": true
+      },
+      "description": "在鬼岛与凯多交战时觉醒，展现尼卡形态。"
+    },
+    {
+      "chapter": 1053,
+      "bounty": 3000000000
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "99210516b84d6f79"
+  }
 }

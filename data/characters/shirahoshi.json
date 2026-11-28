@@ -13,12 +13,28 @@
   "bounty": null,
   "fruit": null,
   "haki": [],
-  "origin": null,
+  "origin": "鱼人岛·龙宫王国",
   "firstArc": "fishman-island",
   "lastArc": null,
   "status": "alive",
   "importance": 9,
   "description": "龙宫王国王女，三大古代兵器之一的“海王”波塞冬。",
-  "bio": "白星（Shirahoshi）龙宫王国王女，三大古代兵器之一的“海王”波塞冬。罗格镇/东海篇是其图谱登场切片，所属线索集中在龙宫王国，未记录恶魔果实能力。在关系网络中，与尼普顿、蒙其·D·魯夫等形成家族、同盟关系，承担连接个人剧情、阵营冲突与篇章推进的节点作用。",
-  "avatar": "/avatars/shirahoshi.webp"
+  "bio": "白星长期躲在硬壳塔以避开追杀。与路飞相遇后，她走出塔门，面对母亲留下的愿望，也逐渐展现与海王类沟通的力量。",
+  "avatar": "/avatars/shirahoshi.webp",
+  "reference": {
+    "title": "白星",
+    "revision": 56975,
+    "debut": 612
+  },
+  "history": [
+    {
+      "chapter": 612,
+      "name": "白星",
+      "description": "在漫画第 612 话登场。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d054f69461110e23"
+  }
 }

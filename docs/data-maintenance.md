@@ -30,7 +30,7 @@ Wiki 名单来自人物的固定出处。前两项输出候选差异。核对来
 
 ## 可选的 MiniMax 生成
 
-模型为 `MiniMax-M3.1-Flash`，通过 MiniMax 国内官方 Anthropic 兼容接口调用。只有离线脚本读取 `MINIMAX_API_KEY`。可使用进程环境或项目忽略的 `.env.local`，也可以通过 `MINIMAX_ENV_FILE` 或 Git 本地配置指定已有环境文件。以下示例仅登记文件路径。
+模型为 `MiniMax-M3.1-Flash`，通过 MiniMax 国内官方 Anthropic 兼容接口调用。只有离线脚本读取 `MINIMAX_API_KEY`。可使用进程环境或项目忽略的 `.env.local`，也可以通过 `MINIMAX_ENV_FILE` 或 Git 本地配置指定已有环境文件。以下示例仅登记文件路径。旧版根目录模板使用的 `ANTHROPIC_API_KEY` 仅适用于早期配置；本版使用 `MINIMAX_API_KEY`。
 
 ```sh
 git config --local onepiece.minimaxEnvFile "/path/to/existing/.env"

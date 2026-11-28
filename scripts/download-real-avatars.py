@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import hashlib
 import sys
 import time
 import urllib.parse
@@ -12,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from PIL import Image
+from portrait_atlas import build_atlas, replace_file
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -117,7 +119,7 @@ def load_json(path: Path, fallback: Any = None) -> Any:
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    replace_file(path, (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
 
 
 def wait_for_rate_limit() -> None:
@@ -249,15 +251,29 @@ def crop_portrait_square(image: Image.Image) -> Image.Image:
     return image.crop((left, 0, left + crop_width, height))
 
 
-def save_webp_avatar(image_bytes: bytes, output_path: Path) -> None:
+def save_webp_avatar(image_bytes: bytes, output_path: Path, crop: list[float] | None = None) -> None:
     image = Image.open(BytesIO(image_bytes))
     square = crop_portrait_square(image)
-    square.thumbnail((SIZE, SIZE), Image.Resampling.LANCZOS)
-    canvas = Image.new("RGBA", (SIZE, SIZE), (248, 250, 252, 0))
-    left = (SIZE - square.width) // 2
-    top = (SIZE - square.height) // 2
-    canvas.alpha_composite(square, (left, top))
-    canvas.save(output_path, "WEBP", quality=88, method=6)
+    if crop:
+        left, top, side = crop
+        if side <= 0 or min(left, top) < 0 or max(left, top) + side > 1.000001:
+            raise ValueError(f"Invalid portrait crop: {crop}")
+        unit = square.width
+        square = square.crop(tuple(round(x * unit) for x in (left, top, left + side, top + side)))
+    canvas = square.resize((SIZE, SIZE), Image.Resampling.LANCZOS)
+    encoded = BytesIO()
+    canvas.save(encoded, "WEBP", quality=88, method=6)
+    replace_file(output_path, encoded.getvalue())
+
+
+def download_portrait(url: str, output: Path, crop: list[float] | None = None) -> None:
+    for attempt in range(3):
+        try:
+            save_webp_avatar(fetch_bytes(url), output, crop)
+            return
+        except (OSError, ValueError):
+            if attempt == 2:
+                raise
 
 
 def merge_failures(existing: list[dict[str, Any]], failures: list[dict[str, Any]], attempted_ids: list[str]) -> list[dict[str, Any]]:
@@ -265,7 +281,7 @@ def merge_failures(existing: list[dict[str, Any]], failures: list[dict[str, Any]
     preserved = [
         record
         for record in existing
-        if not (record.get("stage") == "avatar" and record.get("id") in attempted)
+        if not (record.get("stage") == "avatar" and record.get("assetPath", record.get("id")) in attempted)
     ]
     return preserved + failures
 
@@ -277,7 +293,67 @@ def selected_ids_from_args() -> set[str] | None:
     return None
 
 
+def lookup_wiki_files(names: list[str], revision_date: str | None = None) -> dict:
+    params = {
+        "action": "query", "format": "json", "prop": "imageinfo",
+        "iiprop": "url|sha1|timestamp", "redirects": "1", "iilimit": "1",
+        "titles": "|".join("File:" + name for name in names),
+    }
+    if revision_date:
+        params["iistart"] = revision_date
+    for attempt in range(3):
+        try:
+            query = fetch_json(api_url(params))["query"]
+            break
+        except (OSError, KeyError, ValueError):
+            if attempt == 2:
+                raise
+    aliases = {row["from"]: row["to"] for group in ("normalized", "redirects")
+               for row in query.get(group, [])}
+    pages = {page["title"]: page for page in query.get("pages", {}).values()}
+    result = {}
+    for name in names:
+        title = "File:" + name
+        for _ in range(3):
+            title = aliases.get(title, title)
+        image = (pages.get(title, {}).get("imageinfo") or [{}])[0]
+        if image.get("url"):
+            result[name] = image
+    return result
+
+
+def audit_sources() -> None:
+    sources = load_json(SOURCES_PATH, {})
+    variants = load_json(ROOT / "data" / "portrait-variants.json", [])
+    records = list(sources.items()) + [(v["path"], v) for v in variants]
+    by_date = {}
+    for name, source in records:
+        date = source.get("wikiCheck", {}).get("revisionDate")
+        by_date.setdefault(date, []).append((name, source))
+
+    issues = []
+    for date, items in by_date.items():
+        for start in range(0, len(items), 35):
+            batch = items[start:start + 35]
+            files = lookup_wiki_files([source["wikiFile"] for _, source in batch], date)
+            for name, source in batch:
+                image = files.get(source["wikiFile"])
+                if not image:
+                    issues.append({"asset": name, "issue": "missing-source-file"})
+                elif image["sha1"] != source.get("wikiCheck", {}).get("sha1") or (date and image["timestamp"] != date):
+                    issues.append({"asset": name, "issue": "source-revision-changed"})
+    print(json.dumps({"checked": len(records), "verified": len(records) - len(issues), "issues": issues}, ensure_ascii=False))
+    if issues:
+        raise SystemExit(1)
+
+
 def main() -> None:
+    if "--check-sources" in sys.argv:
+        audit_sources()
+        return
+    if "--atlas-only" in sys.argv:
+        build_atlas()
+        return
     AVATARS_DIR.mkdir(parents=True, exist_ok=True)
     selected_ids = selected_ids_from_args()
     characters = [
@@ -285,6 +361,26 @@ def main() -> None:
         for character in [load_json(path) for path in sorted(CHARACTERS_DIR.glob("*.json"))]
         if selected_ids is None or character["id"] in selected_ids
     ]
+    if selected_ids is not None and selected_ids != {c["id"] for c in characters}:
+        raise ValueError("Unknown character id in --ids")
+    if "--period" in sys.argv:
+        versions = load_json(ROOT / "data" / "portrait-variants.json", [])
+        failures = []
+        attempted = []
+        for variant in versions:
+            if selected_ids is not None and variant["id"] not in selected_ids:
+                continue
+            key = variant["path"]
+            attempted.append(key)
+            try:
+                download_portrait(variant["sourceUrl"], ROOT / "public" / key.lstrip("/"), variant.get("crop"))
+            except Exception as error:
+                failures.append({"id": variant["id"], "assetPath": key, "stage": "avatar", "message": str(error), "at": datetime.now(timezone.utc).isoformat()})
+        write_json(FAILED_PATH, merge_failures(load_json(FAILED_PATH, []), failures, attempted))
+        build_atlas()
+        if failures:
+            raise SystemExit(1)
+        return
     existing_sources = load_json(SOURCES_PATH, {})
     failures: list[dict[str, Any]] = []
     downloaded: list[str] = []
@@ -294,13 +390,23 @@ def main() -> None:
     for character in characters:
         attempted.append(character["id"])
         try:
-            source = resolve_avatar_source(character)
-            image_bytes = fetch_bytes(source.source_url)
-            save_webp_avatar(image_bytes, AVATARS_DIR / f"{character['id']}.webp")
+            previous = existing_sources.get(character["id"], {})
+            source = (AvatarSource(previous["title"], previous["sourceUrl"], previous.get("sourceWidth"), previous.get("sourceHeight"))
+                      if previous.get("sourceUrl") else resolve_avatar_source(character))
+            if not previous.get("wikiCheck"):
+                name = urllib.parse.unquote(source.source_url.split("/revision")[0].rsplit("/", 1)[-1]).replace("_", " ")
+                image = lookup_wiki_files([name]).get(name)
+                if not image:
+                    raise ValueError(f"Cannot verify Wiki file: {name}")
+                previous = {**previous, "wikiFile": name, "wikiCheck": {"date": now[:10], "sha1": image["sha1"]}}
+            output = AVATARS_DIR / (character["id"] + ".webp")
+            download_portrait(source.source_url, output, previous.get("crop"))
             existing_sources[character["id"]] = {
-                "kind": "fandom-pageimage",
+                **previous,
+                "kind": previous.get("kind", "fandom-pageimage"),
                 "title": source.title,
                 "sourceUrl": source.source_url,
+                "localSha256": hashlib.sha256(output.read_bytes()).hexdigest(),
                 "sourceWidth": source.width,
                 "sourceHeight": source.height,
                 "downloadedAt": now,
@@ -326,6 +432,9 @@ def main() -> None:
         "downloadedIds": downloaded,
         "failedIds": [failure["id"] for failure in failures],
     }, ensure_ascii=False, indent=2))
+    build_atlas()
+    if failures:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

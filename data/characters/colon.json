@@ -1,0 +1,55 @@
+{
+  "id": "colon",
+  "name": "科隆",
+  "nameEn": "Colon",
+  "aliases": [
+    "科隆",
+    "柯隆",
+    "可伦",
+    "科伦",
+    "Colon",
+    "colon"
+  ],
+  "factions": [
+    "elbaf-kingdom"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "egghead",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "贾巴和莉普莉的儿子，在艾尔巴夫长大，向往海贼的冒险。",
+  "bio": "科隆曾在红发海贼团停泊时提出同行，后来又主动试探路飞。神之骑士团对孩子们动手后，他带着娜美等人行动，随后被军子挟持，父亲贾巴也因此陷入险境。",
+  "avatar": "/avatars/colon.webp",
+  "reference": {
+    "title": "Colon",
+    "revision": 2138154,
+    "debut": 1076,
+    "language": "en"
+  },
+  "history": [
+    {
+      "chapter": 1076,
+      "name": "科隆",
+      "description": "在艾尔巴夫停泊的红发海贼团旁，央求带自己出海的孩子。",
+      "factions": [
+        "elbaf-kingdom"
+      ],
+      "aliases": [
+        "科隆",
+        "Colon"
+      ]
+    },
+    {
+      "chapter": 1139,
+      "description": "与贾巴、莉普莉组成家庭的孩子。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "63600336d6149862"
+  }
+}

@@ -51,6 +51,7 @@ const limit = Number(arg('limit') ?? 1),
   offset = Number(arg('offset') ?? 0),
   force = process.argv.includes('--force'),
   accept = process.argv.includes('--accept'),
+  reviewPublished = process.argv.includes('--review-published'),
   preview = process.argv.includes('--preview');
 if (
   !Number.isSafeInteger(limit) ||
@@ -72,7 +73,12 @@ const jobs =
   kind === 'bio'
     ? [...new Set(candidates)].map((id) => [id])
     : [[...ids].sort()];
-if (!accept && jobs.length > 10 && !process.argv.includes('--confirm-cost'))
+if (
+  !accept &&
+  !reviewPublished &&
+  jobs.length > 10 &&
+  !process.argv.includes('--confirm-cost')
+)
   throw Error('超过 10 次，请先核定成本并使用 --confirm-cost。');
 function keySource() {
   if (arg('env-file')) return arg('env-file')!;
@@ -101,10 +107,40 @@ for (const job of jobs) {
   const { request, hash } = makeRequest(data, kind, job);
   const key = kind === 'bio' ? 'bio:' + job[0] : narrativeKey(kind, job);
   const char = data.characters.find((c) => c.id === job[0])!;
+  if (reviewPublished) {
+    if (accept || preview || force) throw Error('复核已发布正文须单独执行');
+    await withDataWrite(async () => {
+      const current = await loadProjectData();
+      if (makeRequest(current, kind, job).hash !== hash)
+        throw Error('复核期间依据发生变化');
+      if (kind === 'bio') {
+        const target = current.characters.find((c) => c.id === job[0])!;
+        if (!target.bio || target.bioCredit?.kind !== 'minimax')
+          throw Error('缺少已发布模型文稿 ' + key);
+        target.bioCredit.reviewedInputHash = hash;
+        target.bioCredit.inputHash = biographyHash(target);
+        await writeJson(
+          path.join(projectRoot, 'data/characters', target.id + '.json'),
+          target,
+        );
+      } else {
+        const entry = current.narratives?.[key];
+        if (!entry?.text) throw Error('缺少已发布双人文稿 ' + key);
+        entry.reviewedInputHash = hash;
+        await writeJson(
+          path.join(projectRoot, 'data/narratives.json'),
+          current.narratives,
+        );
+      }
+    });
+    console.log(key + ' · 已复核，原始生成指纹保留');
+    continue;
+  }
   const published =
     kind === 'bio'
-      ? char.bioCredit?.requestHash
-      : data.narratives?.[key]?.inputHash;
+      ? (char.bioCredit?.reviewedInputHash ?? char.bioCredit?.requestHash)
+      : (data.narratives?.[key]?.reviewedInputHash ??
+        data.narratives?.[key]?.inputHash);
   if (!force && !accept && published === hash) {
     console.log(key + ' · 使用已发布文本');
     continue;

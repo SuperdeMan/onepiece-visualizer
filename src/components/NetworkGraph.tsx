@@ -10,7 +10,8 @@ import * as d3 from 'd3';
 import { getGraphPerformanceProfile } from '../lib/graphPerformance';
 import type { Character, Relation } from '../lib/schema';
 import { FACTION_COLORS } from '../data';
-import GraphMarks, { nodeRadius } from './GraphMarks';
+import GraphMarks, { nodeRadius, OverviewPatterns } from './GraphMarks';
+import { overview } from '../lib/portraits';
 
 interface Point extends d3.SimulationNodeDatum {
   id: string;
@@ -40,7 +41,6 @@ interface Props {
   nodes: Character[];
   links: Relation[];
   selected: string | null;
-  historical: boolean;
   onSelect(id: string): void;
 }
 const factionNames = Object.keys(FACTION_COLORS);
@@ -56,7 +56,7 @@ function seed(id: string) {
 }
 
 const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
-  { nodes, links, selected, historical, onSelect },
+  { nodes, links, selected, onSelect },
   ref,
 ) {
   const svg = useRef<SVGSVGElement>(null),
@@ -70,17 +70,17 @@ const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
   const didFit = useRef(false);
   const images = useRef(new Map<string, SVGImageElement>());
   const choose = useRef(onSelect);
+  const [atlasFailed, setAtlasFailed] = useState(false);
   const [hover, setHover] = useState<string | null>(null);
   const active = selected ?? hover;
-  const renderState = useRef({ nodes, links, selected, historical });
+  const renderState = useRef({ nodes, links, selected });
   useLayoutEffect(() => {
     choose.current = onSelect;
-    renderState.current = { nodes, links, selected, historical };
-  }, [nodes, links, selected, historical, onSelect]);
+    renderState.current = { nodes, links, selected };
+  }, [nodes, links, selected, onSelect]);
 
   function refreshPortraits() {
     const state = renderState.current;
-    if (state.historical) return;
     const { w, h } = size.current,
       t = camera.current;
     const available = state.selected
@@ -96,6 +96,12 @@ const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
     const priority = state.nodes
       .filter((n) => {
         if (available && !available.has(n.id)) return false;
+        if (
+          n.id !== state.selected &&
+          (nodeRadius(n) * 2 - 4) * t.k * window.devicePixelRatio <=
+            overview.size
+        )
+          return false;
         const p = points.current.get(n.id);
         if (!p) return false;
         const x = t.applyX(p.x),
@@ -115,7 +121,8 @@ const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
           : profile.desktopPortraits;
     for (const n of priority.slice(0, limit)) {
       const img = images.current.get(n.id);
-      if (img && !img.hasAttribute('href')) img.setAttribute('href', n.avatar);
+      if (img && img.getAttribute('href') !== n.avatar)
+        img.setAttribute('href', n.avatar);
     }
     svg.current?.classList.toggle('zoomed', t.k >= 1.35);
   }
@@ -238,7 +245,9 @@ const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
       cache = points.current;
     images.current = new Map(
       Array.from(
-        el.querySelectorAll<SVGImageElement>('[data-node-id] image'),
+        el.querySelectorAll<SVGImageElement>(
+          '[data-node-id] > .portrait-detail',
+        ),
         (img) => [img.parentElement!.getAttribute('data-node-id')!, img],
       ),
     );
@@ -417,6 +426,14 @@ const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
       aria-label="可缩放的人物关系海图"
     >
       <defs>
+        <image
+          id="overview-portraits"
+          onError={() => setAtlasFailed(true)}
+          href={overview.url}
+          width={overview.width}
+          height={overview.height}
+        />
+        <OverviewPatterns />
         <clipPath id="portrait-mask" clipPathUnits="objectBoundingBox">
           <circle cx=".5" cy=".5" r=".5" />
         </clipPath>
@@ -425,7 +442,7 @@ const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
         <GraphMarks
           nodes={nodes}
           links={links}
-          historical={historical}
+          fallbackToFiles={atlasFailed}
           choose={choose}
           hover={setHover}
         />

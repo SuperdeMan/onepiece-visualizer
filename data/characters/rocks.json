@@ -1,0 +1,62 @@
+{
+  "id": "rocks",
+  "name": "洛克斯·D·吉贝克",
+  "nameEn": "Rocks D. Xebec",
+  "aliases": [
+    "洛克斯·D·吉贝克",
+    "洛克斯",
+    "洛克斯·D·吉貝克",
+    "吉贝克",
+    "Rocks D. Xebec",
+    "rocks"
+  ],
+  "factions": [
+    "rocks-pirates"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [
+    "武装色",
+    "霸王色"
+  ],
+  "origin": "西海·神之谷",
+  "firstArc": "wano",
+  "lastArc": "elbaf",
+  "status": "dead",
+  "importance": 9,
+  "description": "洛克斯海贼团船长，曾招揽哈拉尔德，神之谷事件的核心人物。",
+  "bio": "洛克斯希望哈拉尔德加入自己的阵营，屡次拜访艾尔巴夫。年幼的洛基反过来想登上他的船，却一次次被拒绝。巨人王家的回忆将他的行踪与神之谷的结局接在了一起。",
+  "avatar": "/avatars/rocks.webp",
+  "reference": {
+    "title": "洛克斯·D·吉貝克",
+    "revision": 53786,
+    "debut": 957
+  },
+  "history": [
+    {
+      "chapter": 957,
+      "name": "洛克斯·D·吉贝克",
+      "description": "战国向海兵们回顾了洛克斯海贼团的历史。",
+      "factions": [
+        "rocks-pirates"
+      ],
+      "aliases": [
+        "洛克斯·D·吉贝克",
+        "Rocks D. Xebec"
+      ],
+      "status": "dead"
+    },
+    {
+      "chapter": 1154,
+      "description": "艾尔巴夫的回忆揭示，与哈拉尔德有往来的洛克斯是蒂奇的父亲。"
+    },
+    {
+      "chapter": 1166,
+      "status": "dead"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "7ac99d4f111b2cf0"
+  }
+}

@@ -31,10 +31,20 @@
       "chapter": 921,
       "name": "狂死郎",
       "description": "在漫画第 921 话登场。"
+    },
+    {
+      "chapter": 973,
+      "name": "传次郎",
+      "aliases": [
+        "传次郎",
+        "Denjiro",
+        "狂死郎"
+      ],
+      "description": "狂死郎便是旧日家臣传次郎，他曾以这重身份保护日和。"
     }
   ],
   "bioCredit": {
     "kind": "editorial",
-    "inputHash": "2ceb1d357a55170f"
+    "inputHash": "43c2ae0e787a38f0"
   }
 }

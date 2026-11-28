@@ -1,0 +1,628 @@
+{
+  "tileSize": 64,
+  "columns": 16,
+  "rows": 15,
+  "imageHash": "257fc4941b77bc8e74fcbba4059465109acd55b66da28630a3d606a23e3174a3",
+  "inputHash": "f0e676e8f79e39e696091a36963891f1db1a13b88554f2464b9e9a71361edf04",
+  "paths": [
+    "/avatars/ace.webp",
+    "/avatars/akainu.webp",
+    "/avatars/alvida.webp",
+    "/avatars/aokiji.webp",
+    "/avatars/apoo.webp",
+    "/avatars/arlong.webp",
+    "/avatars/ashura-doji.webp",
+    "/avatars/bartolomeo.webp",
+    "/avatars/beckman.webp",
+    "/avatars/bege.webp",
+    "/avatars/bepo.webp",
+    "/avatars/bigmom.webp",
+    "/avatars/blackbeard.webp",
+    "/avatars/blueno.webp",
+    "/avatars/bonney.webp",
+    "/avatars/brogy.webp",
+    "/avatars/brook.webp",
+    "/avatars/buggy.webp",
+    "/avatars/caesar-clown.webp",
+    "/avatars/camie.webp",
+    "/avatars/carrot.webp",
+    "/avatars/cavendish.webp",
+    "/avatars/chopper.webp",
+    "/avatars/cobra.webp",
+    "/avatars/colon.webp",
+    "/avatars/corazon.webp",
+    "/avatars/cracker.webp",
+    "/avatars/crocodile.webp",
+    "/avatars/daifuku.webp",
+    "/avatars/dalton.webp",
+    "/avatars/denjiro.webp",
+    "/avatars/diamante.webp",
+    "/avatars/doflamingo.webp",
+    "/avatars/don-krieg.webp",
+    "/avatars/dorry.webp",
+    "/avatars/dragon.webp",
+    "/avatars/duval.webp",
+    "/avatars/enel.webp",
+    "/avatars/fisher-tiger.webp",
+    "/avatars/franky.webp",
+    "/avatars/fujitora.webp",
+    "/avatars/gaban.webp",
+    "/avatars/gan-fall.webp",
+    "/avatars/garling.webp",
+    "/avatars/garp.webp",
+    "/avatars/gerd.webp",
+    "/avatars/goldberg.webp",
+    "/avatars/greenbull.webp",
+    "/avatars/gunko.webp",
+    "/avatars/hajrudin.webp",
+    "/avatars/hancock.webp",
+    "/avatars/harald.webp",
+    "/avatars/hatchan.webp",
+    "/avatars/hawkins.webp",
+    "/avatars/helmeppo.webp",
+    "/avatars/hiriluk.webp",
+    "/avatars/hiyori.webp",
+    "/avatars/hody-jones.webp",
+    "/avatars/hogback.webp",
+    "/avatars/iceburg.webp",
+    "/avatars/igaram.webp",
+    "/avatars/imu.webp",
+    "/avatars/inuarashi.webp",
+    "/avatars/ivankov.webp",
+    "/avatars/izo.webp",
+    "/avatars/jabra.webp",
+    "/avatars/jack.webp",
+    "/avatars/jarul.webp",
+    "/avatars/jinbe.webp",
+    "/avatars/jozu.webp",
+    "/avatars/jupiter.webp",
+    "/avatars/kaido.webp",
+    "/avatars/kaku.webp",
+    "/avatars/kalgara.webp",
+    "/avatars/kalifa.webp",
+    "/avatars/kanjuro.webp",
+    "/avatars/katakuri.webp",
+    "/avatars/kawamatsu.webp",
+    "/avatars/kaya.webp",
+    "/avatars/kid.webp",
+    "/avatars/killer.webp",
+    "/avatars/killingham.webp",
+    "/avatars/kinemon.webp",
+    "/avatars/king.webp",
+    "/avatars/kizaru.webp",
+    "/avatars/koala.webp",
+    "/avatars/koby.webp",
+    "/avatars/kohza.webp",
+    "/avatars/kokoro.webp",
+    "/avatars/kong.webp",
+    "/avatars/kuina.webp",
+    "/avatars/kuma.webp",
+    "/avatars/kureha.webp",
+    "/avatars/kuro.webp",
+    "/avatars/kyros.webp",
+    "/avatars/law.webp",
+    "/avatars/leo.webp",
+    "/avatars/lilith.webp",
+    "/avatars/loki.webp",
+    "/avatars/lucci.webp",
+    "/avatars/luffy.webp",
+    "/avatars/marco.webp",
+    "/avatars/mars.webp",
+    "/avatars/mihawk.webp",
+    "/avatars/momonosuke.webp",
+    "/avatars/monet.webp",
+    "/avatars/moria.webp",
+    "/avatars/mr-1-daz-bones.webp",
+    "/avatars/mr-2-bon-clay.webp",
+    "/avatars/mr-3-galdino.webp",
+    "/avatars/nami.webp",
+    "/avatars/nekomamushi.webp",
+    "/avatars/neptune.webp",
+    "/avatars/noland.webp",
+    "/avatars/nusjuro.webp",
+    "/avatars/oden.webp",
+    "/avatars/orochi.webp",
+    "/avatars/oven.webp",
+    "/avatars/paulie.webp",
+    "/avatars/pedro.webp",
+    "/avatars/pell.webp",
+    "/avatars/period/akainu-pre.webp",
+    "/avatars/period/aokiji-pre.webp",
+    "/avatars/period/apoo-pre.webp",
+    "/avatars/period/beckman-early.webp",
+    "/avatars/period/bege-pre.webp",
+    "/avatars/period/bigmom-shadow.webp",
+    "/avatars/period/blackbeard-pre.webp",
+    "/avatars/period/blueno-pre.webp",
+    "/avatars/period/bonney-pre.webp",
+    "/avatars/period/brook-pre.webp",
+    "/avatars/period/buggy-pre.webp",
+    "/avatars/period/camie-pre.webp",
+    "/avatars/period/chopper-pre.webp",
+    "/avatars/period/cobra-pre.webp",
+    "/avatars/period/fisher-tiger-memory.webp",
+    "/avatars/period/franky-pre.webp",
+    "/avatars/period/gaban-cadet.webp",
+    "/avatars/period/gaban-young.webp",
+    "/avatars/period/garp-mask.webp",
+    "/avatars/period/hawkins-pre.webp",
+    "/avatars/period/helmeppo-cadet.webp",
+    "/avatars/period/helmeppo-pre.webp",
+    "/avatars/period/igaram-pre.webp",
+    "/avatars/period/izo-pre.webp",
+    "/avatars/period/jabra-pre.webp",
+    "/avatars/period/jarul-early.webp",
+    "/avatars/period/kaku-pre.webp",
+    "/avatars/period/kalifa-pre.webp",
+    "/avatars/period/kid-pre.webp",
+    "/avatars/period/killer-pre.webp",
+    "/avatars/period/koala-child.webp",
+    "/avatars/period/koby-cadet.webp",
+    "/avatars/period/koby-pre.webp",
+    "/avatars/period/kohza-pre.webp",
+    "/avatars/period/law-pre.webp",
+    "/avatars/period/lucci-pre.webp",
+    "/avatars/period/luffy-pre.webp",
+    "/avatars/period/marco-pre.webp",
+    "/avatars/period/momonosuke-child.webp",
+    "/avatars/period/nami-pre.webp",
+    "/avatars/period/paulie-pre.webp",
+    "/avatars/period/perona-pre.webp",
+    "/avatars/period/pudding-early.webp",
+    "/avatars/period/rayleigh-young.webp",
+    "/avatars/period/robin-agent.webp",
+    "/avatars/period/robin-pre.webp",
+    "/avatars/period/rocks-shadow.webp",
+    "/avatars/period/sabo-child.webp",
+    "/avatars/period/sanji-pre.webp",
+    "/avatars/period/saul-ohara.webp",
+    "/avatars/period/sengoku-pre.webp",
+    "/avatars/period/shamrock-cloak.webp",
+    "/avatars/period/shanks-early.webp",
+    "/avatars/period/smoker-pre.webp",
+    "/avatars/period/spandam-pre.webp",
+    "/avatars/period/stansen-pre.webp",
+    "/avatars/period/tashigi-pre.webp",
+    "/avatars/period/usopp-pre.webp",
+    "/avatars/period/vegapunk-shadow.webp",
+    "/avatars/period/vivi-agent.webp",
+    "/avatars/period/vivi-pre.webp",
+    "/avatars/period/wapol-pre.webp",
+    "/avatars/period/x-drake-pre.webp",
+    "/avatars/period/yasopp-early.webp",
+    "/avatars/period/zoro-pre.webp",
+    "/avatars/perona.webp",
+    "/avatars/perospero.webp",
+    "/avatars/pica.webp",
+    "/avatars/pudding.webp",
+    "/avatars/queen.webp",
+    "/avatars/raizo.webp",
+    "/avatars/rayleigh.webp",
+    "/avatars/rebecca.webp",
+    "/avatars/riku.webp",
+    "/avatars/ripley.webp",
+    "/avatars/road.webp",
+    "/avatars/robin.webp",
+    "/avatars/rocks.webp",
+    "/avatars/roger.webp",
+    "/avatars/ryuma.webp",
+    "/avatars/sabo.webp",
+    "/avatars/sai.webp",
+    "/avatars/sanji.webp",
+    "/avatars/saturn.webp",
+    "/avatars/saul.webp",
+    "/avatars/sengoku.webp",
+    "/avatars/senor-pink.webp",
+    "/avatars/shamrock.webp",
+    "/avatars/shanks.webp",
+    "/avatars/shirahoshi.webp",
+    "/avatars/shiryu.webp",
+    "/avatars/smoker.webp",
+    "/avatars/smoothie.webp",
+    "/avatars/sommers.webp",
+    "/avatars/spandam.webp",
+    "/avatars/stansen.webp",
+    "/avatars/sugar.webp",
+    "/avatars/tama.webp",
+    "/avatars/tashigi.webp",
+    "/avatars/toki.webp",
+    "/avatars/tom.webp",
+    "/avatars/trebol.webp",
+    "/avatars/usopp.webp",
+    "/avatars/vegapunk.webp",
+    "/avatars/vergo.webp",
+    "/avatars/viola.webp",
+    "/avatars/vivi.webp",
+    "/avatars/wapol.webp",
+    "/avatars/warcury.webp",
+    "/avatars/whitebeard.webp",
+    "/avatars/wyper.webp",
+    "/avatars/x-drake.webp",
+    "/avatars/yamato.webp",
+    "/avatars/yasopp.webp",
+    "/avatars/zeff.webp",
+    "/avatars/zoro.webp"
+  ],
+  "variants": {
+    "akainu": [
+      {
+        "through": 7,
+        "tile": 121
+      }
+    ],
+    "aokiji": [
+      {
+        "through": 7,
+        "tile": 122
+      }
+    ],
+    "apoo": [
+      {
+        "through": 7,
+        "tile": 123
+      }
+    ],
+    "beckman": [
+      {
+        "through": 2,
+        "tile": 124
+      }
+    ],
+    "bege": [
+      {
+        "through": 7,
+        "tile": 125
+      }
+    ],
+    "bigmom": [
+      {
+        "through": 11,
+        "tile": 126
+      }
+    ],
+    "blackbeard": [
+      {
+        "through": 7,
+        "tile": 127
+      }
+    ],
+    "blueno": [
+      {
+        "through": 7,
+        "tile": 128
+      }
+    ],
+    "bonney": [
+      {
+        "through": 7,
+        "tile": 129
+      }
+    ],
+    "brook": [
+      {
+        "through": 7,
+        "tile": 130
+      }
+    ],
+    "buggy": [
+      {
+        "through": 7,
+        "tile": 131
+      }
+    ],
+    "camie": [
+      {
+        "through": 7,
+        "tile": 132
+      }
+    ],
+    "chopper": [
+      {
+        "through": 7,
+        "tile": 133
+      }
+    ],
+    "cobra": [
+      {
+        "through": 7,
+        "tile": 134
+      }
+    ],
+    "fisher-tiger": [
+      {
+        "through": 7,
+        "tile": 135
+      }
+    ],
+    "franky": [
+      {
+        "through": 7,
+        "tile": 136
+      }
+    ],
+    "gaban": [
+      {
+        "through": 12,
+        "tile": 137
+      },
+      {
+        "through": 14,
+        "tile": 138
+      }
+    ],
+    "garp": [
+      {
+        "through": 3,
+        "tile": 139
+      }
+    ],
+    "hawkins": [
+      {
+        "through": 7,
+        "tile": 140
+      }
+    ],
+    "helmeppo": [
+      {
+        "through": 3,
+        "tile": 141
+      },
+      {
+        "through": 7,
+        "tile": 142
+      }
+    ],
+    "igaram": [
+      {
+        "through": 7,
+        "tile": 143
+      }
+    ],
+    "izo": [
+      {
+        "through": 7,
+        "tile": 144
+      }
+    ],
+    "jabra": [
+      {
+        "through": 7,
+        "tile": 145
+      }
+    ],
+    "jarul": [
+      {
+        "through": 14,
+        "tile": 146
+      }
+    ],
+    "kaku": [
+      {
+        "through": 7,
+        "tile": 147
+      }
+    ],
+    "kalifa": [
+      {
+        "through": 7,
+        "tile": 148
+      }
+    ],
+    "kid": [
+      {
+        "through": 7,
+        "tile": 149
+      }
+    ],
+    "killer": [
+      {
+        "through": 7,
+        "tile": 150
+      }
+    ],
+    "koala": [
+      {
+        "through": 9,
+        "tile": 151
+      }
+    ],
+    "koby": [
+      {
+        "through": 3,
+        "tile": 152
+      },
+      {
+        "through": 7,
+        "tile": 153
+      }
+    ],
+    "kohza": [
+      {
+        "through": 7,
+        "tile": 154
+      }
+    ],
+    "law": [
+      {
+        "through": 7,
+        "tile": 155
+      }
+    ],
+    "lucci": [
+      {
+        "through": 7,
+        "tile": 156
+      }
+    ],
+    "luffy": [
+      {
+        "through": 7,
+        "tile": 157
+      }
+    ],
+    "marco": [
+      {
+        "through": 7,
+        "tile": 158
+      }
+    ],
+    "momonosuke": [
+      {
+        "through": 12,
+        "tile": 159
+      }
+    ],
+    "nami": [
+      {
+        "through": 7,
+        "tile": 160
+      }
+    ],
+    "paulie": [
+      {
+        "through": 7,
+        "tile": 161
+      }
+    ],
+    "perona": [
+      {
+        "through": 7,
+        "tile": 162
+      }
+    ],
+    "pudding": [
+      {
+        "through": 11,
+        "tile": 163
+      }
+    ],
+    "rayleigh": [
+      {
+        "through": 5,
+        "tile": 164
+      }
+    ],
+    "robin": [
+      {
+        "through": 2,
+        "tile": 165
+      },
+      {
+        "through": 7,
+        "tile": 166
+      }
+    ],
+    "rocks": [
+      {
+        "through": 14,
+        "tile": 167
+      }
+    ],
+    "sabo": [
+      {
+        "through": 9,
+        "tile": 168
+      }
+    ],
+    "sanji": [
+      {
+        "through": 7,
+        "tile": 169
+      }
+    ],
+    "saul": [
+      {
+        "through": 14,
+        "tile": 170
+      }
+    ],
+    "sengoku": [
+      {
+        "through": 7,
+        "tile": 171
+      }
+    ],
+    "shamrock": [
+      {
+        "through": 14,
+        "tile": 172
+      }
+    ],
+    "shanks": [
+      {
+        "through": 2,
+        "tile": 173
+      }
+    ],
+    "smoker": [
+      {
+        "through": 7,
+        "tile": 174
+      }
+    ],
+    "spandam": [
+      {
+        "through": 7,
+        "tile": 175
+      }
+    ],
+    "stansen": [
+      {
+        "through": 7,
+        "tile": 176
+      }
+    ],
+    "tashigi": [
+      {
+        "through": 7,
+        "tile": 177
+      }
+    ],
+    "usopp": [
+      {
+        "through": 7,
+        "tile": 178
+      }
+    ],
+    "vegapunk": [
+      {
+        "through": 13,
+        "tile": 179
+      }
+    ],
+    "vivi": [
+      {
+        "through": 2,
+        "tile": 180
+      },
+      {
+        "through": 7,
+        "tile": 181
+      }
+    ],
+    "wapol": [
+      {
+        "through": 7,
+        "tile": 182
+      }
+    ],
+    "x-drake": [
+      {
+        "through": 7,
+        "tile": 183
+      }
+    ],
+    "yasopp": [
+      {
+        "through": 2,
+        "tile": 184
+      }
+    ],
+    "zoro": [
+      {
+        "through": 7,
+        "tile": 185
+      }
+    ]
+  }
+}

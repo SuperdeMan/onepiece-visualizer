@@ -1,0 +1,73 @@
+{
+  "id": "gaban",
+  "name": "斯考巴·贾巴",
+  "nameEn": "Scopper Gaban",
+  "aliases": [
+    "斯考巴·贾巴",
+    "贾巴",
+    "斯克巴·贾巴",
+    "斯巴克·贾巴",
+    "海贼王的左腕",
+    "Scopper Gaban",
+    "gaban",
+    "斯克巴·賈巴"
+  ],
+  "factions": [
+    "faction-04",
+    "elbaf-kingdom"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [
+    "见闻色",
+    "武装色",
+    "霸王色"
+  ],
+  "origin": null,
+  "firstArc": "romance-dawn",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "贾巴曾随罗杰航行，晚年在艾尔巴夫与莉普莉、科隆生活。",
+  "bio": "罗杰海贼团解散后，贾巴在艾尔巴夫有了自己的家。为了洛基的钥匙，路飞与这位前辈有了一场较量。神之骑士团劫持孩子时，预见科隆面临危险的贾巴放下了武器。",
+  "avatar": "/avatars/gaban.webp",
+  "reference": {
+    "title": "斯克巴·賈巴",
+    "revision": 54541,
+    "debut": 19
+  },
+  "history": [
+    {
+      "chapter": 19,
+      "name": "罗杰船上的船员",
+      "description": "在巴基的见习时期回忆中出现的船员。",
+      "factions": [
+        "faction-04"
+      ],
+      "aliases": [
+        "罗杰船上的船员"
+      ]
+    },
+    {
+      "chapter": 966,
+      "name": "斯考巴·贾巴",
+      "aliases": [
+        "斯考巴·贾巴",
+        "贾巴",
+        "Scopper Gaban"
+      ],
+      "description": "在御田的航海回忆中，贾巴随罗杰海贼团航行。"
+    },
+    {
+      "chapter": 1139,
+      "factions": [
+        "elbaf-kingdom"
+      ],
+      "description": "如今住在艾尔巴夫，与莉普莉共同养育科隆。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "7a2dfcee7d73c174"
+  }
+}

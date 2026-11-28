@@ -1,0 +1,54 @@
+{
+  "id": "stansen",
+  "name": "斯坦森",
+  "nameEn": "Stansen",
+  "aliases": [
+    "斯坦森",
+    "史坦森",
+    "斯坦森船匠",
+    "Stansen",
+    "stansen"
+  ],
+  "factions": [
+    "new-giant-warrior-pirates"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路",
+  "firstArc": "sabaody",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "新巨兵海贼团船匠，曾在香波地的人口拍卖会被囚。",
+  "bio": "斯坦森与雷利都曾被关在香波地的拍卖场。获得自由后，他作为船匠与海尔丁等人一同航行；当草帽一伙来到巨人国时，他已经在准备欢迎客人的宴席。",
+  "avatar": "/avatars/stansen.webp",
+  "reference": {
+    "title": "史坦森",
+    "revision": 53356,
+    "debut": 500
+  },
+  "history": [
+    {
+      "chapter": 500,
+      "name": "斯坦森",
+      "description": "与雷利关在同一拍卖场的巨人。",
+      "factions": [],
+      "aliases": [
+        "斯坦森",
+        "Stansen"
+      ]
+    },
+    {
+      "chapter": 897,
+      "factions": [
+        "new-giant-warrior-pirates"
+      ],
+      "description": "新巨兵海贼团的船匠。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "da3dc94ded2a2cd3"
+  }
+}

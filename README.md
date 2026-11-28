@@ -5,10 +5,12 @@
 ![草帽一伙的关系海图与人物档案](public/atlas-preview.webp)
 
 <!-- atlas-stats:start -->
-**150 位人物 · 517 条关系 · 40 个势力 · 15 个有记录的篇章**
+**172 位人物 · 595 条关系 · 46 个势力 · 15 个有记录的篇章**
 
-选录至漫画第 1199 话，最近校订于 2026-11-28。
+选录至漫画第 1199 话，最近校订于 2026-11-29。
 <!-- atlas-stats:end -->
+
+[打开艾尔巴夫篇的洛基档案](http://127.0.0.1:3000/?arc=elbaf&person=loki) · [本次名单与头像核验](docs/portrait-coverage-2026-11-29.md)
 
 ## 开始探索
 
@@ -40,10 +42,10 @@ React 19、TypeScript 7、Vite 8、Tailwind CSS 4、D3 7。网站构建为静态
 | `npm run check` | 类型、数据、测试、索引与统计一致性、生产构建和体积预算 |
 | `npm run build:data` | 从源 JSON 重新生成索引并同步本页统计 |
 | `npm run test:browser` | 在生产构建上验证桌面、移动、搜索、剧透边界及交互耗时 |
-| `npm run audit:data` | 查看头像、姓名和文本质量 |
+| `npm run audit:data` | 核对头像来源、图片指纹、篇章缩略图与文本质量 |
 | `npm run audit:relations` | 查看孤立节点和关系覆盖 |
 
-[数据维护、纠错与 MiniMax 接入](docs/data-maintenance.md) · [本版验收记录](docs/verification-2026-11-28.md)
+[数据维护、纠错与 MiniMax 接入](docs/data-maintenance.md) · [11 月 28 日基线验收](docs/verification-2026-11-28.md)
 
 ## 来源与授权
 

@@ -1,0 +1,57 @@
+{
+  "id": "gerd",
+  "name": "葛尔兹",
+  "nameEn": "Gerd",
+  "aliases": [
+    "葛尔兹",
+    "葛德",
+    "盖尔兹",
+    "桂乐兹",
+    "Gerd",
+    "gerd"
+  ],
+  "factions": [
+    "new-giant-warrior-pirates"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "whole-cake",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "新巨兵海贼团船医，童年时曾在艾尔巴夫与玲玲来往。",
+  "bio": "葛尔兹与戈德巴古追上了闹出积木国风波的罗德。到冥界后，受伤的洛基突然倒下，面对海尔丁对弟弟的戒心，她仍先以船医的身份为伤者治疗。",
+  "avatar": "/avatars/gerd.webp",
+  "reference": {
+    "title": "葛德",
+    "revision": 56426,
+    "debut": 866
+  },
+  "history": [
+    {
+      "chapter": 866,
+      "name": "葛尔兹",
+      "description": "年幼的玲玲在艾尔巴夫认识的女孩。",
+      "factions": [
+        "elbaf-kingdom"
+      ],
+      "aliases": [
+        "葛尔兹",
+        "Gerd"
+      ]
+    },
+    {
+      "chapter": 901,
+      "factions": [
+        "new-giant-warrior-pirates"
+      ],
+      "description": "作为新巨兵海贼团船医随船航行。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "a933aa434abd69f7"
+  }
+}

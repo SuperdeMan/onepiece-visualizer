@@ -1,0 +1,65 @@
+{
+  "id": "harald",
+  "name": "哈拉尔德",
+  "nameEn": "Harald",
+  "aliases": [
+    "哈拉尔德",
+    "哈拉德",
+    "哈拉尔国王",
+    "哈拉爾德",
+    "Harald",
+    "harald"
+  ],
+  "factions": [
+    "elbaf-kingdom",
+    "gods-knights"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [
+    "霸王色"
+  ],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "elbaf",
+  "lastArc": "elbaf",
+  "status": "dead",
+  "importance": 9,
+  "description": "艾尔巴夫的先王，海尔丁和洛基的父亲。",
+  "bio": "哈拉尔德曾希望巨人国能靠贸易与其他国家往来。他拒绝了洛克斯的招揽，却在与世界政府接近的过程中付出代价。洛基和亚鲁鲁见证的王宫往事，让父子的冲突有了另一层解释。",
+  "avatar": "/avatars/harald.webp",
+  "reference": {
+    "title": "哈拉爾德",
+    "revision": 56766,
+    "debut": 1136
+  },
+  "history": [
+    {
+      "chapter": 1136,
+      "name": "哈拉尔德",
+      "description": "巨人们在谈话中回顾先王希望艾尔巴夫改变的往事。",
+      "factions": [
+        "elbaf-kingdom"
+      ],
+      "aliases": [
+        "哈拉尔德",
+        "Harald"
+      ]
+    },
+    {
+      "chapter": 1137,
+      "status": "dead"
+    },
+    {
+      "chapter": 1168,
+      "factions": [
+        "elbaf-kingdom",
+        "gods-knights"
+      ],
+      "description": "国王接受世界政府的条件，希望让巨人国融入外界。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "3e61655bfd23b9b1"
+  }
+}

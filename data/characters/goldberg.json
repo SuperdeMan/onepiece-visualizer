@@ -1,0 +1,50 @@
+{
+  "id": "goldberg",
+  "name": "戈德巴古",
+  "nameEn": "Goldberg",
+  "aliases": [
+    "戈德巴古",
+    "戈柏",
+    "戈德伯格",
+    "戈德巴格",
+    "Goldberg",
+    "goldberg"
+  ],
+  "factions": [
+    "new-giant-warrior-pirates"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "whole-cake",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "新巨兵海贼团的厨师，与葛尔兹一起接应来到艾尔巴夫的伙伴。",
+  "bio": "戈德巴古离开巴基速递后继续跟随海尔丁。在巨人国，他与葛尔兹发现罗德追赶草帽一伙，帮助路飞的伙伴脱离了这场混乱。",
+  "avatar": "/avatars/goldberg.webp",
+  "reference": {
+    "title": "戈柏",
+    "revision": 37589,
+    "debut": 899
+  },
+  "history": [
+    {
+      "chapter": 899,
+      "name": "戈德巴古",
+      "description": "草帽大船团扉页连载介绍的新巨兵海贼团厨师。",
+      "factions": [
+        "new-giant-warrior-pirates"
+      ],
+      "aliases": [
+        "戈德巴古",
+        "Goldberg"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "c64d088992343504"
+  }
+}

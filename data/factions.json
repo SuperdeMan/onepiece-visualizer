@@ -198,5 +198,37 @@
     "id": "donquixote",
     "name": "唐吉诃德家族",
     "color": "#aa7188"
+  },
+  {
+    "id": "elbaf-kingdom",
+    "name": "艾尔巴夫",
+    "color": "#bd8951"
+  },
+  {
+    "id": "giant-warrior-pirates",
+    "name": "巨兵海贼团",
+    "color": "#d49a50"
+  },
+  {
+    "id": "new-giant-warrior-pirates",
+    "name": "新巨兵海贼团",
+    "color": "#d6976e",
+    "parent": "grand-fleet"
+  },
+  {
+    "id": "gods-knights",
+    "name": "神之骑士团",
+    "color": "#bb8bb2",
+    "parent": "faction-16"
+  },
+  {
+    "id": "rocks-pirates",
+    "name": "洛克斯海贼团",
+    "color": "#a47b94"
+  },
+  {
+    "id": "egghead-lab",
+    "name": "蛋头岛研究所",
+    "color": "#71b4b0"
   }
 ]

@@ -5,7 +5,7 @@ import type { Arc, Character, Edition, Faction, Narrative, Relation } from '../l
 export type * from '../lib/schema';
 export const edition: Edition = {
   "throughChapter": 1199,
-  "reviewedOn": "2026-11-28",
+  "reviewedOn": "2026-11-29",
   "events": [
     {
       "chapter": 299,
@@ -52,18 +52,115 @@ export const edition: Edition = {
       "text": "草帽一伙的六名成员在巨大的布景中会合，寻找离开这座国度的出口。"
     },
     {
+      "chapter": 1129,
+      "characters": [
+        "road",
+        "nami",
+        "luffy",
+        "zoro",
+        "sanji"
+      ],
+      "title": "积木国的主人",
+      "text": "娜美等人突破布景。戴着巨大面具追来的「太阳神」是新巨兵海贼团航海士罗德。"
+    },
+    {
+      "chapter": 1130,
+      "characters": [
+        "loki",
+        "luffy",
+        "hajrudin",
+        "dorry",
+        "brogy"
+      ],
+      "title": "冥界的王子",
+      "text": "路飞循声见到被锁在冥界的洛基。另一边，两位巨兵船长谈起王家的兄弟。"
+    },
+    {
+      "chapter": 1132,
+      "characters": [
+        "gerd",
+        "goldberg",
+        "road",
+        "luffy",
+        "dorry",
+        "brogy"
+      ],
+      "title": "两路同伴在巨人国会合",
+      "text": "葛尔兹和戈德巴古赶来帮忙，两位船长则带着航海同伴前往村庄。"
+    },
+    {
       "chapter": 1133,
       "characters": [
-        "robin"
+        "robin",
+        "saul"
       ],
       "title": "跨越二十二年的重逢",
       "text": "罗宾在艾尔巴夫再次见到奥哈拉的故人萨乌罗。"
     },
     {
+      "chapter": 1134,
+      "characters": [
+        "lilith",
+        "jinbe",
+        "gerd",
+        "vegapunk"
+      ],
+      "title": "从蛋头岛带来的研究箱",
+      "text": "在艾尔巴夫，莉莉丝说明箱中保存着贝加庞克的克隆体，重新开展研究还需要当地的实验室。"
+    },
+    {
+      "chapter": 1139,
+      "characters": [
+        "gaban",
+        "luffy",
+        "zoro",
+        "nami",
+        "road",
+        "ripley",
+        "colon"
+      ],
+      "title": "寻找锁链的钥匙",
+      "text": "一行人在古堡中遇见持有钥匙的贾巴，并得知他与莉普莉、科隆的关系。"
+    },
+    {
+      "chapter": 1146,
+      "characters": [
+        "gunko",
+        "colon",
+        "saul",
+        "sommers",
+        "killingham"
+      ],
+      "title": "学校的人质行动",
+      "text": "军子抓走科隆，萨乌罗迎战索玛兹；麒麟戈姆控制了学校的广播设备。"
+    },
+    {
+      "chapter": 1153,
+      "characters": [
+        "harald",
+        "hajrudin",
+        "loki",
+        "jarul"
+      ],
+      "title": "巨人王家的往事",
+      "text": "回忆揭开海尔丁与洛基的出身，说明兄弟为何对先王之死有不同理解。"
+    },
+    {
+      "chapter": 1155,
+      "characters": [
+        "rocks",
+        "loki",
+        "harald"
+      ],
+      "title": "海贼对国王的招揽",
+      "text": "洛克斯想让哈拉尔德加入他的计划，年幼的洛基也被卷入这段往来。"
+    },
+    {
       "chapter": 1160,
       "characters": [
         "dragon",
-        "shanks"
+        "shanks",
+        "shamrock"
       ],
       "title": "神之谷的婴儿",
       "text": "回忆揭示，当时仍是海军士兵的龙试图带两名婴儿离开神之谷。"
@@ -75,16 +172,52 @@ export const edition: Edition = {
         "rayleigh",
         "garp",
         "dragon",
-        "shanks"
+        "shanks",
+        "gaban",
+        "garling",
+        "rocks"
       ],
       "title": "被带离神之谷的宝箱",
       "text": "雷利和贾巴带人撤离。罗杰海贼团在搬上船的宝箱里发现了年幼的香克斯。"
     },
     {
+      "chapter": 1171,
+      "characters": [
+        "loki",
+        "hajrudin",
+        "jarul",
+        "gaban",
+        "shanks",
+        "harald"
+      ],
+      "title": "最后一道枷锁",
+      "text": "洛基讲完王宫中的秘密。海尔丁重新作出判断，解开弟弟最后一道锁链。"
+    },
+    {
+      "chapter": 1176,
+      "characters": [
+        "lilith",
+        "franky",
+        "jinbe",
+        "robin",
+        "saul",
+        "killingham",
+        "dorry",
+        "brogy",
+        "zoro",
+        "hajrudin",
+        "stansen"
+      ],
+      "title": "守住学校和图书馆",
+      "text": "莉莉丝用发明为着火的建筑降温。同伴抵挡梦魇，巨兵船长则与索隆等人设法解救受到控制的战士。"
+    },
+    {
       "chapter": 1199,
       "characters": [
         "luffy",
-        "imu"
+        "imu",
+        "dorry",
+        "brogy"
       ],
       "title": "艾尔巴夫的巨兵船",
       "text": "巨兵海贼团的两名船长面临新的威胁。路飞手持雷电，出现在这场冲突中。",
@@ -100,6 +233,7 @@ export const edition: Edition = {
     "19": 1946938,
     "24": 2137167,
     "25": 1978435,
+    "26": 2074447,
     "35": 2062409,
     "36": 1947127,
     "40": 1947172,
@@ -117,7 +251,9 @@ export const edition: Edition = {
     "100": 2134206,
     "110": 2020719,
     "115": 2063422,
+    "116": 2107963,
     "124": 2066985,
+    "129": 2067022,
     "142": 2118662,
     "145": 2088932,
     "148": 2067751,
@@ -154,6 +290,8 @@ export const edition: Edition = {
     "382": 2096275,
     "388": 2101279,
     "389": 2101499,
+    "396": 2087578,
+    "397": 2097590,
     "398": 2108693,
     "411": 2087593,
     "413": 2093630,
@@ -222,9 +360,11 @@ export const edition: Edition = {
     "698": 2036502,
     "699": 2018440,
     "700": 2125551,
+    "714": 2108416,
     "722": 2036515,
     "728": 2110090,
     "732": 1947540,
+    "738": 1947546,
     "742": 2039288,
     "755": 2099851,
     "758": 2021182,
@@ -246,11 +386,16 @@ export const edition: Edition = {
     "849": 1947667,
     "858": 2034098,
     "860": 2020974,
+    "866": 2100786,
     "869": 2000736,
     "871": 2112149,
     "878": 2102096,
     "888": 1947712,
     "896": 1947721,
+    "897": 2101291,
+    "898": 2045843,
+    "899": 2059215,
+    "901": 2015669,
     "902": 1947729,
     "908": 2132002,
     "911": 2108775,
@@ -263,6 +408,7 @@ export const edition: Edition = {
     "951": 2099589,
     "953": 2091342,
     "954": 2099590,
+    "957": 2075183,
     "964": 2123840,
     "965": 2123841,
     "966": 2132005,
@@ -288,9 +434,12 @@ export const edition: Edition = {
     "1029": 2021258,
     "1034": 2021261,
     "1035": 2046853,
+    "1053": 2112644,
     "1054": 2083009,
     "1055": 2021921,
     "1058": 2131987,
+    "1067": 2030881,
+    "1076": 2099069,
     "1081": 1953875,
     "1085": 2131640,
     "1086": 2112788,
@@ -298,15 +447,47 @@ export const edition: Edition = {
     "1088": 2132962,
     "1092": 2111672,
     "1097": 2066567,
+    "1099": 2111675,
     "1100": 2123790,
     "1102": 2111677,
     "1103": 2021268,
     "1106": 2031970,
+    "1108": 2080050,
     "1109": 2052564,
+    "1124": 2129052,
     "1128": 2034282,
+    "1129": 2034961,
+    "1130": 2131205,
+    "1131": 2092520,
+    "1132": 2113135,
     "1133": 2130570,
+    "1134": 2119609,
+    "1135": 2130572,
+    "1136": 2122799,
+    "1137": 2083022,
+    "1138": 2128184,
+    "1139": 2052785,
+    "1140": 2083026,
+    "1141": 2059280,
+    "1142": 2128185,
+    "1143": 2129124,
+    "1144": 2116377,
+    "1146": 2130574,
+    "1147": 2130575,
+    "1148": 2102636,
+    "1149": 2119657,
+    "1151": 2110648,
+    "1152": 2120179,
+    "1153": 2116132,
+    "1154": 2110955,
+    "1155": 2111016,
     "1160": 2104532,
     "1166": 2110659,
+    "1168": 2126737,
+    "1169": 2110668,
+    "1171": 2110672,
+    "1175": 2110679,
+    "1176": 2110681,
     "1199": 2138298
   }
 };
@@ -320,7 +501,8 @@ export const narratives: Record<string, Narrative> = {
     ],
     "model": "MiniMax-M3.1-Flash",
     "inputHash": "48fd7898c6446f3d",
-    "text": "第6话，索隆答应以剑士身份和路飞一起出海。早年在东海结成的伙伴，在第1001话又并肩站到鬼岛屋顶，共同迎战凯多与夏洛特·玲玲。到了艾尔巴夫，两人仍和伙伴们一起寻找走出积木布景的路。"
+    "text": "第6话，索隆答应以剑士身份和路飞一起出海。早年在东海结成的伙伴，在第1001话又并肩站到鬼岛屋顶，共同迎战凯多与夏洛特·玲玲。到了艾尔巴夫，两人仍和伙伴们一起寻找走出积木布景的路。",
+    "reviewedInputHash": "9dfe43b5d1fb791b"
   },
   "compare:luffy:zoro": {
     "kind": "compare",
@@ -330,7 +512,8 @@ export const narratives: Record<string, Narrative> = {
     ],
     "model": "MiniMax-M3.1-Flash",
     "inputHash": "64236adaa207805f",
-    "text": "路飞与索隆同为草帽海贼团成员：路飞受香克斯影响出海，梦想找到大秘宝、成为海贼王；索隆则使用三刀流，目标是成为世界第一剑豪。力量方面，路飞拥有已觉醒的尼卡形态和三种霸气，索隆没有果实能力，但同样掌握见闻色、武装色与霸王色。两人的赏金也分别升至30亿和11.11亿。"
+    "text": "路飞与索隆同为草帽海贼团成员：路飞受香克斯影响出海，梦想找到大秘宝、成为海贼王；索隆则使用三刀流，目标是成为世界第一剑豪。力量方面，路飞拥有已觉醒的尼卡形态和三种霸气，索隆没有果实能力，但同样掌握见闻色、武装色与霸王色。两人的赏金也分别升至30亿和11.11亿。",
+    "reviewedInputHash": "651be5a0c0035378"
   }
 };
 export type CharacterNode = Character;
@@ -1056,6 +1239,65 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "brogy",
+    "name": "布洛基",
+    "nameEn": "Brogy",
+    "aliases": [
+      "布洛基",
+      "布罗基",
+      "赤鬼布洛基",
+      "布洛奇",
+      "Brogy",
+      "brogy"
+    ],
+    "factions": [
+      "giant-warrior-pirates"
+    ],
+    "bounty": 1800000000,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "alabasta",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 8,
+    "description": "号称「赤鬼」的巨兵海贼团船长，东利的决斗对手和老搭档。",
+    "bio": "布洛基在小花园欢迎来到岛上的客人，与东利的约定却被巴洛克工作社利用。在蛋头岛的海面上，他再次和东利一同出现，这次是来接朋友前往艾尔巴夫。",
+    "avatar": "/avatars/brogy.webp",
+    "reference": {
+      "title": "布洛基",
+      "revision": 54348,
+      "debut": 115
+    },
+    "history": [
+      {
+        "chapter": 115,
+        "name": "布洛基",
+        "description": "居住在小花园、款待来到岛上的旅客的巨人。",
+        "factions": [
+          "giant-warrior-pirates"
+        ],
+        "aliases": [
+          "布洛基",
+          "Brogy"
+        ]
+      },
+      {
+        "chapter": 118,
+        "bounty": 100000000
+      },
+      {
+        "chapter": 1130,
+        "bounty": 1800000000,
+        "description": "巨兵海贼团船长，护送草帽一伙前往艾尔巴夫。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "49eba60c2ee1ce5b"
+    }
+  },
+  {
     "id": "brook",
     "name": "布鲁克",
     "nameEn": "Brook",
@@ -1473,6 +1715,61 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "colon",
+    "name": "科隆",
+    "nameEn": "Colon",
+    "aliases": [
+      "科隆",
+      "柯隆",
+      "可伦",
+      "科伦",
+      "Colon",
+      "colon"
+    ],
+    "factions": [
+      "elbaf-kingdom"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": null,
+    "firstArc": "egghead",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 6,
+    "description": "贾巴和莉普莉的儿子，在艾尔巴夫长大，向往海贼的冒险。",
+    "bio": "科隆曾在红发海贼团停泊时提出同行，后来又主动试探路飞。神之骑士团对孩子们动手后，他带着娜美等人行动，随后被军子挟持，父亲贾巴也因此陷入险境。",
+    "avatar": "/avatars/colon.webp",
+    "reference": {
+      "title": "Colon",
+      "revision": 2138154,
+      "debut": 1076,
+      "language": "en"
+    },
+    "history": [
+      {
+        "chapter": 1076,
+        "name": "科隆",
+        "description": "在艾尔巴夫停泊的红发海贼团旁，央求带自己出海的孩子。",
+        "factions": [
+          "elbaf-kingdom"
+        ],
+        "aliases": [
+          "科隆",
+          "Colon"
+        ]
+      },
+      {
+        "chapter": 1139,
+        "description": "与贾巴、莉普莉组成家庭的孩子。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "63600336d6149862"
+    }
+  },
+  {
     "id": "corazon",
     "name": "柯拉松",
     "nameEn": "Donquixote Rosinante",
@@ -1744,11 +2041,21 @@ export const characters: Character[] = [
         "chapter": 921,
         "name": "狂死郎",
         "description": "在漫画第 921 话登场。"
+      },
+      {
+        "chapter": 973,
+        "name": "传次郎",
+        "aliases": [
+          "传次郎",
+          "Denjiro",
+          "狂死郎"
+        ],
+        "description": "狂死郎便是旧日家臣传次郎，他曾以这重身份保护日和。"
       }
     ],
     "bioCredit": {
       "kind": "editorial",
-      "inputHash": "2ceb1d357a55170f"
+      "inputHash": "43c2ae0e787a38f0"
     }
   },
   {
@@ -1881,6 +2188,65 @@ export const characters: Character[] = [
     "bioCredit": {
       "kind": "editorial",
       "inputHash": "1595b06fc44cca9f"
+    }
+  },
+  {
+    "id": "dorry",
+    "name": "东利",
+    "nameEn": "Dorry",
+    "aliases": [
+      "东利",
+      "多利",
+      "青鬼东利",
+      "东里",
+      "Dorry",
+      "dorry"
+    ],
+    "factions": [
+      "giant-warrior-pirates"
+    ],
+    "bounty": 1800000000,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "alabasta",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 8,
+    "description": "号称「青鬼」的巨兵海贼团船长，与布洛基在小花园决斗多年。",
+    "bio": "东利在小花园结识了路飞。他和布洛基可以在决斗中毫不退让，也可以转身为朋友劈开前方的航路。多年后，两位船长再度率领巨兵海贼团接应草帽一伙。",
+    "avatar": "/avatars/dorry.webp",
+    "reference": {
+      "title": "多利",
+      "revision": 54349,
+      "debut": 116
+    },
+    "history": [
+      {
+        "chapter": 116,
+        "name": "东利",
+        "description": "在小花园与布洛基维持百年决斗的巨人。",
+        "factions": [
+          "giant-warrior-pirates"
+        ],
+        "aliases": [
+          "东利",
+          "Dorry"
+        ]
+      },
+      {
+        "chapter": 118,
+        "bounty": 100000000
+      },
+      {
+        "chapter": 1130,
+        "bounty": 1800000000,
+        "description": "巨兵海贼团船长，护送草帽一伙前往艾尔巴夫。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "76e8abc901369381"
     }
   },
   {
@@ -2188,6 +2554,79 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "gaban",
+    "name": "斯考巴·贾巴",
+    "nameEn": "Scopper Gaban",
+    "aliases": [
+      "斯考巴·贾巴",
+      "贾巴",
+      "斯克巴·贾巴",
+      "斯巴克·贾巴",
+      "海贼王的左腕",
+      "Scopper Gaban",
+      "gaban",
+      "斯克巴·賈巴"
+    ],
+    "factions": [
+      "faction-04",
+      "elbaf-kingdom"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [
+      "见闻色",
+      "武装色",
+      "霸王色"
+    ],
+    "origin": null,
+    "firstArc": "romance-dawn",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 8,
+    "description": "贾巴曾随罗杰航行，晚年在艾尔巴夫与莉普莉、科隆生活。",
+    "bio": "罗杰海贼团解散后，贾巴在艾尔巴夫有了自己的家。为了洛基的钥匙，路飞与这位前辈有了一场较量。神之骑士团劫持孩子时，预见科隆面临危险的贾巴放下了武器。",
+    "avatar": "/avatars/gaban.webp",
+    "reference": {
+      "title": "斯克巴·賈巴",
+      "revision": 54541,
+      "debut": 19
+    },
+    "history": [
+      {
+        "chapter": 19,
+        "name": "罗杰船上的船员",
+        "description": "在巴基的见习时期回忆中出现的船员。",
+        "factions": [
+          "faction-04"
+        ],
+        "aliases": [
+          "罗杰船上的船员"
+        ]
+      },
+      {
+        "chapter": 966,
+        "name": "斯考巴·贾巴",
+        "aliases": [
+          "斯考巴·贾巴",
+          "贾巴",
+          "Scopper Gaban"
+        ],
+        "description": "在御田的航海回忆中，贾巴随罗杰海贼团航行。"
+      },
+      {
+        "chapter": 1139,
+        "factions": [
+          "elbaf-kingdom"
+        ],
+        "description": "如今住在艾尔巴夫，与莉普莉共同养育科隆。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "7a2dfcee7d73c174"
+    }
+  },
+  {
     "id": "gan-fall",
     "name": "甘·福尔",
     "nameEn": "Gan Fall",
@@ -2231,6 +2670,68 @@ export const characters: Character[] = [
     "bioCredit": {
       "kind": "editorial",
       "inputHash": "3b9cb77fe84da012"
+    }
+  },
+  {
+    "id": "garling",
+    "name": "费加兰德·格林古",
+    "nameEn": "Figarland Garling",
+    "aliases": [
+      "费加兰德·格林古",
+      "格林古圣",
+      "费加兰德·加林格",
+      "加林格",
+      "贾林各圣",
+      "費加蘭德·賈林各",
+      "Figarland Garling",
+      "garling"
+    ],
+    "factions": [
+      "gods-knights",
+      "faction-16"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": null,
+    "firstArc": "egghead",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 8,
+    "description": "原神之骑士团最高司令官，后来接替萨坦成为五老星成员。",
+    "bio": "格林古在玛丽乔亚主持对天龙人的裁决，蛋头岛事件后进入五老星。他的儿子夏姆洛克以骑士团团长身份踏上艾尔巴夫，王国的往事又牵出了格林古在神之谷的行动。",
+    "avatar": "/avatars/garling.webp",
+    "reference": {
+      "title": "Figarland Garling",
+      "revision": 2128201,
+      "debut": 1086,
+      "language": "en"
+    },
+    "history": [
+      {
+        "chapter": 1086,
+        "name": "格林古圣",
+        "description": "在玛丽乔亚执行裁决的神之骑士团最高司令官。",
+        "factions": [
+          "gods-knights"
+        ],
+        "aliases": [
+          "格林古圣",
+          "费加兰德·格林古",
+          "Figarland Garling"
+        ]
+      },
+      {
+        "chapter": 1125,
+        "factions": [
+          "faction-16"
+        ],
+        "description": "接替萨坦成为五老星的科学防卫武神。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "02524b0a7311933f"
     }
   },
   {
@@ -2284,6 +2785,113 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "gerd",
+    "name": "葛尔兹",
+    "nameEn": "Gerd",
+    "aliases": [
+      "葛尔兹",
+      "葛德",
+      "盖尔兹",
+      "桂乐兹",
+      "Gerd",
+      "gerd"
+    ],
+    "factions": [
+      "new-giant-warrior-pirates"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "whole-cake",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 6,
+    "description": "新巨兵海贼团船医，童年时曾在艾尔巴夫与玲玲来往。",
+    "bio": "葛尔兹与戈德巴古追上了闹出积木国风波的罗德。到冥界后，受伤的洛基突然倒下，面对海尔丁对弟弟的戒心，她仍先以船医的身份为伤者治疗。",
+    "avatar": "/avatars/gerd.webp",
+    "reference": {
+      "title": "葛德",
+      "revision": 56426,
+      "debut": 866
+    },
+    "history": [
+      {
+        "chapter": 866,
+        "name": "葛尔兹",
+        "description": "年幼的玲玲在艾尔巴夫认识的女孩。",
+        "factions": [
+          "elbaf-kingdom"
+        ],
+        "aliases": [
+          "葛尔兹",
+          "Gerd"
+        ]
+      },
+      {
+        "chapter": 901,
+        "factions": [
+          "new-giant-warrior-pirates"
+        ],
+        "description": "作为新巨兵海贼团船医随船航行。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "a933aa434abd69f7"
+    }
+  },
+  {
+    "id": "goldberg",
+    "name": "戈德巴古",
+    "nameEn": "Goldberg",
+    "aliases": [
+      "戈德巴古",
+      "戈柏",
+      "戈德伯格",
+      "戈德巴格",
+      "Goldberg",
+      "goldberg"
+    ],
+    "factions": [
+      "new-giant-warrior-pirates"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "whole-cake",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 6,
+    "description": "新巨兵海贼团的厨师，与葛尔兹一起接应来到艾尔巴夫的伙伴。",
+    "bio": "戈德巴古离开巴基速递后继续跟随海尔丁。在巨人国，他与葛尔兹发现罗德追赶草帽一伙，帮助路飞的伙伴脱离了这场混乱。",
+    "avatar": "/avatars/goldberg.webp",
+    "reference": {
+      "title": "戈柏",
+      "revision": 37589,
+      "debut": 899
+    },
+    "history": [
+      {
+        "chapter": 899,
+        "name": "戈德巴古",
+        "description": "草帽大船团扉页连载介绍的新巨兵海贼团厨师。",
+        "factions": [
+          "new-giant-warrior-pirates"
+        ],
+        "aliases": [
+          "戈德巴古",
+          "Goldberg"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "c64d088992343504"
+    }
+  },
+  {
     "id": "greenbull",
     "name": "荒牧",
     "nameEn": "Ryokugyu",
@@ -2320,11 +2928,151 @@ export const characters: Character[] = [
         "chapter": 905,
         "name": "绿牛",
         "description": "在漫画第 905 话登场。"
+      },
+      {
+        "chapter": 1053,
+        "name": "荒牧",
+        "aliases": [
+          "荒牧",
+          "Ryokugyu",
+          "绿牛"
+        ],
+        "description": "海军大将绿牛的本名是荒牧。"
       }
     ],
     "bioCredit": {
       "kind": "editorial",
-      "inputHash": "eda53e53123346ef"
+      "inputHash": "4597bb35f5f1c72d"
+    }
+  },
+  {
+    "id": "gunko",
+    "name": "军子",
+    "nameEn": "Manmayer Gunko",
+    "aliases": [
+      "军子",
+      "曼麦亚·军子",
+      "曼麥亞·軍子",
+      "军子宫",
+      "Manmayer Gunko",
+      "gunko"
+    ],
+    "factions": [
+      "gods-knights"
+    ],
+    "bounty": null,
+    "fruit": {
+      "name": "箭头果实",
+      "type": "paramecia",
+      "awakened": false
+    },
+    "haki": [],
+    "origin": "西海·艾斯佩利亚王国",
+    "firstArc": "elbaf",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 8,
+    "description": "神之骑士团成员，使用箭头果实，参与了艾尔巴夫的人质行动。",
+    "bio": "军子与夏姆洛克潜入艾尔巴夫，在冥界向洛基提出加入骑士团的要求。招揽失败后，她把目标转向巨人族的孩子。面对布鲁克时浮现的记忆，又使她的身份多了一条线索。",
+    "avatar": "/avatars/gunko.webp",
+    "reference": {
+      "title": "曼麥亞·軍子",
+      "revision": 56994,
+      "debut": 1134
+    },
+    "history": [
+      {
+        "chapter": 1134,
+        "name": "披斗篷的入侵者",
+        "description": "与另一人从魔法阵现身艾尔巴夫。",
+        "factions": [],
+        "aliases": [
+          "披斗篷的入侵者"
+        ]
+      },
+      {
+        "chapter": 1136,
+        "name": "军子",
+        "aliases": [
+          "军子",
+          "Gunko"
+        ],
+        "factions": [
+          "gods-knights"
+        ]
+      },
+      {
+        "chapter": 1137,
+        "fruit": {
+          "name": "箭头果实",
+          "type": "paramecia",
+          "awakened": false
+        },
+        "description": "用箭头果实攻击拒绝招揽的洛基。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "08742fe0782ec792"
+    }
+  },
+  {
+    "id": "hajrudin",
+    "name": "海尔丁",
+    "nameEn": "Hajrudin",
+    "aliases": [
+      "海尔丁",
+      "哈爾汀",
+      "海尔汀",
+      "哈鲁丁",
+      "Hajrudin",
+      "hajrudin"
+    ],
+    "factions": [
+      "new-giant-warrior-pirates"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "dressrosa",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 7,
+    "description": "新巨兵海贼团船长，率部加入草帽大船团。",
+    "bio": "海尔丁在德雷斯罗萨参加争夺烧烧果实的竞技赛，随后与其他船长一起向路飞宣誓。在故乡，他既要保护巨人族的孩子，也要听完弟弟洛基对父王之死的解释。",
+    "avatar": "/avatars/hajrudin.webp",
+    "reference": {
+      "title": "哈爾汀",
+      "revision": 48597,
+      "debut": 706
+    },
+    "history": [
+      {
+        "chapter": 706,
+        "name": "海尔丁",
+        "description": "来自巨人族的竞技场参赛者。",
+        "factions": [],
+        "aliases": [
+          "海尔丁",
+          "Hajrudin"
+        ]
+      },
+      {
+        "chapter": 800,
+        "factions": [
+          "new-giant-warrior-pirates"
+        ],
+        "description": "新巨兵海贼团船长，参加草帽大船团的结义。"
+      },
+      {
+        "chapter": 1130,
+        "description": "巨兵船上的同伴透露，海尔丁是艾尔巴夫先王之子。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "b829070daad7b2b9"
     }
   },
   {
@@ -2388,7 +3136,73 @@ export const characters: Character[] = [
       "kind": "minimax",
       "model": "MiniMax-M3.1-Flash",
       "inputHash": "76a095d4a7ab92e6",
-      "requestHash": "df09b03928e524c0"
+      "requestHash": "df09b03928e524c0",
+      "reviewedInputHash": "97c8729d2bb93f23"
+    }
+  },
+  {
+    "id": "harald",
+    "name": "哈拉尔德",
+    "nameEn": "Harald",
+    "aliases": [
+      "哈拉尔德",
+      "哈拉德",
+      "哈拉尔国王",
+      "哈拉爾德",
+      "Harald",
+      "harald"
+    ],
+    "factions": [
+      "elbaf-kingdom",
+      "gods-knights"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [
+      "霸王色"
+    ],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "elbaf",
+    "lastArc": "elbaf",
+    "status": "dead",
+    "importance": 9,
+    "description": "艾尔巴夫的先王，海尔丁和洛基的父亲。",
+    "bio": "哈拉尔德曾希望巨人国能靠贸易与其他国家往来。他拒绝了洛克斯的招揽，却在与世界政府接近的过程中付出代价。洛基和亚鲁鲁见证的王宫往事，让父子的冲突有了另一层解释。",
+    "avatar": "/avatars/harald.webp",
+    "reference": {
+      "title": "哈拉爾德",
+      "revision": 56766,
+      "debut": 1136
+    },
+    "history": [
+      {
+        "chapter": 1136,
+        "name": "哈拉尔德",
+        "description": "巨人们在谈话中回顾先王希望艾尔巴夫改变的往事。",
+        "factions": [
+          "elbaf-kingdom"
+        ],
+        "aliases": [
+          "哈拉尔德",
+          "Harald"
+        ]
+      },
+      {
+        "chapter": 1137,
+        "status": "dead"
+      },
+      {
+        "chapter": 1168,
+        "factions": [
+          "elbaf-kingdom",
+          "gods-knights"
+        ],
+        "description": "国王接受世界政府的条件，希望让巨人国融入外界。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "3e61655bfd23b9b1"
     }
   },
   {
@@ -2594,11 +3408,21 @@ export const characters: Character[] = [
         "chapter": 909,
         "name": "神秘女子",
         "description": "在漫画第 909 话登场。"
+      },
+      {
+        "chapter": 938,
+        "name": "光月日和",
+        "aliases": [
+          "光月日和",
+          "Kozuki Hiyori",
+          "神秘女子"
+        ],
+        "description": "日和向索隆说明，她正在寻找自己的兄长桃之助。"
       }
     ],
     "bioCredit": {
       "kind": "editorial",
-      "inputHash": "40a0ba4eb2eb91d4"
+      "inputHash": "4ab95b8e9502d61f"
     }
   },
   {
@@ -2752,13 +3576,26 @@ export const characters: Character[] = [
     "history": [
       {
         "chapter": 106,
-        "name": "伊卡莱姆（Mr.8）",
-        "description": "在漫画第 106 话登场。"
+        "name": "Mr.8",
+        "description": "在漫画第 106 话登场。",
+        "aliases": [
+          "Mr.8"
+        ]
+      },
+      {
+        "chapter": 110,
+        "name": "伊卡莱姆",
+        "aliases": [
+          "伊卡莱姆",
+          "Igaram",
+          "伊卡莱姆（Mr.8）"
+        ],
+        "description": "代号 Mr.8 的伊卡莱姆是与薇薇一起调查巴洛克工作社的王国护卫。"
       }
     ],
     "bioCredit": {
       "kind": "editorial",
-      "inputHash": "d07ab98c8b1e9d78"
+      "inputHash": "45447fc5898d9c76"
     }
   },
   {
@@ -3026,6 +3863,59 @@ export const characters: Character[] = [
     "bioCredit": {
       "kind": "editorial",
       "inputHash": "afc3e721b82cf638"
+    }
+  },
+  {
+    "id": "jarul",
+    "name": "亚鲁鲁",
+    "nameEn": "Jarul",
+    "aliases": [
+      "亚鲁鲁",
+      "亚尔尔",
+      "雅鲁鲁",
+      "山胡子",
+      "亞爾爾",
+      "Jarul",
+      "jarul"
+    ],
+    "factions": [
+      "giant-warrior-pirates",
+      "elbaf-kingdom"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "whole-cake",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 7,
+    "description": "巨兵海贼团的前代船长之一，巨人们尊敬的长老。",
+    "bio": "亚鲁鲁经历过玲玲在艾尔巴夫的童年，也见证了哈拉尔德在王宫中的最后时刻。多年后，当骑士团用孩子们作筹码时，是他接下了向全岛发出的威胁。",
+    "avatar": "/avatars/jarul.webp",
+    "reference": {
+      "title": "亞爾爾",
+      "revision": 40519,
+      "debut": 866
+    },
+    "history": [
+      {
+        "chapter": 866,
+        "name": "亚鲁鲁",
+        "description": "在玲玲的童年回忆中出现的巨人族长老。",
+        "factions": [
+          "giant-warrior-pirates",
+          "elbaf-kingdom"
+        ],
+        "aliases": [
+          "亚鲁鲁",
+          "Jarul"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "466b0346989b3df9"
     }
   },
   {
@@ -3636,6 +4526,71 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "killingham",
+    "name": "里莫西弗·麒麟戈姆",
+    "nameEn": "Rimoshifu Killingham",
+    "aliases": [
+      "里莫西弗·麒麟戈姆",
+      "麒麟戈姆",
+      "奇林戈姆",
+      "基林汉姆",
+      "麒麟汉姆",
+      "Rimoshifu Killingham",
+      "killingham"
+    ],
+    "factions": [
+      "gods-knights"
+    ],
+    "bounty": null,
+    "fruit": {
+      "name": "龙龙果实·幻兽种·麒麟形态",
+      "type": "zoan-mythical",
+      "awakened": false
+    },
+    "haki": [],
+    "origin": null,
+    "firstArc": "elbaf",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 7,
+    "description": "神之骑士团成员，能以麒麟形态的果实能力把梦魇带入现实。",
+    "bio": "麒麟戈姆利用孩子们的恐惧，在艾尔巴夫制造追逐人群的怪物。他接管海象学校的广播设备，让一场发生在学校与图书馆的危机传遍岛上。",
+    "avatar": "/avatars/killingham.webp",
+    "reference": {
+      "title": "Rimoshifu Killingham",
+      "revision": 2138158,
+      "debut": 1140,
+      "language": "en"
+    },
+    "history": [
+      {
+        "chapter": 1140,
+        "name": "麒麟戈姆",
+        "description": "与索玛兹一同来到艾尔巴夫的骑士。",
+        "factions": [
+          "gods-knights"
+        ],
+        "aliases": [
+          "麒麟戈姆",
+          "里莫西弗·麒麟戈姆",
+          "Rimoshifu Killingham"
+        ]
+      },
+      {
+        "chapter": 1143,
+        "fruit": {
+          "name": "龙龙果实·幻兽种·麒麟形态",
+          "type": "zoan-mythical",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "d48bc76d6e3293b9"
+    }
+  },
+  {
     "id": "kinemon",
     "name": "锦卫门",
     "nameEn": "Kin'emon",
@@ -4181,11 +5136,21 @@ export const characters: Character[] = [
         "chapter": 23,
         "name": "克拉巴特尔",
         "description": "在漫画第 23 话登场。"
+      },
+      {
+        "chapter": 26,
+        "name": "克洛",
+        "aliases": [
+          "克洛",
+          "Kuro",
+          "克拉巴特尔"
+        ],
+        "description": "管家克拉巴特尔是海贼克洛，他计划夺取可雅的财产。"
       }
     ],
     "bioCredit": {
       "kind": "editorial",
-      "inputHash": "84c8ab7e8d196fa3"
+      "inputHash": "4de6a864c2455427"
     }
   },
   {
@@ -4328,6 +5293,148 @@ export const characters: Character[] = [
     "bioCredit": {
       "kind": "editorial",
       "inputHash": "7184c54dffe7103a"
+    }
+  },
+  {
+    "id": "lilith",
+    "name": "莉莉丝",
+    "nameEn": "Lilith",
+    "aliases": [
+      "莉莉丝",
+      "莉莉斯",
+      "莉莉絲",
+      "02号分身",
+      "恶",
+      "贝加庞克02",
+      "Lilith",
+      "lilith",
+      "貝卡帕庫/莉莉絲"
+    ],
+    "factions": [
+      "egghead-lab"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·蛋头岛",
+    "firstArc": "egghead",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 7,
+    "description": "贝加庞克的 02 号分身「恶」，从蛋头岛随草帽一伙抵达艾尔巴夫。",
+    "bio": "莉莉丝驾驶巨大机器人出现在千阳号旁，自称贝加庞克。离开蛋头岛后，她带着研究设备来到巨人国，打算重建实验室。海象学校和猫头鹰图书馆遭袭时，她拿出发明协助灭火。",
+    "avatar": "/avatars/lilith.webp",
+    "reference": {
+      "title": "貝卡帕庫/莉莉絲",
+      "revision": 56360,
+      "debut": 1061
+    },
+    "history": [
+      {
+        "chapter": 1061,
+        "name": "自称贝加庞克的女子",
+        "aliases": [],
+        "description": "驾驶巨大机器人出现在草帽一伙面前。",
+        "factions": []
+      },
+      {
+        "chapter": 1062,
+        "name": "莉莉丝",
+        "aliases": [
+          "莉莉丝",
+          "Lilith",
+          "02号分身"
+        ],
+        "description": "身份是贝加庞克的 02 号分身「恶」。",
+        "factions": [
+          "egghead-lab"
+        ]
+      },
+      {
+        "chapter": 1134,
+        "description": "已将从蛋头岛带来的箱子运到艾尔巴夫，计划在新实验室继续研究。"
+      },
+      {
+        "chapter": 1176,
+        "description": "取出自己的发明，为遭到袭击的海象学校和猫头鹰图书馆灭火。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "be24e593e5577185"
+    }
+  },
+  {
+    "id": "loki",
+    "name": "洛基",
+    "nameEn": "Loki",
+    "aliases": [
+      "洛基",
+      "洛基王子",
+      "被诅咒的王子",
+      "Loki",
+      "loki"
+    ],
+    "factions": [
+      "elbaf-kingdom"
+    ],
+    "bounty": 2600000000,
+    "fruit": {
+      "name": "龙龙果实·幻兽种·尼德霍格形态",
+      "type": "zoan-mythical",
+      "awakened": false
+    },
+    "haki": [
+      "见闻色",
+      "霸王色"
+    ],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "elbaf",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 9,
+    "description": "艾尔巴夫的王子，海尔丁同父异母的弟弟，曾长期被锁在冥界。",
+    "bio": "路飞循着声音在冥界见到洛基。巨人们将父王之死归咎于他，海尔丁也不愿交出最后的钥匙。直到洛基亲口讲述古堡中的那个夜晚，兄弟才得以重新理解彼此。",
+    "avatar": "/avatars/loki.webp",
+    "reference": {
+      "title": "洛基",
+      "revision": 56863,
+      "debut": 1130
+    },
+    "history": [
+      {
+        "chapter": 1130,
+        "name": "洛基",
+        "description": "路飞在冥界见到被锁在宝树附近的巨人王子。",
+        "factions": [
+          "elbaf-kingdom"
+        ],
+        "aliases": [
+          "洛基",
+          "Loki"
+        ]
+      },
+      {
+        "chapter": 1131,
+        "bounty": 2600000000
+      },
+      {
+        "chapter": 1171,
+        "description": "听完王宫往事后，海尔丁解开了洛基的最后一道枷锁。"
+      },
+      {
+        "chapter": 1175,
+        "fruit": {
+          "name": "龙龙果实·幻兽种·尼德霍格形态",
+          "type": "zoan-mythical",
+          "awakened": false
+        },
+        "description": "亚鲁鲁的回忆交代了王国果实的真名，洛基在战斗中展现巨龙形态。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "73bca2e0bf247a04"
     }
   },
   {
@@ -5811,6 +6918,112 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "ripley",
+    "name": "莉普莉",
+    "nameEn": "Ripley",
+    "aliases": [
+      "莉普莉",
+      "里普利",
+      "利普莉",
+      "莉普利",
+      "蕾普莉",
+      "Ripley",
+      "ripley"
+    ],
+    "factions": [
+      "elbaf-kingdom"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": null,
+    "firstArc": "elbaf",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 6,
+    "description": "海象学校的巨人族教师，是科隆的母亲、贾巴的伴侣。",
+    "bio": "莉普莉带弗兰奇看见宝树上的古老壁画，也让草帽一伙了解巨人族学校的变化。孩子与学校遭到袭击时，她同战士们分头寻找救援办法。",
+    "avatar": "/avatars/ripley.webp",
+    "reference": {
+      "title": "Ripley",
+      "revision": 2138165,
+      "debut": 1134,
+      "language": "en"
+    },
+    "history": [
+      {
+        "chapter": 1134,
+        "name": "莉普莉",
+        "description": "草帽一伙来到海象学校时登场的巨人族教师。",
+        "factions": [
+          "elbaf-kingdom"
+        ],
+        "aliases": [
+          "莉普莉",
+          "Ripley"
+        ]
+      },
+      {
+        "chapter": 1139,
+        "description": "科隆的母亲、贾巴的伴侣。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "f0eb75c81c0ffcae"
+    }
+  },
+  {
+    "id": "road",
+    "name": "罗德",
+    "nameEn": "Road",
+    "aliases": [
+      "罗德",
+      "罗多",
+      "羅德",
+      "太阳神",
+      "Road",
+      "road"
+    ],
+    "factions": [
+      "new-giant-warrior-pirates"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路·艾尔巴夫",
+    "firstArc": "whole-cake",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 6,
+    "description": "新巨兵海贼团航海士，用积木搭起由「太阳神」统治的国度。",
+    "bio": "罗德把路飞等人困在自己搭建的布景中，一度以巨大面具掩饰身份。伙伴们识破这座国度后突破了边界，他随后又被拉去给路飞、索隆和娜美带路。",
+    "avatar": "/avatars/road.webp",
+    "reference": {
+      "title": "羅德",
+      "revision": 50505,
+      "debut": 898
+    },
+    "history": [
+      {
+        "chapter": 898,
+        "name": "罗德",
+        "description": "草帽大船团扉页连载介绍的新巨兵海贼团航海士。",
+        "factions": [
+          "new-giant-warrior-pirates"
+        ],
+        "aliases": [
+          "罗德",
+          "Road"
+        ]
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "1012845abe9bf81f"
+    }
+  },
+  {
     "id": "robin",
     "name": "妮可·罗宾",
     "nameEn": "Nico Robin",
@@ -5893,6 +7106,68 @@ export const characters: Character[] = [
     "bioCredit": {
       "kind": "editorial",
       "inputHash": "d4afe7104423061c"
+    }
+  },
+  {
+    "id": "rocks",
+    "name": "洛克斯·D·吉贝克",
+    "nameEn": "Rocks D. Xebec",
+    "aliases": [
+      "洛克斯·D·吉贝克",
+      "洛克斯",
+      "洛克斯·D·吉貝克",
+      "吉贝克",
+      "Rocks D. Xebec",
+      "rocks"
+    ],
+    "factions": [
+      "rocks-pirates"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [
+      "武装色",
+      "霸王色"
+    ],
+    "origin": "西海·神之谷",
+    "firstArc": "wano",
+    "lastArc": "elbaf",
+    "status": "dead",
+    "importance": 9,
+    "description": "洛克斯海贼团船长，曾招揽哈拉尔德，神之谷事件的核心人物。",
+    "bio": "洛克斯希望哈拉尔德加入自己的阵营，屡次拜访艾尔巴夫。年幼的洛基反过来想登上他的船，却一次次被拒绝。巨人王家的回忆将他的行踪与神之谷的结局接在了一起。",
+    "avatar": "/avatars/rocks.webp",
+    "reference": {
+      "title": "洛克斯·D·吉貝克",
+      "revision": 53786,
+      "debut": 957
+    },
+    "history": [
+      {
+        "chapter": 957,
+        "name": "洛克斯·D·吉贝克",
+        "description": "战国向海兵们回顾了洛克斯海贼团的历史。",
+        "factions": [
+          "rocks-pirates"
+        ],
+        "aliases": [
+          "洛克斯·D·吉贝克",
+          "Rocks D. Xebec"
+        ],
+        "status": "dead"
+      },
+      {
+        "chapter": 1154,
+        "description": "艾尔巴夫的回忆揭示，与哈拉尔德有往来的洛克斯是蒂奇的父亲。"
+      },
+      {
+        "chapter": 1166,
+        "status": "dead"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "7ac99d4f111b2cf0"
     }
   },
   {
@@ -6197,6 +7472,66 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "saul",
+    "name": "哈古瓦尔·D·萨乌罗",
+    "nameEn": "Jaguar D. Saul",
+    "aliases": [
+      "哈古瓦尔·D·萨乌罗",
+      "萨乌罗",
+      "萨龙",
+      "萨乌洛",
+      "哈古瓦爾·D·薩烏羅",
+      "Jaguar D. Saul",
+      "saul"
+    ],
+    "factions": [
+      "faction-02",
+      "elbaf-kingdom"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "南海",
+    "firstArc": "enies-lobby",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 8,
+    "description": "原海军中将，在奥哈拉保护幼年的罗宾，后来守护艾尔巴夫的书籍。",
+    "bio": "萨乌罗教小罗宾在难过时也试着笑出来，并在屠魔令中为她争取逃生的机会。罗宾一直记得那阵笑声。二十二年后，她来到艾尔巴夫，两人终于当面确认彼此都活了下来。",
+    "avatar": "/avatars/saul.webp",
+    "reference": {
+      "title": "哈古瓦爾·D·薩烏羅",
+      "revision": 54452,
+      "debut": 392
+    },
+    "history": [
+      {
+        "chapter": 392,
+        "name": "萨乌罗",
+        "description": "漂流到奥哈拉的原海军中将，与幼年的罗宾成为朋友。",
+        "factions": [
+          "faction-02"
+        ],
+        "aliases": [
+          "萨乌罗",
+          "哈古瓦尔·D·萨乌罗",
+          "Jaguar D. Saul"
+        ]
+      },
+      {
+        "chapter": 1133,
+        "factions": [
+          "elbaf-kingdom"
+        ],
+        "description": "在艾尔巴夫与罗宾重逢，守护从奥哈拉保留下来的书籍。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6465c7dc7d3aac01"
+    }
+  },
+  {
     "id": "sengoku",
     "name": "战国",
     "nameEn": "Sengoku",
@@ -6287,6 +7622,70 @@ export const characters: Character[] = [
     "bioCredit": {
       "kind": "editorial",
       "inputHash": "873fd6459c179657"
+    }
+  },
+  {
+    "id": "shamrock",
+    "name": "费加兰德·夏姆洛克",
+    "nameEn": "Figarland Shamrock",
+    "aliases": [
+      "费加兰德·夏姆洛克",
+      "夏姆洛克",
+      "香姆洛克",
+      "費加蘭德·夏姆洛克",
+      "Figarland Shamrock",
+      "shamrock"
+    ],
+    "factions": [
+      "gods-knights"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "西海·神之谷",
+    "firstArc": "wano",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 8,
+    "description": "神之骑士团团长，格林古之子、香克斯的孪生兄长。",
+    "bio": "夏姆洛克曾以斗篷遮面出现在玛丽乔亚。后来他与军子到冥界招揽洛基，由于外貌与香克斯相似而受到追问。他亲口说明了两人的孪生关系。",
+    "avatar": "/avatars/shamrock.webp",
+    "reference": {
+      "title": "費加蘭德·夏姆洛克",
+      "revision": 56985,
+      "debut": 907
+    },
+    "history": [
+      {
+        "chapter": 907,
+        "name": "披斗篷的访客",
+        "description": "在玛丽乔亚秘密会见五老星的访客。",
+        "factions": [],
+        "aliases": [
+          "披斗篷的访客"
+        ]
+      },
+      {
+        "chapter": 1137,
+        "name": "费加兰德·夏姆洛克",
+        "aliases": [
+          "费加兰德·夏姆洛克",
+          "夏姆洛克",
+          "Figarland Shamrock"
+        ],
+        "factions": [
+          "gods-knights"
+        ],
+        "description": "格林古之子、神之骑士团团长。"
+      },
+      {
+        "chapter": 1138,
+        "description": "向洛基说明自己与香克斯是双胞胎。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "e803a2e5faa5e0c7"
     }
   },
   {
@@ -6530,6 +7929,70 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "sommers",
+    "name": "谢泼德·索玛兹",
+    "nameEn": "Shepherd Sommers",
+    "aliases": [
+      "谢泼德·索玛兹",
+      "索玛兹",
+      "索马兹圣",
+      "索瑪茲聖",
+      "Shepherd Sommers",
+      "sommers"
+    ],
+    "factions": [
+      "gods-knights"
+    ],
+    "bounty": null,
+    "fruit": {
+      "name": "荆棘果实",
+      "type": "paramecia",
+      "awakened": false
+    },
+    "haki": [],
+    "origin": null,
+    "firstArc": "elbaf",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 7,
+    "description": "使用荆棘果实的神之骑士团成员，以巨人族的孩子要挟艾尔巴夫。",
+    "bio": "索玛兹在孩子身边设下无形荆棘，阻止家人和老师把他们带回。他向亚鲁鲁提出摧毁学校和图书馆的要求，在这场对峙中先后遇上罗宾与贾巴。",
+    "avatar": "/avatars/sommers.webp",
+    "reference": {
+      "title": "Shepherd Sommers",
+      "revision": 2138644,
+      "debut": 1140,
+      "language": "en"
+    },
+    "history": [
+      {
+        "chapter": 1140,
+        "name": "索玛兹",
+        "description": "应召进入艾尔巴夫的神之骑士团成员。",
+        "factions": [
+          "gods-knights"
+        ],
+        "aliases": [
+          "索玛兹",
+          "谢泼德·索玛兹",
+          "Shepherd Sommers"
+        ]
+      },
+      {
+        "chapter": 1143,
+        "fruit": {
+          "name": "荆棘果实",
+          "type": "paramecia",
+          "awakened": false
+        }
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "6d6d0a3e1aafe322"
+    }
+  },
+  {
     "id": "spandam",
     "name": "斯潘达姆",
     "nameEn": "Spandam",
@@ -6570,6 +8033,60 @@ export const characters: Character[] = [
     }
   },
   {
+    "id": "stansen",
+    "name": "斯坦森",
+    "nameEn": "Stansen",
+    "aliases": [
+      "斯坦森",
+      "史坦森",
+      "斯坦森船匠",
+      "Stansen",
+      "stansen"
+    ],
+    "factions": [
+      "new-giant-warrior-pirates"
+    ],
+    "bounty": null,
+    "fruit": null,
+    "haki": [],
+    "origin": "伟大航路",
+    "firstArc": "sabaody",
+    "lastArc": null,
+    "status": "alive",
+    "importance": 6,
+    "description": "新巨兵海贼团船匠，曾在香波地的人口拍卖会被囚。",
+    "bio": "斯坦森与雷利都曾被关在香波地的拍卖场。获得自由后，他作为船匠与海尔丁等人一同航行；当草帽一伙来到巨人国时，他已经在准备欢迎客人的宴席。",
+    "avatar": "/avatars/stansen.webp",
+    "reference": {
+      "title": "史坦森",
+      "revision": 53356,
+      "debut": 500
+    },
+    "history": [
+      {
+        "chapter": 500,
+        "name": "斯坦森",
+        "description": "与雷利关在同一拍卖场的巨人。",
+        "factions": [],
+        "aliases": [
+          "斯坦森",
+          "Stansen"
+        ]
+      },
+      {
+        "chapter": 897,
+        "factions": [
+          "new-giant-warrior-pirates"
+        ],
+        "description": "新巨兵海贼团的船匠。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "da3dc94ded2a2cd3"
+    }
+  },
+  {
     "id": "sugar",
     "name": "砂糖",
     "nameEn": "Sugar",
@@ -6607,11 +8124,21 @@ export const characters: Character[] = [
         "chapter": 682,
         "name": "神秘少女",
         "description": "在漫画第 682 话登场。"
+      },
+      {
+        "chapter": 738,
+        "name": "砂糖",
+        "aliases": [
+          "砂糖",
+          "Sugar",
+          "神秘少女"
+        ],
+        "description": "砂糖是唐吉诃德家族的特别干部，掌控着把人变为玩具的能力。"
       }
     ],
     "bioCredit": {
       "kind": "editorial",
-      "inputHash": "d0134501ccc0ff3c"
+      "inputHash": "19ac5537248152c7"
     }
   },
   {
@@ -6903,6 +8430,92 @@ export const characters: Character[] = [
     "bioCredit": {
       "kind": "editorial",
       "inputHash": "5bca9c288391c76a"
+    }
+  },
+  {
+    "id": "vegapunk",
+    "name": "贝加庞克",
+    "nameEn": "Dr. Vegapunk",
+    "aliases": [
+      "贝加庞克",
+      "贝卡帕库",
+      "斯特拉",
+      "本体",
+      "贝加朋克",
+      "Vegapunk",
+      "Dr. Vegapunk",
+      "vegapunk",
+      "貝卡帕庫"
+    ],
+    "factions": [
+      "faction-16",
+      "egghead-lab"
+    ],
+    "bounty": null,
+    "fruit": {
+      "name": "脑脑果实",
+      "type": "paramecia",
+      "awakened": false
+    },
+    "haki": [],
+    "origin": "伟大航路·机关岛巴尔基摩亚",
+    "firstArc": "punk-hazard",
+    "lastArc": "egghead",
+    "status": "dead",
+    "importance": 9,
+    "description": "指科学家本体斯特拉。脑脑果实让他能储存海量知识，他在蛋头岛与六个分身共同研究。",
+    "bio": "贝加庞克在奥哈拉的废墟寻找学者们留下的知识，也将蛋头岛的研究与庞克记录相连。为了给波妮治病，他与熊谈妥的方案被世界政府加上了苛刻的条件。本体在蛋头岛受到致命攻击，分身的经历则分别延续。",
+    "avatar": "/avatars/vegapunk.webp",
+    "reference": {
+      "title": "貝卡帕庫",
+      "revision": 54276,
+      "debut": 684
+    },
+    "history": [
+      {
+        "chapter": 684,
+        "name": "贝加庞克",
+        "aliases": [
+          "贝加庞克",
+          "Vegapunk"
+        ],
+        "description": "在凯撒的庞克哈萨德回忆中，以遮蔽面容的形象出现。",
+        "factions": [
+          "faction-16"
+        ]
+      },
+      {
+        "chapter": 1066,
+        "name": "贝加庞克",
+        "aliases": [
+          "贝加庞克",
+          "斯特拉",
+          "本体",
+          "Dr. Vegapunk"
+        ],
+        "description": "路飞一行在蛋头岛遇见科学家本体。",
+        "factions": [
+          "egghead-lab"
+        ]
+      },
+      {
+        "chapter": 1067,
+        "fruit": {
+          "name": "脑脑果实",
+          "type": "paramecia",
+          "awakened": false
+        },
+        "description": "向路飞解释脑脑果实、庞克记录与分身的运作，并请求带自己离岛。"
+      },
+      {
+        "chapter": 1124,
+        "status": "dead",
+        "description": "本体遭致命攻击。莉莉丝向草帽一伙说明，贝加庞克的延续还与庞克记录及各分身有关。"
+      }
+    ],
+    "bioCredit": {
+      "kind": "editorial",
+      "inputHash": "e487400752117024"
     }
   },
   {
@@ -11769,6 +13382,630 @@ export const relations: Relation[] = [
     "label": "贝尔接过薇薇发现的炸弹，飞离广场以保护王都",
     "sinceArc": "alabasta",
     "chapter": 208
+  },
+  {
+    "source": "dorry",
+    "target": "brogy",
+    "type": "rival",
+    "label": "东利与布洛基以火山喷发为信号，持续在小花园决斗",
+    "sinceArc": "alabasta",
+    "chapter": 116
+  },
+  {
+    "source": "dorry",
+    "target": "brogy",
+    "type": "crew",
+    "label": "两人是昔日巨兵海贼团的共同船长",
+    "sinceArc": "alabasta",
+    "chapter": 116
+  },
+  {
+    "source": "dorry",
+    "target": "luffy",
+    "type": "ally",
+    "label": "和布洛基共同为草帽一伙的船开出离岛航路",
+    "sinceArc": "alabasta",
+    "chapter": 129
+  },
+  {
+    "source": "brogy",
+    "target": "luffy",
+    "type": "ally",
+    "label": "布洛基和东利联手护送草帽一伙离开小花园",
+    "sinceArc": "alabasta",
+    "chapter": 129
+  },
+  {
+    "source": "brogy",
+    "target": "usopp",
+    "type": "ally",
+    "label": "布洛基为乘船离开小花园的乌索普等人开路，乌索普因此更加向往巨人的故乡",
+    "sinceArc": "alabasta",
+    "chapter": 129
+  },
+  {
+    "source": "saul",
+    "target": "robin",
+    "type": "ally",
+    "label": "萨乌罗保护幼年的罗宾，劝她活下去寻找伙伴",
+    "sinceArc": "enies-lobby",
+    "chapter": 396
+  },
+  {
+    "source": "aokiji",
+    "target": "saul",
+    "type": "enemy",
+    "label": "库赞在奥哈拉拦住试图带罗宾逃生的萨乌罗",
+    "sinceArc": "enies-lobby",
+    "chapter": 397
+  },
+  {
+    "source": "luffy",
+    "target": "saul",
+    "type": "ally",
+    "label": "路飞为罗宾当年获救向萨乌罗道谢，两人也互相感谢对方守护罗宾",
+    "sinceArc": "elbaf",
+    "chapter": 1134
+  },
+  {
+    "source": "roger",
+    "target": "gaban",
+    "type": "crew",
+    "label": "贾巴作为罗杰海贼团成员在御田的航海回忆中登场",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "rayleigh",
+    "target": "gaban",
+    "type": "crew",
+    "label": "雷利与贾巴同为罗杰船员，在与白胡子船队相遇时并肩行动",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "gaban",
+    "target": "garp",
+    "type": "ally",
+    "label": "神之谷沉没时，贾巴与雷利将卡普和罗杰带离战场",
+    "sinceArc": "elbaf",
+    "chapter": 1166
+  },
+  {
+    "source": "gaban",
+    "target": "shanks",
+    "type": "ally",
+    "label": "两人在古堡出手阻拦失控的哈拉尔德，为洛基争取时间",
+    "sinceArc": "elbaf",
+    "chapter": 1169
+  },
+  {
+    "source": "gaban",
+    "target": "ripley",
+    "type": "lover",
+    "label": "草帽一伙得知贾巴与莉普莉在艾尔巴夫组成家庭",
+    "sinceArc": "elbaf",
+    "chapter": 1139
+  },
+  {
+    "source": "gaban",
+    "target": "colon",
+    "type": "family",
+    "label": "科隆是贾巴的儿子",
+    "sinceArc": "elbaf",
+    "chapter": 1139
+  },
+  {
+    "source": "ripley",
+    "target": "colon",
+    "type": "family",
+    "label": "科隆与母亲莉普莉在海象学校同草帽一伙相遇",
+    "sinceArc": "elbaf",
+    "chapter": 1135
+  },
+  {
+    "source": "gaban",
+    "target": "luffy",
+    "type": "rival",
+    "label": "贾巴以解开洛基锁链的钥匙考验路飞",
+    "sinceArc": "elbaf",
+    "chapter": 1140
+  },
+  {
+    "source": "gaban",
+    "target": "sommers",
+    "type": "enemy",
+    "label": "贾巴出手阻止索玛兹继续攻击罗宾",
+    "sinceArc": "elbaf",
+    "chapter": 1148
+  },
+  {
+    "source": "gunko",
+    "target": "gaban",
+    "type": "enemy",
+    "label": "军子抓住科隆，迫使贾巴放下武器",
+    "sinceArc": "elbaf",
+    "chapter": 1149
+  },
+  {
+    "source": "chopper",
+    "target": "gaban",
+    "type": "ally",
+    "label": "乔巴在贾巴落下阳界时救了他",
+    "sinceArc": "elbaf",
+    "chapter": 1151
+  },
+  {
+    "source": "luffy",
+    "target": "hajrudin",
+    "type": "rival",
+    "label": "在德雷斯罗萨竞技场交手",
+    "sinceArc": "dressrosa",
+    "chapter": 714
+  },
+  {
+    "source": "luffy",
+    "target": "hajrudin",
+    "type": "ally",
+    "label": "海尔丁率领新巨兵海贼团饮下结义酒，加入草帽大船团",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "hajrudin",
+    "target": "stansen",
+    "type": "crew",
+    "label": "新巨兵海贼团成员介绍确认斯坦森担任船匠",
+    "sinceArc": "whole-cake",
+    "chapter": 897
+  },
+  {
+    "source": "hajrudin",
+    "target": "road",
+    "type": "crew",
+    "label": "扉页连载介绍海尔丁麾下的航海士罗德",
+    "sinceArc": "whole-cake",
+    "chapter": 898
+  },
+  {
+    "source": "hajrudin",
+    "target": "goldberg",
+    "type": "crew",
+    "label": "扉页连载介绍海尔丁麾下的厨师戈德巴古",
+    "sinceArc": "whole-cake",
+    "chapter": 899
+  },
+  {
+    "source": "hajrudin",
+    "target": "gerd",
+    "type": "crew",
+    "label": "扉页连载介绍海尔丁麾下的船医葛尔兹",
+    "sinceArc": "whole-cake",
+    "chapter": 901
+  },
+  {
+    "source": "hajrudin",
+    "target": "stansen",
+    "type": "ally",
+    "label": "两人为来到艾尔巴夫的草帽一伙准备宴席",
+    "sinceArc": "elbaf",
+    "chapter": 1131
+  },
+  {
+    "source": "gerd",
+    "target": "goldberg",
+    "type": "ally",
+    "label": "两人联手拦住追赶草帽一伙的罗德",
+    "sinceArc": "elbaf",
+    "chapter": 1132
+  },
+  {
+    "source": "luffy",
+    "target": "goldberg",
+    "type": "ally",
+    "label": "戈德巴古和葛尔兹帮助路飞一行摆脱罗德",
+    "sinceArc": "elbaf",
+    "chapter": 1132
+  },
+  {
+    "source": "luffy",
+    "target": "gerd",
+    "type": "ally",
+    "label": "葛尔兹和戈德巴古帮助从积木布景逃出的同伴",
+    "sinceArc": "elbaf",
+    "chapter": 1132
+  },
+  {
+    "source": "road",
+    "target": "nami",
+    "type": "enemy",
+    "label": "娜美反击阻止众人逃出积木国度的罗德",
+    "sinceArc": "elbaf",
+    "chapter": 1129
+  },
+  {
+    "source": "road",
+    "target": "luffy",
+    "type": "ally",
+    "label": "罗德为前往古堡寻找钥匙的路飞一行带路",
+    "sinceArc": "elbaf",
+    "chapter": 1136
+  },
+  {
+    "source": "franky",
+    "target": "ripley",
+    "type": "ally",
+    "label": "莉普莉带弗兰奇察看并讨论流传下来的壁画",
+    "sinceArc": "elbaf",
+    "chapter": 1138
+  },
+  {
+    "source": "colon",
+    "target": "nami",
+    "type": "ally",
+    "label": "科隆操纵载具，带娜美等人寻找入侵者",
+    "sinceArc": "elbaf",
+    "chapter": 1144
+  },
+  {
+    "source": "gunko",
+    "target": "colon",
+    "type": "enemy",
+    "label": "军子击退前来寻找入侵者的一行人，将科隆扣作人质",
+    "sinceArc": "elbaf",
+    "chapter": 1146
+  },
+  {
+    "source": "saul",
+    "target": "sommers",
+    "type": "enemy",
+    "label": "萨乌罗试图保护巨人国学校的孩子，受到索玛兹的阻拦",
+    "sinceArc": "elbaf",
+    "chapter": 1146
+  },
+  {
+    "source": "sommers",
+    "target": "jarul",
+    "type": "enemy",
+    "label": "索玛兹通过广播向亚鲁鲁提出摧毁学校和图书馆的条件",
+    "sinceArc": "elbaf",
+    "chapter": 1147
+  },
+  {
+    "source": "robin",
+    "target": "sommers",
+    "type": "enemy",
+    "label": "罗宾为保护孩子和书籍，前去阻止索玛兹",
+    "sinceArc": "elbaf",
+    "chapter": 1148
+  },
+  {
+    "source": "killingham",
+    "target": "robin",
+    "type": "enemy",
+    "label": "麒麟戈姆看见萨乌罗和罗宾赶往图书馆，命令梦魇摧毁建筑",
+    "sinceArc": "elbaf",
+    "chapter": 1176
+  },
+  {
+    "source": "sommers",
+    "target": "killingham",
+    "type": "ally",
+    "label": "二人应召前往艾尔巴夫，执行神之骑士团的人质行动",
+    "sinceArc": "elbaf",
+    "chapter": 1140
+  },
+  {
+    "source": "gunko",
+    "target": "killingham",
+    "type": "ally",
+    "label": "军子的箭头引导孩子，麒麟戈姆制造的梦魇阻挡营救",
+    "sinceArc": "elbaf",
+    "chapter": 1142
+  },
+  {
+    "source": "sommers",
+    "target": "gunko",
+    "type": "ally",
+    "label": "索玛兹用荆棘保护军子正在引走的人质队列",
+    "sinceArc": "elbaf",
+    "chapter": 1143
+  },
+  {
+    "source": "gunko",
+    "target": "shamrock",
+    "type": "ally",
+    "label": "二人共同向洛基提出骑士团的要求，准备接下来的任务",
+    "sinceArc": "elbaf",
+    "chapter": 1137
+  },
+  {
+    "source": "gunko",
+    "target": "loki",
+    "type": "enemy",
+    "label": "洛基拒绝加入骑士团后，军子对被缚的王子出手",
+    "sinceArc": "elbaf",
+    "chapter": 1137
+  },
+  {
+    "source": "shamrock",
+    "target": "loki",
+    "type": "enemy",
+    "label": "夏姆洛克以佩剑的力量攻击冥界中的洛基",
+    "sinceArc": "elbaf",
+    "chapter": 1138
+  },
+  {
+    "source": "shamrock",
+    "target": "shanks",
+    "type": "family",
+    "label": "夏姆洛克直接说明香克斯是自己的孪生兄弟",
+    "sinceArc": "elbaf",
+    "chapter": 1138
+  },
+  {
+    "source": "shamrock",
+    "target": "garling",
+    "type": "family",
+    "label": "夏姆洛克以格林古之子的身份被介绍",
+    "sinceArc": "elbaf",
+    "chapter": 1137
+  },
+  {
+    "source": "dragon",
+    "target": "shamrock",
+    "type": "ally",
+    "label": "年轻的龙在神之谷试图带孪生兄弟一同逃离",
+    "sinceArc": "elbaf",
+    "chapter": 1160
+  },
+  {
+    "source": "loki",
+    "target": "hajrudin",
+    "type": "family",
+    "label": "巨人们说明洛基与海尔丁同父异母",
+    "sinceArc": "elbaf",
+    "chapter": 1130
+  },
+  {
+    "source": "harald",
+    "target": "loki",
+    "type": "family",
+    "label": "王家的回忆交代哈拉尔德与王后所生的儿子洛基",
+    "sinceArc": "elbaf",
+    "chapter": 1153
+  },
+  {
+    "source": "harald",
+    "target": "hajrudin",
+    "type": "family",
+    "label": "海尔丁是哈拉尔德与伊达的儿子",
+    "sinceArc": "elbaf",
+    "chapter": 1153
+  },
+  {
+    "source": "shanks",
+    "target": "loki",
+    "type": "rival",
+    "label": "艾尔巴夫的巨人向草帽一行讲述香克斯制服洛基的经过",
+    "sinceArc": "elbaf",
+    "chapter": 1136
+  },
+  {
+    "source": "luffy",
+    "target": "loki",
+    "type": "ally",
+    "label": "路飞为陷在冥界的洛基解除部分锁链",
+    "sinceArc": "elbaf",
+    "chapter": 1141
+  },
+  {
+    "source": "gerd",
+    "target": "loki",
+    "type": "ally",
+    "label": "受伤的洛基倒下时，葛尔兹为他治疗",
+    "sinceArc": "elbaf",
+    "chapter": 1143
+  },
+  {
+    "source": "hajrudin",
+    "target": "loki",
+    "type": "ally",
+    "label": "听完父王之死的真相，海尔丁亲手解开弟弟最后的锁链",
+    "sinceArc": "elbaf",
+    "chapter": 1171
+  },
+  {
+    "source": "jarul",
+    "target": "loki",
+    "type": "ally",
+    "label": "十四年前，亚鲁鲁与洛基一同赶到发生异变的王宫",
+    "sinceArc": "elbaf",
+    "chapter": 1152
+  },
+  {
+    "source": "gaban",
+    "target": "harald",
+    "type": "enemy",
+    "label": "贾巴挡在遭到失控国王追击的洛基面前",
+    "sinceArc": "elbaf",
+    "chapter": 1169
+  },
+  {
+    "source": "rocks",
+    "target": "harald",
+    "type": "rival",
+    "label": "洛克斯与哈拉尔德交锋，之后多次尝试招揽这位国王",
+    "sinceArc": "elbaf",
+    "chapter": 1155
+  },
+  {
+    "source": "rocks",
+    "target": "loki",
+    "type": "enemy",
+    "label": "洛克斯为了见到哈拉尔德而向年幼的洛基出手",
+    "sinceArc": "elbaf",
+    "chapter": 1155
+  },
+  {
+    "source": "rocks",
+    "target": "blackbeard",
+    "type": "family",
+    "label": "艾尔巴夫的回忆揭示，洛克斯是蒂奇的父亲",
+    "sinceArc": "elbaf",
+    "chapter": 1154
+  },
+  {
+    "source": "rocks",
+    "target": "whitebeard",
+    "type": "crew",
+    "label": "战国回顾洛克斯海贼团的船员名单，提到年轻的纽盖特",
+    "sinceArc": "wano",
+    "chapter": 957
+  },
+  {
+    "source": "rocks",
+    "target": "bigmom",
+    "type": "crew",
+    "label": "战国向海兵们讲述玲玲曾是洛克斯的船员",
+    "sinceArc": "wano",
+    "chapter": 957
+  },
+  {
+    "source": "rocks",
+    "target": "kaido",
+    "type": "crew",
+    "label": "凯多年轻时在洛克斯海贼团见习",
+    "sinceArc": "wano",
+    "chapter": 957
+  },
+  {
+    "source": "garling",
+    "target": "rocks",
+    "type": "enemy",
+    "label": "格林古在神之谷向洛克斯下手",
+    "sinceArc": "elbaf",
+    "chapter": 1166
+  },
+  {
+    "source": "imu",
+    "target": "harald",
+    "type": "ally",
+    "label": "哈拉尔德接受与伊姆的契约，被纳入神之骑士团",
+    "sinceArc": "elbaf",
+    "chapter": 1168
+  },
+  {
+    "source": "gerd",
+    "target": "hajrudin",
+    "type": "compatriot",
+    "label": "两人在玲玲的童年回忆中同为艾尔巴夫的巨人孩子",
+    "sinceArc": "whole-cake",
+    "chapter": 866
+  },
+  {
+    "source": "gerd",
+    "target": "bigmom",
+    "type": "ally",
+    "label": "年幼的葛尔兹在艾尔巴夫与小玲玲相识并陪她玩耍",
+    "sinceArc": "whole-cake",
+    "chapter": 866
+  },
+  {
+    "source": "shanks",
+    "target": "dorry",
+    "type": "ally",
+    "label": "红发海贼团在巨人国与东利、布洛基会合",
+    "sinceArc": "egghead",
+    "chapter": 1076
+  },
+  {
+    "source": "shanks",
+    "target": "brogy",
+    "type": "ally",
+    "label": "布洛基与东利回应香克斯的请求，一同准备迎战",
+    "sinceArc": "egghead",
+    "chapter": 1076
+  },
+  {
+    "source": "zoro",
+    "target": "stansen",
+    "type": "ally",
+    "label": "与海尔丁等人协力解救受到控制的巨人战士",
+    "sinceArc": "elbaf",
+    "chapter": 1176
+  },
+  {
+    "source": "vegapunk",
+    "target": "luffy",
+    "type": "ally",
+    "label": "向路飞解释庞克记录，并请求草帽一伙带他离开蛋头岛",
+    "sinceArc": "egghead",
+    "chapter": 1067
+  },
+  {
+    "source": "vegapunk",
+    "target": "lilith",
+    "type": "ally",
+    "label": "本体与 02 号等分身共同研究，并定期通过庞克记录同步见闻",
+    "sinceArc": "egghead",
+    "chapter": 1067
+  },
+  {
+    "source": "vegapunk",
+    "target": "kuma",
+    "type": "ally",
+    "label": "为熊带来波妮的治疗方案，提出以克隆研究分担治疗代价",
+    "sinceArc": "egghead",
+    "chapter": 1099
+  },
+  {
+    "source": "vegapunk",
+    "target": "bonney",
+    "type": "ally",
+    "label": "在世界政府提出条件后，仍为患病的波妮实施治疗",
+    "sinceArc": "egghead",
+    "chapter": 1100
+  },
+  {
+    "source": "kizaru",
+    "target": "vegapunk",
+    "type": "enemy",
+    "label": "黄猿在逃离蛋头岛的行动中攻击已受伤的本体",
+    "sinceArc": "egghead",
+    "chapter": 1108
+  },
+  {
+    "source": "lilith",
+    "target": "luffy",
+    "type": "ally",
+    "label": "莉莉丝向为失去贝加庞克而自责的路飞说明分身与本体的联系",
+    "sinceArc": "egghead",
+    "chapter": 1124
+  },
+  {
+    "source": "lilith",
+    "target": "jinbe",
+    "type": "ally",
+    "label": "甚平把从蛋头岛带出的研究箱交给莉莉丝",
+    "sinceArc": "elbaf",
+    "chapter": 1134
+  },
+  {
+    "source": "lilith",
+    "target": "gerd",
+    "type": "ally",
+    "label": "葛尔兹协助把研究箱运到莉莉丝面前",
+    "sinceArc": "elbaf",
+    "chapter": 1134
+  },
+  {
+    "source": "lilith",
+    "target": "franky",
+    "type": "ally",
+    "label": "学校与图书馆遭袭时，莉莉丝拿出发明，弗兰奇也出力营救",
+    "sinceArc": "elbaf",
+    "chapter": 1176
   }
 ];
 
@@ -11807,6 +14044,16 @@ export const factions: Faction[] = [
     "id": "drum",
     "name": "磁鼓岛与樱花王国",
     "color": "#be91a4"
+  },
+  {
+    "id": "egghead-lab",
+    "name": "蛋头岛研究所",
+    "color": "#71b4b0"
+  },
+  {
+    "id": "elbaf-kingdom",
+    "name": "艾尔巴夫",
+    "color": "#bd8951"
   },
   {
     "id": "faction-01",
@@ -11924,9 +14171,20 @@ export const factions: Faction[] = [
     "color": "#569dad"
   },
   {
+    "id": "giant-warrior-pirates",
+    "name": "巨兵海贼团",
+    "color": "#d49a50"
+  },
+  {
     "id": "god-army",
     "name": "神官军团",
     "color": "#c6b56b"
+  },
+  {
+    "id": "gods-knights",
+    "name": "神之骑士团",
+    "color": "#bb8bb2",
+    "parent": "faction-16"
   },
   {
     "id": "grand-fleet",
@@ -11952,6 +14210,17 @@ export const factions: Faction[] = [
     "id": "new-fishman",
     "name": "新鱼人海贼团",
     "color": "#517688"
+  },
+  {
+    "id": "new-giant-warrior-pirates",
+    "name": "新巨兵海贼团",
+    "color": "#d6976e",
+    "parent": "grand-fleet"
+  },
+  {
+    "id": "rocks-pirates",
+    "name": "洛克斯海贼团",
+    "color": "#a47b94"
   },
   {
     "id": "shandia",
@@ -12076,6 +14345,8 @@ export const FACTION_COLORS: Record<string, string> = {
   "bonney-pirates": "#c58190",
   "donquixote": "#aa7188",
   "drum": "#be91a4",
+  "egghead-lab": "#71b4b0",
+  "elbaf-kingdom": "#bd8951",
   "faction-01": "#ef4444",
   "faction-02": "#3b82f6",
   "faction-03": "#06b6d4",
@@ -12099,12 +14370,16 @@ export const FACTION_COLORS: Record<string, string> = {
   "firetank": "#788b9a",
   "flying-fish": "#6cabb3",
   "galley-la": "#569dad",
+  "giant-warrior-pirates": "#d49a50",
   "god-army": "#c6b56b",
+  "gods-knights": "#bb8bb2",
   "grand-fleet": "#bd8c53",
   "krieg-fleet": "#aa8a66",
   "kuja": "#9c5a7d",
   "minks": "#8abd92",
   "new-fishman": "#517688",
+  "new-giant-warrior-pirates": "#d6976e",
+  "rocks-pirates": "#a47b94",
   "shandia": "#dba970",
   "skypiea-guards": "#75adbd",
   "sun-pirates": "#df935a",

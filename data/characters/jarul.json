@@ -1,0 +1,53 @@
+{
+  "id": "jarul",
+  "name": "亚鲁鲁",
+  "nameEn": "Jarul",
+  "aliases": [
+    "亚鲁鲁",
+    "亚尔尔",
+    "雅鲁鲁",
+    "山胡子",
+    "亞爾爾",
+    "Jarul",
+    "jarul"
+  ],
+  "factions": [
+    "giant-warrior-pirates",
+    "elbaf-kingdom"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "whole-cake",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "巨兵海贼团的前代船长之一，巨人们尊敬的长老。",
+  "bio": "亚鲁鲁经历过玲玲在艾尔巴夫的童年，也见证了哈拉尔德在王宫中的最后时刻。多年后，当骑士团用孩子们作筹码时，是他接下了向全岛发出的威胁。",
+  "avatar": "/avatars/jarul.webp",
+  "reference": {
+    "title": "亞爾爾",
+    "revision": 40519,
+    "debut": 866
+  },
+  "history": [
+    {
+      "chapter": 866,
+      "name": "亚鲁鲁",
+      "description": "在玲玲的童年回忆中出现的巨人族长老。",
+      "factions": [
+        "giant-warrior-pirates",
+        "elbaf-kingdom"
+      ],
+      "aliases": [
+        "亚鲁鲁",
+        "Jarul"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "466b0346989b3df9"
+  }
+}

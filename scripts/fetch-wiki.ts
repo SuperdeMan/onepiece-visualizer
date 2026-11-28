@@ -47,10 +47,12 @@ for (const target of targets) {
       page: target.wikiSlug,
       prop: 'text',
       format: 'json',
-      variant: 'zh-hans',
+      ...(target.language === 'en' ? {} : { variant: 'zh-hans' }),
     });
     const response = await fetchWithRetry(
-      'https://onepiece.fandom.com/zh/api.php?' + args,
+      (target.language === 'en'
+        ? 'https://onepiece.fandom.com/api.php?'
+        : 'https://onepiece.fandom.com/zh/api.php?') + args,
       { retries: options.retries, delayMs: options.delayMs },
     );
     const packet = (await response.json()) as {

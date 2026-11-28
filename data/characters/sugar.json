@@ -36,10 +36,20 @@
       "chapter": 682,
       "name": "神秘少女",
       "description": "在漫画第 682 话登场。"
+    },
+    {
+      "chapter": 738,
+      "name": "砂糖",
+      "aliases": [
+        "砂糖",
+        "Sugar",
+        "神秘少女"
+      ],
+      "description": "砂糖是唐吉诃德家族的特别干部，掌控着把人变为玩具的能力。"
     }
   ],
   "bioCredit": {
     "kind": "editorial",
-    "inputHash": "d0134501ccc0ff3c"
+    "inputHash": "19ac5537248152c7"
   }
 }

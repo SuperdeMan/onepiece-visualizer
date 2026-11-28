@@ -1,0 +1,73 @@
+{
+  "id": "loki",
+  "name": "洛基",
+  "nameEn": "Loki",
+  "aliases": [
+    "洛基",
+    "洛基王子",
+    "被诅咒的王子",
+    "Loki",
+    "loki"
+  ],
+  "factions": [
+    "elbaf-kingdom"
+  ],
+  "bounty": 2600000000,
+  "fruit": {
+    "name": "龙龙果实·幻兽种·尼德霍格形态",
+    "type": "zoan-mythical",
+    "awakened": false
+  },
+  "haki": [
+    "见闻色",
+    "霸王色"
+  ],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "elbaf",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 9,
+  "description": "艾尔巴夫的王子，海尔丁同父异母的弟弟，曾长期被锁在冥界。",
+  "bio": "路飞循着声音在冥界见到洛基。巨人们将父王之死归咎于他，海尔丁也不愿交出最后的钥匙。直到洛基亲口讲述古堡中的那个夜晚，兄弟才得以重新理解彼此。",
+  "avatar": "/avatars/loki.webp",
+  "reference": {
+    "title": "洛基",
+    "revision": 56863,
+    "debut": 1130
+  },
+  "history": [
+    {
+      "chapter": 1130,
+      "name": "洛基",
+      "description": "路飞在冥界见到被锁在宝树附近的巨人王子。",
+      "factions": [
+        "elbaf-kingdom"
+      ],
+      "aliases": [
+        "洛基",
+        "Loki"
+      ]
+    },
+    {
+      "chapter": 1131,
+      "bounty": 2600000000
+    },
+    {
+      "chapter": 1171,
+      "description": "听完王宫往事后，海尔丁解开了洛基的最后一道枷锁。"
+    },
+    {
+      "chapter": 1175,
+      "fruit": {
+        "name": "龙龙果实·幻兽种·尼德霍格形态",
+        "type": "zoan-mythical",
+        "awakened": false
+      },
+      "description": "亚鲁鲁的回忆交代了王国果实的真名，洛基在战斗中展现巨龙形态。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "73bca2e0bf247a04"
+  }
+}

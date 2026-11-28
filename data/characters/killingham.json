@@ -1,0 +1,65 @@
+{
+  "id": "killingham",
+  "name": "里莫西弗·麒麟戈姆",
+  "nameEn": "Rimoshifu Killingham",
+  "aliases": [
+    "里莫西弗·麒麟戈姆",
+    "麒麟戈姆",
+    "奇林戈姆",
+    "基林汉姆",
+    "麒麟汉姆",
+    "Rimoshifu Killingham",
+    "killingham"
+  ],
+  "factions": [
+    "gods-knights"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "龙龙果实·幻兽种·麒麟形态",
+    "type": "zoan-mythical",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "elbaf",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "神之骑士团成员，能以麒麟形态的果实能力把梦魇带入现实。",
+  "bio": "麒麟戈姆利用孩子们的恐惧，在艾尔巴夫制造追逐人群的怪物。他接管海象学校的广播设备，让一场发生在学校与图书馆的危机传遍岛上。",
+  "avatar": "/avatars/killingham.webp",
+  "reference": {
+    "title": "Rimoshifu Killingham",
+    "revision": 2138158,
+    "debut": 1140,
+    "language": "en"
+  },
+  "history": [
+    {
+      "chapter": 1140,
+      "name": "麒麟戈姆",
+      "description": "与索玛兹一同来到艾尔巴夫的骑士。",
+      "factions": [
+        "gods-knights"
+      ],
+      "aliases": [
+        "麒麟戈姆",
+        "里莫西弗·麒麟戈姆",
+        "Rimoshifu Killingham"
+      ]
+    },
+    {
+      "chapter": 1143,
+      "fruit": {
+        "name": "龙龙果实·幻兽种·麒麟形态",
+        "type": "zoan-mythical",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "d48bc76d6e3293b9"
+  }
+}

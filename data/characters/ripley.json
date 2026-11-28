@@ -1,0 +1,56 @@
+{
+  "id": "ripley",
+  "name": "莉普莉",
+  "nameEn": "Ripley",
+  "aliases": [
+    "莉普莉",
+    "里普利",
+    "利普莉",
+    "莉普利",
+    "蕾普莉",
+    "Ripley",
+    "ripley"
+  ],
+  "factions": [
+    "elbaf-kingdom"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "elbaf",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "海象学校的巨人族教师，是科隆的母亲、贾巴的伴侣。",
+  "bio": "莉普莉带弗兰奇看见宝树上的古老壁画，也让草帽一伙了解巨人族学校的变化。孩子与学校遭到袭击时，她同战士们分头寻找救援办法。",
+  "avatar": "/avatars/ripley.webp",
+  "reference": {
+    "title": "Ripley",
+    "revision": 2138165,
+    "debut": 1134,
+    "language": "en"
+  },
+  "history": [
+    {
+      "chapter": 1134,
+      "name": "莉普莉",
+      "description": "草帽一伙来到海象学校时登场的巨人族教师。",
+      "factions": [
+        "elbaf-kingdom"
+      ],
+      "aliases": [
+        "莉普莉",
+        "Ripley"
+      ]
+    },
+    {
+      "chapter": 1139,
+      "description": "科隆的母亲、贾巴的伴侣。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "f0eb75c81c0ffcae"
+  }
+}

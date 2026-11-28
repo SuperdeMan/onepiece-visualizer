@@ -1,0 +1,86 @@
+{
+  "id": "vegapunk",
+  "name": "贝加庞克",
+  "nameEn": "Dr. Vegapunk",
+  "aliases": [
+    "贝加庞克",
+    "贝卡帕库",
+    "斯特拉",
+    "本体",
+    "贝加朋克",
+    "Vegapunk",
+    "Dr. Vegapunk",
+    "vegapunk",
+    "貝卡帕庫"
+  ],
+  "factions": [
+    "faction-16",
+    "egghead-lab"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "脑脑果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": "伟大航路·机关岛巴尔基摩亚",
+  "firstArc": "punk-hazard",
+  "lastArc": "egghead",
+  "status": "dead",
+  "importance": 9,
+  "description": "指科学家本体斯特拉。脑脑果实让他能储存海量知识，他在蛋头岛与六个分身共同研究。",
+  "bio": "贝加庞克在奥哈拉的废墟寻找学者们留下的知识，也将蛋头岛的研究与庞克记录相连。为了给波妮治病，他与熊谈妥的方案被世界政府加上了苛刻的条件。本体在蛋头岛受到致命攻击，分身的经历则分别延续。",
+  "avatar": "/avatars/vegapunk.webp",
+  "reference": {
+    "title": "貝卡帕庫",
+    "revision": 54276,
+    "debut": 684
+  },
+  "history": [
+    {
+      "chapter": 684,
+      "name": "贝加庞克",
+      "aliases": [
+        "贝加庞克",
+        "Vegapunk"
+      ],
+      "description": "在凯撒的庞克哈萨德回忆中，以遮蔽面容的形象出现。",
+      "factions": [
+        "faction-16"
+      ]
+    },
+    {
+      "chapter": 1066,
+      "name": "贝加庞克",
+      "aliases": [
+        "贝加庞克",
+        "斯特拉",
+        "本体",
+        "Dr. Vegapunk"
+      ],
+      "description": "路飞一行在蛋头岛遇见科学家本体。",
+      "factions": [
+        "egghead-lab"
+      ]
+    },
+    {
+      "chapter": 1067,
+      "fruit": {
+        "name": "脑脑果实",
+        "type": "paramecia",
+        "awakened": false
+      },
+      "description": "向路飞解释脑脑果实、庞克记录与分身的运作，并请求带自己离岛。"
+    },
+    {
+      "chapter": 1124,
+      "status": "dead",
+      "description": "本体遭致命攻击。莉莉丝向草帽一伙说明，贝加庞克的延续还与庞克记录及各分身有关。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "e487400752117024"
+  }
+}

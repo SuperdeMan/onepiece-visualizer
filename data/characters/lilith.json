@@ -1,0 +1,69 @@
+{
+  "id": "lilith",
+  "name": "莉莉丝",
+  "nameEn": "Lilith",
+  "aliases": [
+    "莉莉丝",
+    "莉莉斯",
+    "莉莉絲",
+    "02号分身",
+    "恶",
+    "贝加庞克02",
+    "Lilith",
+    "lilith",
+    "貝卡帕庫/莉莉絲"
+  ],
+  "factions": [
+    "egghead-lab"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·蛋头岛",
+  "firstArc": "egghead",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "贝加庞克的 02 号分身「恶」，从蛋头岛随草帽一伙抵达艾尔巴夫。",
+  "bio": "莉莉丝驾驶巨大机器人出现在千阳号旁，自称贝加庞克。离开蛋头岛后，她带着研究设备来到巨人国，打算重建实验室。海象学校和猫头鹰图书馆遭袭时，她拿出发明协助灭火。",
+  "avatar": "/avatars/lilith.webp",
+  "reference": {
+    "title": "貝卡帕庫/莉莉絲",
+    "revision": 56360,
+    "debut": 1061
+  },
+  "history": [
+    {
+      "chapter": 1061,
+      "name": "自称贝加庞克的女子",
+      "aliases": [],
+      "description": "驾驶巨大机器人出现在草帽一伙面前。",
+      "factions": []
+    },
+    {
+      "chapter": 1062,
+      "name": "莉莉丝",
+      "aliases": [
+        "莉莉丝",
+        "Lilith",
+        "02号分身"
+      ],
+      "description": "身份是贝加庞克的 02 号分身「恶」。",
+      "factions": [
+        "egghead-lab"
+      ]
+    },
+    {
+      "chapter": 1134,
+      "description": "已将从蛋头岛带来的箱子运到艾尔巴夫，计划在新实验室继续研究。"
+    },
+    {
+      "chapter": 1176,
+      "description": "取出自己的发明，为遭到袭击的海象学校和猫头鹰图书馆灭火。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "be24e593e5577185"
+  }
+}

@@ -12,6 +12,8 @@ import type { CharacterRelationSummary } from '../lib/characterRelations';
 import { edition } from '../data';
 import {
   arcName,
+  characterSourceUrl,
+  includesEdition,
   formatBounty,
   fruitNames,
   relationshipStyles,
@@ -47,6 +49,7 @@ export default function Sidebar({
   const [relationLimit, setRelationLimit] = useState(8);
   const [showRelations, setShowRelations] = useState(false);
   const scroll = useRef<HTMLDivElement>(null);
+  const historical = !!arc && !includesEdition(arc, edition.throughChapter);
   const faction = factions.find((f) => f.id === node.factions.at(-1));
   const names = new Map(arcs.map((a) => [a.id, arcName(a)]));
   return (
@@ -80,13 +83,7 @@ export default function Sidebar({
       </div>
       <div className="panel-scroll" ref={scroll}>
         <header className="character-intro">
-          {arc ? (
-            <span className="historic-initial" aria-hidden="true">
-              {node.name.slice(-1)}
-            </span>
-          ) : (
-            <img src={node.avatar} alt="" width="70" height="70" />
-          )}
+          <img src={node.avatar} alt="" width="70" height="70" />
           <div>
             <small>{faction?.name ?? (arc ? '篇章档案' : '势力待核')}</small>
             <h2 {...{ elementtiming: 'profile-heading' }}>{node.name}</h2>
@@ -126,7 +123,7 @@ export default function Sidebar({
                   )}
                 </dd>
               </div>
-              {!arc && (
+              {!historical && (
                 <>
                   <div>
                     <dt>出身</dt>
@@ -156,7 +153,11 @@ export default function Sidebar({
             </dl>
             {arc && (
               <p className="reading-note">
-                资料仅显示截至「{arcName(arc)}」已收录的事实。
+                {historical
+                  ? '资料仅显示截至「' + arcName(arc) + '」已收录的事实。'
+                  : '本篇包含本版校订截止的第 ' +
+                    edition.throughChapter +
+                    ' 话。'}
               </p>
             )}
             {node.bio && node.bioCredit && (
@@ -173,10 +174,7 @@ export default function Sidebar({
             {node.reference && (
               <a
                 className="source-link"
-                href={
-                  'https://onepiece.fandom.com/zh/wiki/Special:PermanentLink/' +
-                  node.reference.revision
-                }
+                href={characterSourceUrl(node.reference)}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -210,7 +208,7 @@ export default function Sidebar({
               key={node.id}
               node={node}
               relations={relations}
-              historical={!!arc}
+              historical={historical}
             />
           </>
         )}
@@ -260,7 +258,7 @@ export default function Sidebar({
                       : ''}{' '}
                     ↗
                   </a>
-                  {r.relation.basis === 'profiles' && !arc && (
+                  {r.relation.basis === 'profiles' && !historical && (
                     <span className="pair-sources">
                       人物资料交叉核对{' '}
                       {[node, r.counterpart].map(
@@ -268,10 +266,7 @@ export default function Sidebar({
                           c.reference && (
                             <a
                               key={c.id}
-                              href={
-                                'https://onepiece.fandom.com/zh/wiki/Special:PermanentLink/' +
-                                c.reference.revision
-                              }
+                              href={characterSourceUrl(c.reference)}
                               target="_blank"
                               rel="noreferrer"
                             >

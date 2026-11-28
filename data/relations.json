@@ -4264,5 +4264,629 @@
     "label": "贝尔接过薇薇发现的炸弹，飞离广场以保护王都",
     "sinceArc": "alabasta",
     "chapter": 208
+  },
+  {
+    "source": "dorry",
+    "target": "brogy",
+    "type": "rival",
+    "label": "东利与布洛基以火山喷发为信号，持续在小花园决斗",
+    "sinceArc": "alabasta",
+    "chapter": 116
+  },
+  {
+    "source": "dorry",
+    "target": "brogy",
+    "type": "crew",
+    "label": "两人是昔日巨兵海贼团的共同船长",
+    "sinceArc": "alabasta",
+    "chapter": 116
+  },
+  {
+    "source": "dorry",
+    "target": "luffy",
+    "type": "ally",
+    "label": "和布洛基共同为草帽一伙的船开出离岛航路",
+    "sinceArc": "alabasta",
+    "chapter": 129
+  },
+  {
+    "source": "brogy",
+    "target": "luffy",
+    "type": "ally",
+    "label": "布洛基和东利联手护送草帽一伙离开小花园",
+    "sinceArc": "alabasta",
+    "chapter": 129
+  },
+  {
+    "source": "brogy",
+    "target": "usopp",
+    "type": "ally",
+    "label": "布洛基为乘船离开小花园的乌索普等人开路，乌索普因此更加向往巨人的故乡",
+    "sinceArc": "alabasta",
+    "chapter": 129
+  },
+  {
+    "source": "saul",
+    "target": "robin",
+    "type": "ally",
+    "label": "萨乌罗保护幼年的罗宾，劝她活下去寻找伙伴",
+    "sinceArc": "enies-lobby",
+    "chapter": 396
+  },
+  {
+    "source": "aokiji",
+    "target": "saul",
+    "type": "enemy",
+    "label": "库赞在奥哈拉拦住试图带罗宾逃生的萨乌罗",
+    "sinceArc": "enies-lobby",
+    "chapter": 397
+  },
+  {
+    "source": "luffy",
+    "target": "saul",
+    "type": "ally",
+    "label": "路飞为罗宾当年获救向萨乌罗道谢，两人也互相感谢对方守护罗宾",
+    "sinceArc": "elbaf",
+    "chapter": 1134
+  },
+  {
+    "source": "roger",
+    "target": "gaban",
+    "type": "crew",
+    "label": "贾巴作为罗杰海贼团成员在御田的航海回忆中登场",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "rayleigh",
+    "target": "gaban",
+    "type": "crew",
+    "label": "雷利与贾巴同为罗杰船员，在与白胡子船队相遇时并肩行动",
+    "sinceArc": "wano",
+    "chapter": 966
+  },
+  {
+    "source": "gaban",
+    "target": "garp",
+    "type": "ally",
+    "label": "神之谷沉没时，贾巴与雷利将卡普和罗杰带离战场",
+    "sinceArc": "elbaf",
+    "chapter": 1166
+  },
+  {
+    "source": "gaban",
+    "target": "shanks",
+    "type": "ally",
+    "label": "两人在古堡出手阻拦失控的哈拉尔德，为洛基争取时间",
+    "sinceArc": "elbaf",
+    "chapter": 1169
+  },
+  {
+    "source": "gaban",
+    "target": "ripley",
+    "type": "lover",
+    "label": "草帽一伙得知贾巴与莉普莉在艾尔巴夫组成家庭",
+    "sinceArc": "elbaf",
+    "chapter": 1139
+  },
+  {
+    "source": "gaban",
+    "target": "colon",
+    "type": "family",
+    "label": "科隆是贾巴的儿子",
+    "sinceArc": "elbaf",
+    "chapter": 1139
+  },
+  {
+    "source": "ripley",
+    "target": "colon",
+    "type": "family",
+    "label": "科隆与母亲莉普莉在海象学校同草帽一伙相遇",
+    "sinceArc": "elbaf",
+    "chapter": 1135
+  },
+  {
+    "source": "gaban",
+    "target": "luffy",
+    "type": "rival",
+    "label": "贾巴以解开洛基锁链的钥匙考验路飞",
+    "sinceArc": "elbaf",
+    "chapter": 1140
+  },
+  {
+    "source": "gaban",
+    "target": "sommers",
+    "type": "enemy",
+    "label": "贾巴出手阻止索玛兹继续攻击罗宾",
+    "sinceArc": "elbaf",
+    "chapter": 1148
+  },
+  {
+    "source": "gunko",
+    "target": "gaban",
+    "type": "enemy",
+    "label": "军子抓住科隆，迫使贾巴放下武器",
+    "sinceArc": "elbaf",
+    "chapter": 1149
+  },
+  {
+    "source": "chopper",
+    "target": "gaban",
+    "type": "ally",
+    "label": "乔巴在贾巴落下阳界时救了他",
+    "sinceArc": "elbaf",
+    "chapter": 1151
+  },
+  {
+    "source": "luffy",
+    "target": "hajrudin",
+    "type": "rival",
+    "label": "在德雷斯罗萨竞技场交手",
+    "sinceArc": "dressrosa",
+    "chapter": 714
+  },
+  {
+    "source": "luffy",
+    "target": "hajrudin",
+    "type": "ally",
+    "label": "海尔丁率领新巨兵海贼团饮下结义酒，加入草帽大船团",
+    "sinceArc": "dressrosa",
+    "chapter": 800
+  },
+  {
+    "source": "hajrudin",
+    "target": "stansen",
+    "type": "crew",
+    "label": "新巨兵海贼团成员介绍确认斯坦森担任船匠",
+    "sinceArc": "whole-cake",
+    "chapter": 897
+  },
+  {
+    "source": "hajrudin",
+    "target": "road",
+    "type": "crew",
+    "label": "扉页连载介绍海尔丁麾下的航海士罗德",
+    "sinceArc": "whole-cake",
+    "chapter": 898
+  },
+  {
+    "source": "hajrudin",
+    "target": "goldberg",
+    "type": "crew",
+    "label": "扉页连载介绍海尔丁麾下的厨师戈德巴古",
+    "sinceArc": "whole-cake",
+    "chapter": 899
+  },
+  {
+    "source": "hajrudin",
+    "target": "gerd",
+    "type": "crew",
+    "label": "扉页连载介绍海尔丁麾下的船医葛尔兹",
+    "sinceArc": "whole-cake",
+    "chapter": 901
+  },
+  {
+    "source": "hajrudin",
+    "target": "stansen",
+    "type": "ally",
+    "label": "两人为来到艾尔巴夫的草帽一伙准备宴席",
+    "sinceArc": "elbaf",
+    "chapter": 1131
+  },
+  {
+    "source": "gerd",
+    "target": "goldberg",
+    "type": "ally",
+    "label": "两人联手拦住追赶草帽一伙的罗德",
+    "sinceArc": "elbaf",
+    "chapter": 1132
+  },
+  {
+    "source": "luffy",
+    "target": "goldberg",
+    "type": "ally",
+    "label": "戈德巴古和葛尔兹帮助路飞一行摆脱罗德",
+    "sinceArc": "elbaf",
+    "chapter": 1132
+  },
+  {
+    "source": "luffy",
+    "target": "gerd",
+    "type": "ally",
+    "label": "葛尔兹和戈德巴古帮助从积木布景逃出的同伴",
+    "sinceArc": "elbaf",
+    "chapter": 1132
+  },
+  {
+    "source": "road",
+    "target": "nami",
+    "type": "enemy",
+    "label": "娜美反击阻止众人逃出积木国度的罗德",
+    "sinceArc": "elbaf",
+    "chapter": 1129
+  },
+  {
+    "source": "road",
+    "target": "luffy",
+    "type": "ally",
+    "label": "罗德为前往古堡寻找钥匙的路飞一行带路",
+    "sinceArc": "elbaf",
+    "chapter": 1136
+  },
+  {
+    "source": "franky",
+    "target": "ripley",
+    "type": "ally",
+    "label": "莉普莉带弗兰奇察看并讨论流传下来的壁画",
+    "sinceArc": "elbaf",
+    "chapter": 1138
+  },
+  {
+    "source": "colon",
+    "target": "nami",
+    "type": "ally",
+    "label": "科隆操纵载具，带娜美等人寻找入侵者",
+    "sinceArc": "elbaf",
+    "chapter": 1144
+  },
+  {
+    "source": "gunko",
+    "target": "colon",
+    "type": "enemy",
+    "label": "军子击退前来寻找入侵者的一行人，将科隆扣作人质",
+    "sinceArc": "elbaf",
+    "chapter": 1146
+  },
+  {
+    "source": "saul",
+    "target": "sommers",
+    "type": "enemy",
+    "label": "萨乌罗试图保护巨人国学校的孩子，受到索玛兹的阻拦",
+    "sinceArc": "elbaf",
+    "chapter": 1146
+  },
+  {
+    "source": "sommers",
+    "target": "jarul",
+    "type": "enemy",
+    "label": "索玛兹通过广播向亚鲁鲁提出摧毁学校和图书馆的条件",
+    "sinceArc": "elbaf",
+    "chapter": 1147
+  },
+  {
+    "source": "robin",
+    "target": "sommers",
+    "type": "enemy",
+    "label": "罗宾为保护孩子和书籍，前去阻止索玛兹",
+    "sinceArc": "elbaf",
+    "chapter": 1148
+  },
+  {
+    "source": "killingham",
+    "target": "robin",
+    "type": "enemy",
+    "label": "麒麟戈姆看见萨乌罗和罗宾赶往图书馆，命令梦魇摧毁建筑",
+    "sinceArc": "elbaf",
+    "chapter": 1176
+  },
+  {
+    "source": "sommers",
+    "target": "killingham",
+    "type": "ally",
+    "label": "二人应召前往艾尔巴夫，执行神之骑士团的人质行动",
+    "sinceArc": "elbaf",
+    "chapter": 1140
+  },
+  {
+    "source": "gunko",
+    "target": "killingham",
+    "type": "ally",
+    "label": "军子的箭头引导孩子，麒麟戈姆制造的梦魇阻挡营救",
+    "sinceArc": "elbaf",
+    "chapter": 1142
+  },
+  {
+    "source": "sommers",
+    "target": "gunko",
+    "type": "ally",
+    "label": "索玛兹用荆棘保护军子正在引走的人质队列",
+    "sinceArc": "elbaf",
+    "chapter": 1143
+  },
+  {
+    "source": "gunko",
+    "target": "shamrock",
+    "type": "ally",
+    "label": "二人共同向洛基提出骑士团的要求，准备接下来的任务",
+    "sinceArc": "elbaf",
+    "chapter": 1137
+  },
+  {
+    "source": "gunko",
+    "target": "loki",
+    "type": "enemy",
+    "label": "洛基拒绝加入骑士团后，军子对被缚的王子出手",
+    "sinceArc": "elbaf",
+    "chapter": 1137
+  },
+  {
+    "source": "shamrock",
+    "target": "loki",
+    "type": "enemy",
+    "label": "夏姆洛克以佩剑的力量攻击冥界中的洛基",
+    "sinceArc": "elbaf",
+    "chapter": 1138
+  },
+  {
+    "source": "shamrock",
+    "target": "shanks",
+    "type": "family",
+    "label": "夏姆洛克直接说明香克斯是自己的孪生兄弟",
+    "sinceArc": "elbaf",
+    "chapter": 1138
+  },
+  {
+    "source": "shamrock",
+    "target": "garling",
+    "type": "family",
+    "label": "夏姆洛克以格林古之子的身份被介绍",
+    "sinceArc": "elbaf",
+    "chapter": 1137
+  },
+  {
+    "source": "dragon",
+    "target": "shamrock",
+    "type": "ally",
+    "label": "年轻的龙在神之谷试图带孪生兄弟一同逃离",
+    "sinceArc": "elbaf",
+    "chapter": 1160
+  },
+  {
+    "source": "loki",
+    "target": "hajrudin",
+    "type": "family",
+    "label": "巨人们说明洛基与海尔丁同父异母",
+    "sinceArc": "elbaf",
+    "chapter": 1130
+  },
+  {
+    "source": "harald",
+    "target": "loki",
+    "type": "family",
+    "label": "王家的回忆交代哈拉尔德与王后所生的儿子洛基",
+    "sinceArc": "elbaf",
+    "chapter": 1153
+  },
+  {
+    "source": "harald",
+    "target": "hajrudin",
+    "type": "family",
+    "label": "海尔丁是哈拉尔德与伊达的儿子",
+    "sinceArc": "elbaf",
+    "chapter": 1153
+  },
+  {
+    "source": "shanks",
+    "target": "loki",
+    "type": "rival",
+    "label": "艾尔巴夫的巨人向草帽一行讲述香克斯制服洛基的经过",
+    "sinceArc": "elbaf",
+    "chapter": 1136
+  },
+  {
+    "source": "luffy",
+    "target": "loki",
+    "type": "ally",
+    "label": "路飞为陷在冥界的洛基解除部分锁链",
+    "sinceArc": "elbaf",
+    "chapter": 1141
+  },
+  {
+    "source": "gerd",
+    "target": "loki",
+    "type": "ally",
+    "label": "受伤的洛基倒下时，葛尔兹为他治疗",
+    "sinceArc": "elbaf",
+    "chapter": 1143
+  },
+  {
+    "source": "hajrudin",
+    "target": "loki",
+    "type": "ally",
+    "label": "听完父王之死的真相，海尔丁亲手解开弟弟最后的锁链",
+    "sinceArc": "elbaf",
+    "chapter": 1171
+  },
+  {
+    "source": "jarul",
+    "target": "loki",
+    "type": "ally",
+    "label": "十四年前，亚鲁鲁与洛基一同赶到发生异变的王宫",
+    "sinceArc": "elbaf",
+    "chapter": 1152
+  },
+  {
+    "source": "gaban",
+    "target": "harald",
+    "type": "enemy",
+    "label": "贾巴挡在遭到失控国王追击的洛基面前",
+    "sinceArc": "elbaf",
+    "chapter": 1169
+  },
+  {
+    "source": "rocks",
+    "target": "harald",
+    "type": "rival",
+    "label": "洛克斯与哈拉尔德交锋，之后多次尝试招揽这位国王",
+    "sinceArc": "elbaf",
+    "chapter": 1155
+  },
+  {
+    "source": "rocks",
+    "target": "loki",
+    "type": "enemy",
+    "label": "洛克斯为了见到哈拉尔德而向年幼的洛基出手",
+    "sinceArc": "elbaf",
+    "chapter": 1155
+  },
+  {
+    "source": "rocks",
+    "target": "blackbeard",
+    "type": "family",
+    "label": "艾尔巴夫的回忆揭示，洛克斯是蒂奇的父亲",
+    "sinceArc": "elbaf",
+    "chapter": 1154
+  },
+  {
+    "source": "rocks",
+    "target": "whitebeard",
+    "type": "crew",
+    "label": "战国回顾洛克斯海贼团的船员名单，提到年轻的纽盖特",
+    "sinceArc": "wano",
+    "chapter": 957
+  },
+  {
+    "source": "rocks",
+    "target": "bigmom",
+    "type": "crew",
+    "label": "战国向海兵们讲述玲玲曾是洛克斯的船员",
+    "sinceArc": "wano",
+    "chapter": 957
+  },
+  {
+    "source": "rocks",
+    "target": "kaido",
+    "type": "crew",
+    "label": "凯多年轻时在洛克斯海贼团见习",
+    "sinceArc": "wano",
+    "chapter": 957
+  },
+  {
+    "source": "garling",
+    "target": "rocks",
+    "type": "enemy",
+    "label": "格林古在神之谷向洛克斯下手",
+    "sinceArc": "elbaf",
+    "chapter": 1166
+  },
+  {
+    "source": "imu",
+    "target": "harald",
+    "type": "ally",
+    "label": "哈拉尔德接受与伊姆的契约，被纳入神之骑士团",
+    "sinceArc": "elbaf",
+    "chapter": 1168
+  },
+  {
+    "source": "gerd",
+    "target": "hajrudin",
+    "type": "compatriot",
+    "label": "两人在玲玲的童年回忆中同为艾尔巴夫的巨人孩子",
+    "sinceArc": "whole-cake",
+    "chapter": 866
+  },
+  {
+    "source": "gerd",
+    "target": "bigmom",
+    "type": "ally",
+    "label": "年幼的葛尔兹在艾尔巴夫与小玲玲相识并陪她玩耍",
+    "sinceArc": "whole-cake",
+    "chapter": 866
+  },
+  {
+    "source": "shanks",
+    "target": "dorry",
+    "type": "ally",
+    "label": "红发海贼团在巨人国与东利、布洛基会合",
+    "sinceArc": "egghead",
+    "chapter": 1076
+  },
+  {
+    "source": "shanks",
+    "target": "brogy",
+    "type": "ally",
+    "label": "布洛基与东利回应香克斯的请求，一同准备迎战",
+    "sinceArc": "egghead",
+    "chapter": 1076
+  },
+  {
+    "source": "zoro",
+    "target": "stansen",
+    "type": "ally",
+    "label": "与海尔丁等人协力解救受到控制的巨人战士",
+    "sinceArc": "elbaf",
+    "chapter": 1176
+  },
+  {
+    "source": "vegapunk",
+    "target": "luffy",
+    "type": "ally",
+    "label": "向路飞解释庞克记录，并请求草帽一伙带他离开蛋头岛",
+    "sinceArc": "egghead",
+    "chapter": 1067
+  },
+  {
+    "source": "vegapunk",
+    "target": "lilith",
+    "type": "ally",
+    "label": "本体与 02 号等分身共同研究，并定期通过庞克记录同步见闻",
+    "sinceArc": "egghead",
+    "chapter": 1067
+  },
+  {
+    "source": "vegapunk",
+    "target": "kuma",
+    "type": "ally",
+    "label": "为熊带来波妮的治疗方案，提出以克隆研究分担治疗代价",
+    "sinceArc": "egghead",
+    "chapter": 1099
+  },
+  {
+    "source": "vegapunk",
+    "target": "bonney",
+    "type": "ally",
+    "label": "在世界政府提出条件后，仍为患病的波妮实施治疗",
+    "sinceArc": "egghead",
+    "chapter": 1100
+  },
+  {
+    "source": "kizaru",
+    "target": "vegapunk",
+    "type": "enemy",
+    "label": "黄猿在逃离蛋头岛的行动中攻击已受伤的本体",
+    "sinceArc": "egghead",
+    "chapter": 1108
+  },
+  {
+    "source": "lilith",
+    "target": "luffy",
+    "type": "ally",
+    "label": "莉莉丝向为失去贝加庞克而自责的路飞说明分身与本体的联系",
+    "sinceArc": "egghead",
+    "chapter": 1124
+  },
+  {
+    "source": "lilith",
+    "target": "jinbe",
+    "type": "ally",
+    "label": "甚平把从蛋头岛带出的研究箱交给莉莉丝",
+    "sinceArc": "elbaf",
+    "chapter": 1134
+  },
+  {
+    "source": "lilith",
+    "target": "gerd",
+    "type": "ally",
+    "label": "葛尔兹协助把研究箱运到莉莉丝面前",
+    "sinceArc": "elbaf",
+    "chapter": 1134
+  },
+  {
+    "source": "lilith",
+    "target": "franky",
+    "type": "ally",
+    "label": "学校与图书馆遭袭时，莉莉丝拿出发明，弗兰奇也出力营救",
+    "sinceArc": "elbaf",
+    "chapter": 1176
   }
 ]

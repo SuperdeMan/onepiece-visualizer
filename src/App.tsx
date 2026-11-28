@@ -30,7 +30,12 @@ import {
   neighborhood,
   type GraphFilters,
 } from './lib/graphFilters';
-import { arcName, chapterLimit, searchCharacters } from './lib/atlas';
+import {
+  arcName,
+  chapterLimit,
+  includesEdition,
+  searchCharacters,
+} from './lib/atlas';
 import { getCharacterRelations } from './lib/characterRelations';
 
 const compareNames = new Intl.Collator('zh-CN').compare;
@@ -63,13 +68,25 @@ export default function App() {
     returnFocus = useRef<HTMLElement | SVGElement | null>(null);
   const activeArc = arcs.find((a) => a.id === filters.arcId);
   const all = useMemo(
-    () => filterGraph(nodes, links, filters, arcs),
+    () => filterGraph(nodes, links, filters, arcs, edition.throughChapter),
     [filters],
   );
   const [mapPerson, setMapPerson] = useState<string | null>(initial.id);
-  const selectedNode = all.nodes.find((n) => n.id === selected);
+  const peopleById = useMemo(
+    () => new Map(all.nodes.map((n) => [n.id, n])),
+    [all.nodes],
+  );
+  const selectedNode = selected ? peopleById.get(selected) : undefined;
+  const quickPerson = peopleById.get(
+    activeArc?.id === 'elbaf' ? 'loki' : 'luffy',
+  );
   const matches = useMemo(
-    () => searchCharacters(all.nodes, query, !!activeArc),
+    () =>
+      searchCharacters(
+        all.nodes,
+        query,
+        !!activeArc && !includesEdition(activeArc, edition.throughChapter),
+      ),
     [all, query, activeArc],
   );
   const visible = useMemo(
@@ -144,7 +161,9 @@ export default function App() {
   function updateFilters(next: GraphFilters) {
     const valid =
       selected &&
-      filterGraph(nodes, links, next, arcs).nodes.some((n) => n.id === selected)
+      filterGraph(nodes, links, next, arcs, edition.throughChapter).nodes.some(
+        (n) => n.id === selected,
+      )
         ? selected
         : null;
     setSelected(valid);
@@ -400,7 +419,6 @@ export default function App() {
                   nodes={all.nodes}
                   links={all.links}
                   selected={mapPerson}
-                  historical={!!activeArc}
                   onSelect={selectPerson}
                 />
                 {!visible.nodes.length && (
@@ -435,9 +453,9 @@ export default function App() {
                     >
                       草帽一伙
                     </button>
-                    {all.nodes.some((n) => n.id === 'luffy') && (
-                      <button onClick={() => selectPerson('luffy')}>
-                        定位路飞
+                    {quickPerson && (
+                      <button onClick={() => selectPerson(quickPerson.id)}>
+                        定位{quickPerson.name.split('·').at(-1)}
                       </button>
                     )}
                   </div>
@@ -467,12 +485,12 @@ export default function App() {
             {mode === 'list' && (
               <div className="directory">
                 {all.nodes.map((n) => (
-                  <button key={n.id} onClick={() => selectPerson(n.id)}>
-                    {activeArc ? (
-                      <span className="initial">{n.name.slice(-1)}</span>
-                    ) : (
-                      <img src={n.avatar} loading="lazy" alt="" />
-                    )}
+                  <button
+                    key={n.id}
+                    data-character-id={n.id}
+                    onClick={() => selectPerson(n.id)}
+                  >
+                    <img src={n.avatar} loading="lazy" alt="" />
                     <span>
                       <strong>{n.name}</strong>
                       <small>{n.nameEn || arcName(activeArc!)}</small>
@@ -492,29 +510,50 @@ export default function App() {
             <span>
               {activeArc ? '截至' + arcName(activeArc) + '篇' : '全篇章'}
               {activeArc
-                ? ' · 第 ' + activeArc.chapters.replace('+', ' 起') + ' 话'
+                ? ' · 第 ' +
+                  (activeArc.chapters.endsWith('+')
+                    ? parseInt(activeArc.chapters, 10) +
+                      '–' +
+                      edition.throughChapter
+                    : activeArc.chapters) +
+                  ' 话'
                 : ''}
             </span>
           </div>
           {arcEvents.length > 0 && !selectedNode && (
             <details className="arc-events">
               <summary>本篇剧情记录 · {arcEvents.length}</summary>
-              {arcEvents.map((e) => (
-                <p key={e.chapter}>
-                  <a
-                    href={
-                      e.source ??
-                      'https://onepiece.fandom.com/zh/wiki/' + e.chapter + '話'
-                    }
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <b>
-                      第 {e.chapter} 话 · {e.title}
-                    </b>
-                  </a>{' '}
-                  {e.text}
-                </p>
+              {arcEvents.map((event) => (
+                <div className="arc-record" key={event.chapter}>
+                  <p>
+                    <a
+                      href={
+                        event.source ??
+                        'https://onepiece.fandom.com/wiki/Special:PermanentLink/' +
+                          edition.chapterRevisions?.[event.chapter]
+                      }
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <b>
+                        第 {event.chapter} 话 · {event.title}
+                      </b>
+                    </a>{' '}
+                    {event.text}
+                  </p>
+                  <div className="event-people">
+                    {event.characters.map((id) => {
+                      const person = peopleById.get(id);
+                      return (
+                        person && (
+                          <button key={id} onClick={() => selectPerson(id)}>
+                            {person.name}
+                          </button>
+                        )
+                      );
+                    })}
+                  </div>
+                </div>
               ))}
             </details>
           )}

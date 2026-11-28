@@ -1,0 +1,50 @@
+{
+  "id": "road",
+  "name": "罗德",
+  "nameEn": "Road",
+  "aliases": [
+    "罗德",
+    "罗多",
+    "羅德",
+    "太阳神",
+    "Road",
+    "road"
+  ],
+  "factions": [
+    "new-giant-warrior-pirates"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "whole-cake",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 6,
+  "description": "新巨兵海贼团航海士，用积木搭起由「太阳神」统治的国度。",
+  "bio": "罗德把路飞等人困在自己搭建的布景中，一度以巨大面具掩饰身份。伙伴们识破这座国度后突破了边界，他随后又被拉去给路飞、索隆和娜美带路。",
+  "avatar": "/avatars/road.webp",
+  "reference": {
+    "title": "羅德",
+    "revision": 50505,
+    "debut": 898
+  },
+  "history": [
+    {
+      "chapter": 898,
+      "name": "罗德",
+      "description": "草帽大船团扉页连载介绍的新巨兵海贼团航海士。",
+      "factions": [
+        "new-giant-warrior-pirates"
+      ],
+      "aliases": [
+        "罗德",
+        "Road"
+      ]
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "1012845abe9bf81f"
+  }
+}

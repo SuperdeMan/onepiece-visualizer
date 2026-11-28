@@ -1,0 +1,64 @@
+{
+  "id": "sommers",
+  "name": "谢泼德·索玛兹",
+  "nameEn": "Shepherd Sommers",
+  "aliases": [
+    "谢泼德·索玛兹",
+    "索玛兹",
+    "索马兹圣",
+    "索瑪茲聖",
+    "Shepherd Sommers",
+    "sommers"
+  ],
+  "factions": [
+    "gods-knights"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "荆棘果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": null,
+  "firstArc": "elbaf",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "使用荆棘果实的神之骑士团成员，以巨人族的孩子要挟艾尔巴夫。",
+  "bio": "索玛兹在孩子身边设下无形荆棘，阻止家人和老师把他们带回。他向亚鲁鲁提出摧毁学校和图书馆的要求，在这场对峙中先后遇上罗宾与贾巴。",
+  "avatar": "/avatars/sommers.webp",
+  "reference": {
+    "title": "Shepherd Sommers",
+    "revision": 2138644,
+    "debut": 1140,
+    "language": "en"
+  },
+  "history": [
+    {
+      "chapter": 1140,
+      "name": "索玛兹",
+      "description": "应召进入艾尔巴夫的神之骑士团成员。",
+      "factions": [
+        "gods-knights"
+      ],
+      "aliases": [
+        "索玛兹",
+        "谢泼德·索玛兹",
+        "Shepherd Sommers"
+      ]
+    },
+    {
+      "chapter": 1143,
+      "fruit": {
+        "name": "荆棘果实",
+        "type": "paramecia",
+        "awakened": false
+      }
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6d6d0a3e1aafe322"
+  }
+}

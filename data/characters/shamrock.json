@@ -1,0 +1,64 @@
+{
+  "id": "shamrock",
+  "name": "费加兰德·夏姆洛克",
+  "nameEn": "Figarland Shamrock",
+  "aliases": [
+    "费加兰德·夏姆洛克",
+    "夏姆洛克",
+    "香姆洛克",
+    "費加蘭德·夏姆洛克",
+    "Figarland Shamrock",
+    "shamrock"
+  ],
+  "factions": [
+    "gods-knights"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "西海·神之谷",
+  "firstArc": "wano",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "神之骑士团团长，格林古之子、香克斯的孪生兄长。",
+  "bio": "夏姆洛克曾以斗篷遮面出现在玛丽乔亚。后来他与军子到冥界招揽洛基，由于外貌与香克斯相似而受到追问。他亲口说明了两人的孪生关系。",
+  "avatar": "/avatars/shamrock.webp",
+  "reference": {
+    "title": "費加蘭德·夏姆洛克",
+    "revision": 56985,
+    "debut": 907
+  },
+  "history": [
+    {
+      "chapter": 907,
+      "name": "披斗篷的访客",
+      "description": "在玛丽乔亚秘密会见五老星的访客。",
+      "factions": [],
+      "aliases": [
+        "披斗篷的访客"
+      ]
+    },
+    {
+      "chapter": 1137,
+      "name": "费加兰德·夏姆洛克",
+      "aliases": [
+        "费加兰德·夏姆洛克",
+        "夏姆洛克",
+        "Figarland Shamrock"
+      ],
+      "factions": [
+        "gods-knights"
+      ],
+      "description": "格林古之子、神之骑士团团长。"
+    },
+    {
+      "chapter": 1138,
+      "description": "向洛基说明自己与香克斯是双胞胎。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "e803a2e5faa5e0c7"
+  }
+}

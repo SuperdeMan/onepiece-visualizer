@@ -35,10 +35,20 @@
       "chapter": 905,
       "name": "绿牛",
       "description": "在漫画第 905 话登场。"
+    },
+    {
+      "chapter": 1053,
+      "name": "荒牧",
+      "aliases": [
+        "荒牧",
+        "Ryokugyu",
+        "绿牛"
+      ],
+      "description": "海军大将绿牛的本名是荒牧。"
     }
   ],
   "bioCredit": {
     "kind": "editorial",
-    "inputHash": "eda53e53123346ef"
+    "inputHash": "4597bb35f5f1c72d"
   }
 }

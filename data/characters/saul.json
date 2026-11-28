@@ -1,0 +1,60 @@
+{
+  "id": "saul",
+  "name": "哈古瓦尔·D·萨乌罗",
+  "nameEn": "Jaguar D. Saul",
+  "aliases": [
+    "哈古瓦尔·D·萨乌罗",
+    "萨乌罗",
+    "萨龙",
+    "萨乌洛",
+    "哈古瓦爾·D·薩烏羅",
+    "Jaguar D. Saul",
+    "saul"
+  ],
+  "factions": [
+    "faction-02",
+    "elbaf-kingdom"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "南海",
+  "firstArc": "enies-lobby",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "原海军中将，在奥哈拉保护幼年的罗宾，后来守护艾尔巴夫的书籍。",
+  "bio": "萨乌罗教小罗宾在难过时也试着笑出来，并在屠魔令中为她争取逃生的机会。罗宾一直记得那阵笑声。二十二年后，她来到艾尔巴夫，两人终于当面确认彼此都活了下来。",
+  "avatar": "/avatars/saul.webp",
+  "reference": {
+    "title": "哈古瓦爾·D·薩烏羅",
+    "revision": 54452,
+    "debut": 392
+  },
+  "history": [
+    {
+      "chapter": 392,
+      "name": "萨乌罗",
+      "description": "漂流到奥哈拉的原海军中将，与幼年的罗宾成为朋友。",
+      "factions": [
+        "faction-02"
+      ],
+      "aliases": [
+        "萨乌罗",
+        "哈古瓦尔·D·萨乌罗",
+        "Jaguar D. Saul"
+      ]
+    },
+    {
+      "chapter": 1133,
+      "factions": [
+        "elbaf-kingdom"
+      ],
+      "description": "在艾尔巴夫与罗宾重逢，守护从奥哈拉保留下来的书籍。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "6465c7dc7d3aac01"
+  }
+}

@@ -1,9 +1,13 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import { preview } from 'vite';
+import { verifyPortraitViews } from './browser-portraits.mjs';
+const rosterSize = (
+  await readdir(new URL('../data/characters/', import.meta.url))
+).filter((f) => f.endsWith('.json')).length;
 const require = createRequire(import.meta.url);
 function loadBrowser() {
   for (const candidate of [
@@ -83,10 +87,12 @@ try {
         };
       });
       const initialAvatarRequests = fetched.size;
-      assert.equal(await p.locator('[data-node-id]').count(), 150);
+      assert.equal(await p.locator('[data-node-id]').count(), rosterSize);
       assert.equal(geometry.horizontalOverflow, 0);
       if (mobile) assert.ok(geometry.clearPct >= 60, JSON.stringify(geometry));
-      assert.ok(initialAvatarRequests > 0 && initialAvatarRequests < 150);
+      assert.ok(
+        initialAvatarRequests > 0 && initialAvatarRequests < rosterSize,
+      );
       if (output)
         await p.screenshot({ path: path.join(output, name + '-home.png') });
       if (!['mobile', 'desktop'].includes(name)) {
@@ -115,7 +121,7 @@ try {
           'luffy',
       );
       const shown = await p.locator('[data-node-id]:visible').count();
-      assert.ok(shown > 1 && shown < 150);
+      assert.ok(shown > 1 && shown < rosterSize);
       await p.getByRole('button', { name: /查看关系 ·/ }).click();
       await p
         .locator('.relation-list button')
@@ -166,7 +172,7 @@ try {
       await p.getByRole('button', { name: '清除筛选' }).click();
       await p.goto(origin, { waitUntil: 'networkidle' });
       await p.getByRole('button', { name: '人物目录', exact: true }).click();
-      assert.equal(await p.locator('.directory button').count(), 150);
+      assert.equal(await p.locator('.directory button').count(), rosterSize);
       await p.getByRole('button', { name: '关系海图', exact: true }).click();
       await p.getByRole('button', { name: '定位路飞' }).click();
       await p.locator('.compare summary').click();
@@ -277,6 +283,13 @@ try {
       await ctx.close();
     }
   }
+  const portraitReport = await verifyPortraitViews(browser, origin, output);
+  console.log(JSON.stringify({ portraitCoverage: portraitReport }));
+  if (output)
+    await writeFile(
+      path.join(output, 'portrait-report.json'),
+      JSON.stringify(portraitReport, null, 2),
+    );
   console.log(JSON.stringify(reports, null, 2));
   if (output)
     await writeFile(

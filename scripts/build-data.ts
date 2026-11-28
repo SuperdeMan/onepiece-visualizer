@@ -1,3 +1,4 @@
+import { verifyPortraitAssets } from './portrait-quality';
 import { readFile } from 'node:fs/promises';
 import {
   loadProjectData,
@@ -8,6 +9,7 @@ import {
 import { syncReadme } from './edition-summary';
 const data = await loadProjectData(),
   check = process.argv.includes('--check');
+await verifyPortraitAssets(data);
 if (check) {
   const { errors } = validateProjectData(data);
   if (errors.length) throw Error(errors.join('\n'));

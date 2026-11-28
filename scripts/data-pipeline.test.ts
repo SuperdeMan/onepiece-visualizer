@@ -11,7 +11,10 @@ test('loads and validates migrated project data', async () => {
   const result = validateProjectData(data);
 
   assert.deepEqual(result.errors, []);
-  assert.equal(data.characters.length, 150);
+  assert.ok(data.characters.length >= 150);
+  assert.ok(
+    data.characters.some((c) => c.id === 'loki' && c.firstArc === 'elbaf'),
+  );
   assert.ok(data.relations.length > 0);
   assert.ok(
     data.relations.some(

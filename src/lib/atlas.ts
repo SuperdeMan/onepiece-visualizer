@@ -1,4 +1,5 @@
 import type { Arc, Character, RelationType } from './schema';
+import { portraitAtArc } from './portraits';
 
 export const relationshipStyles: Record<
   RelationType,
@@ -31,6 +32,17 @@ const stories: Record<string, string> = {
   wano: 'land_of_wano',
   elbaf: 'elbaph',
 };
+export function characterSourceUrl(
+  ref: NonNullable<Character['reference']>,
+): string {
+  const edition = ref.language === 'en' ? '' : '/zh';
+  return (
+    'https://onepiece.fandom.com' +
+    edition +
+    '/wiki/Special:PermanentLink/' +
+    ref.revision
+  );
+}
 export function storyUrl(arc: string) {
   return 'https://one-piece.com/story/' + (stories[arc] ?? arc) + '/index.html';
 }
@@ -43,6 +55,17 @@ export function chapterLimit(arc: Arc) {
   return arc.chapters.endsWith('+')
     ? Infinity
     : Number(arc.chapters.split('-').at(-1));
+}
+export function includesEdition(
+  arc: Arc | undefined,
+  through: number | undefined,
+): boolean {
+  return (
+    !!arc &&
+    through !== undefined &&
+    parseInt(arc.chapters, 10) <= through &&
+    through <= chapterLimit(arc)
+  );
 }
 export function formatBounty(value: number | null) {
   if (value === null) return '尚无金额记录';
@@ -62,13 +85,17 @@ export function formatBounty(value: number | null) {
 export function characterAtArc(
   character: Character,
   arc: Arc | undefined,
+  reviewedThrough?: number,
 ): Character {
   if (!arc) return character;
+  if (includesEdition(arc, reviewedThrough))
+    return { ...character, avatar: portraitAtArc(character, arc) };
   const available = (character.history ?? []).filter(
     (fact) => fact.chapter <= chapterLimit(arc),
   );
   const projected: Character = {
     ...character,
+    avatar: portraitAtArc(character, arc),
     nameEn: '',
     aliases: [],
     factions: [],

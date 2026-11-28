@@ -25,7 +25,9 @@
     "test": "tsx --test scripts/*.test.ts",
     "check:index": "tsx scripts/build-data.ts --check",
     "check": "npm run lint && npm run validate && npm test && npm run build && npm run check:budget",
-    "test:browser": "node scripts/browser-smoke.mjs"
+    "test:browser": "node scripts/browser-smoke.mjs",
+    "build:portraits": "tsx scripts/fetch-avatars.ts --atlas-only",
+    "audit:avatar-sources": "tsx scripts/fetch-avatars.ts --check-sources"
   },
   "dependencies": {
     "d3": "^7.9.0",

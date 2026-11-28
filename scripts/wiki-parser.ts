@@ -3,6 +3,7 @@ import type { Character, FruitType, HakiType } from './data-pipeline';
 export interface WikiTarget {
   id: string;
   wikiSlug: string;
+  language?: 'en' | 'zh';
 }
 
 export interface ParsedWikiCharacter {
@@ -119,6 +120,20 @@ export function parseWikiCharacter(
   target: WikiTarget,
 ): ParsedWikiCharacter {
   const infobox = extractInfoboxData(html);
+  if (target.language === 'en') {
+    // Keep the Chinese editorial name. Only import fields whose English values
+    // can be converted into the same numeric or enum representation.
+    return {
+      character: {
+        id: target.id,
+        firstArc: parseFirstArc(
+          findValue(infobox, ['Debut', 'First Appearance']),
+        ),
+        bounty: parseBounty(findValue(infobox, ['Bounty'])),
+      },
+      avatarSourceUrl: extractAvatarUrl(html),
+    };
+  }
   const title = extractTitle(html) ?? target.wikiSlug;
   const fruitText = findValue(infobox, [TEXT.devilFruit, TEXT.fruit]);
   const hakiText = findValue(infobox, [TEXT.haki]);

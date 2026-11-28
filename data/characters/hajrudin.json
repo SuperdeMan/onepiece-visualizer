@@ -1,0 +1,59 @@
+{
+  "id": "hajrudin",
+  "name": "海尔丁",
+  "nameEn": "Hajrudin",
+  "aliases": [
+    "海尔丁",
+    "哈爾汀",
+    "海尔汀",
+    "哈鲁丁",
+    "Hajrudin",
+    "hajrudin"
+  ],
+  "factions": [
+    "new-giant-warrior-pirates"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "dressrosa",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 7,
+  "description": "新巨兵海贼团船长，率部加入草帽大船团。",
+  "bio": "海尔丁在德雷斯罗萨参加争夺烧烧果实的竞技赛，随后与其他船长一起向路飞宣誓。在故乡，他既要保护巨人族的孩子，也要听完弟弟洛基对父王之死的解释。",
+  "avatar": "/avatars/hajrudin.webp",
+  "reference": {
+    "title": "哈爾汀",
+    "revision": 48597,
+    "debut": 706
+  },
+  "history": [
+    {
+      "chapter": 706,
+      "name": "海尔丁",
+      "description": "来自巨人族的竞技场参赛者。",
+      "factions": [],
+      "aliases": [
+        "海尔丁",
+        "Hajrudin"
+      ]
+    },
+    {
+      "chapter": 800,
+      "factions": [
+        "new-giant-warrior-pirates"
+      ],
+      "description": "新巨兵海贼团船长，参加草帽大船团的结义。"
+    },
+    {
+      "chapter": 1130,
+      "description": "巨兵船上的同伴透露，海尔丁是艾尔巴夫先王之子。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "b829070daad7b2b9"
+  }
+}

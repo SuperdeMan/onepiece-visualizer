@@ -1,0 +1,59 @@
+{
+  "id": "brogy",
+  "name": "布洛基",
+  "nameEn": "Brogy",
+  "aliases": [
+    "布洛基",
+    "布罗基",
+    "赤鬼布洛基",
+    "布洛奇",
+    "Brogy",
+    "brogy"
+  ],
+  "factions": [
+    "giant-warrior-pirates"
+  ],
+  "bounty": 1800000000,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "号称「赤鬼」的巨兵海贼团船长，东利的决斗对手和老搭档。",
+  "bio": "布洛基在小花园欢迎来到岛上的客人，与东利的约定却被巴洛克工作社利用。在蛋头岛的海面上，他再次和东利一同出现，这次是来接朋友前往艾尔巴夫。",
+  "avatar": "/avatars/brogy.webp",
+  "reference": {
+    "title": "布洛基",
+    "revision": 54348,
+    "debut": 115
+  },
+  "history": [
+    {
+      "chapter": 115,
+      "name": "布洛基",
+      "description": "居住在小花园、款待来到岛上的旅客的巨人。",
+      "factions": [
+        "giant-warrior-pirates"
+      ],
+      "aliases": [
+        "布洛基",
+        "Brogy"
+      ]
+    },
+    {
+      "chapter": 118,
+      "bounty": 100000000
+    },
+    {
+      "chapter": 1130,
+      "bounty": 1800000000,
+      "description": "巨兵海贼团船长，护送草帽一伙前往艾尔巴夫。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "49eba60c2ee1ce5b"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "dorry",
+  "name": "东利",
+  "nameEn": "Dorry",
+  "aliases": [
+    "东利",
+    "多利",
+    "青鬼东利",
+    "东里",
+    "Dorry",
+    "dorry"
+  ],
+  "factions": [
+    "giant-warrior-pirates"
+  ],
+  "bounty": 1800000000,
+  "fruit": null,
+  "haki": [],
+  "origin": "伟大航路·艾尔巴夫",
+  "firstArc": "alabasta",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "号称「青鬼」的巨兵海贼团船长，与布洛基在小花园决斗多年。",
+  "bio": "东利在小花园结识了路飞。他和布洛基可以在决斗中毫不退让，也可以转身为朋友劈开前方的航路。多年后，两位船长再度率领巨兵海贼团接应草帽一伙。",
+  "avatar": "/avatars/dorry.webp",
+  "reference": {
+    "title": "多利",
+    "revision": 54349,
+    "debut": 116
+  },
+  "history": [
+    {
+      "chapter": 116,
+      "name": "东利",
+      "description": "在小花园与布洛基维持百年决斗的巨人。",
+      "factions": [
+        "giant-warrior-pirates"
+      ],
+      "aliases": [
+        "东利",
+        "Dorry"
+      ]
+    },
+    {
+      "chapter": 118,
+      "bounty": 100000000
+    },
+    {
+      "chapter": 1130,
+      "bounty": 1800000000,
+      "description": "巨兵海贼团船长，护送草帽一伙前往艾尔巴夫。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "76e8abc901369381"
+  }
+}

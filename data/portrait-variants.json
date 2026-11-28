@@ -1,0 +1,738 @@
+[
+  {
+    "id": "akainu",
+    "throughArc": "marineford",
+    "path": "/avatars/period/akainu-pre.webp",
+    "wikiFile": "Sakazuki Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6c/Sakazuki_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20220611130113",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "fbecd8ceba7e513dffc8773a66095a082861b4a8"
+    }
+  },
+  {
+    "id": "aokiji",
+    "throughArc": "marineford",
+    "path": "/avatars/period/aokiji-pre.webp",
+    "wikiFile": "Kuzan Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Kuzan_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230221222337",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "dbff821e6d1d2ca1a6b69f8041542ffa333fadd5"
+    }
+  },
+  {
+    "id": "apoo",
+    "throughArc": "marineford",
+    "path": "/avatars/period/apoo-pre.webp",
+    "wikiFile": "Scratchmen Apoo Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/60/Scratchmen_Apoo_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20210426142143",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "dbd761bf62b9eb437ce432bcd0426ff718ad94bd"
+    }
+  },
+  {
+    "id": "beckman",
+    "throughArc": "alabasta",
+    "path": "/avatars/period/beckman-early.webp",
+    "wikiFile": "Beckman Color Walk 1.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Beckman_Color_Walk_1.png/revision/latest?cb=20220304070435",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "fb97c20ab08a4232c3bd0a7eb100666ac9fd7364"
+    }
+  },
+  {
+    "id": "bege",
+    "throughArc": "marineford",
+    "path": "/avatars/period/bege-pre.webp",
+    "wikiFile": "Capone Bege Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b2/Capone_Bege_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230122231334",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "93ebe46bf31d9d09a6069c6555d9aad0be5ad3c9"
+    }
+  },
+  {
+    "id": "bigmom",
+    "throughArc": "zou",
+    "path": "/avatars/period/bigmom-shadow.webp",
+    "wikiFile": "Big Mom First Appearance.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Big_Mom_First_Appearance.png/revision/latest?cb=20250408003235",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c1eccd04a1cae53ea2d844649230b5389ddee912"
+    }
+  },
+  {
+    "id": "blackbeard",
+    "throughArc": "marineford",
+    "path": "/avatars/period/blackbeard-pre.webp",
+    "wikiFile": "Marshall D. Teach Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e4/Marshall_D._Teach_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230406003453",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "3df7a5be8736d2ad5c09d2489966502c5436e574"
+    }
+  },
+  {
+    "id": "blueno",
+    "throughArc": "marineford",
+    "path": "/avatars/period/blueno-pre.webp",
+    "wikiFile": "Blueno Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Blueno_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20220824170259",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0f3c4701b751dd95a5a2bad0bef10c60daa1e914"
+    }
+  },
+  {
+    "id": "bonney",
+    "throughArc": "marineford",
+    "path": "/avatars/period/bonney-pre.webp",
+    "wikiFile": "Jewelry Bonney Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Jewelry_Bonney_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230122231048",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8d08859e14e58e84f5fe30374679fc26ab3ead71"
+    }
+  },
+  {
+    "id": "brook",
+    "throughArc": "marineford",
+    "path": "/avatars/period/brook-pre.webp",
+    "wikiFile": "Brook Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Brook_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20131130081430",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c843ddfd0425adc72928cca1adad65af5e71fb0c"
+    }
+  },
+  {
+    "id": "buggy",
+    "throughArc": "marineford",
+    "path": "/avatars/period/buggy-pre.webp",
+    "wikiFile": "Buggy Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Buggy_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20220921002630",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4cd9c6623b0f8bade13b55a41497e1389d2d33cc"
+    }
+  },
+  {
+    "id": "camie",
+    "throughArc": "marineford",
+    "path": "/avatars/period/camie-pre.webp",
+    "wikiFile": "Camie Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1d/Camie_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20191227041510",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9041bef95464df4d924f42b90dd6a1d9b4fe5723"
+    }
+  },
+  {
+    "id": "chopper",
+    "throughArc": "marineford",
+    "path": "/avatars/period/chopper-pre.webp",
+    "wikiFile": "Tony Tony Chopper Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e6/Tony_Tony_Chopper_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230906213030",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "04b1dfacbd89346784d6761633f8c398552fa2bc"
+    }
+  },
+  {
+    "id": "cobra",
+    "throughArc": "marineford",
+    "path": "/avatars/period/cobra-pre.webp",
+    "wikiFile": "Nefertari Cobra Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Nefertari_Cobra_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230213194334",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "119cde5a1022788b8214d724397a907869d3ce96"
+    }
+  },
+  {
+    "id": "fisher-tiger",
+    "throughArc": "marineford",
+    "path": "/avatars/period/fisher-tiger-memory.webp",
+    "wikiFile": "Fisher Tiger in Hancock's Memory.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/60/Fisher_Tiger_in_Hancock%27s_Memory.png/revision/latest?cb=20240507171220",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "b61e289c02790577576eaf8e9e24a946f660e90b"
+    }
+  },
+  {
+    "id": "franky",
+    "throughArc": "marineford",
+    "path": "/avatars/period/franky-pre.webp",
+    "wikiFile": "Franky Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/30/Franky_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20220913095711",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "86fb2dd51b6911abb0d0c3c9aefbfa182e437782"
+    }
+  },
+  {
+    "id": "gaban",
+    "throughArc": "whole-cake",
+    "path": "/avatars/period/gaban-cadet.webp",
+    "wikiFile": "Scopper Gaban in Buggy's Flashback.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/37/Scopper_Gaban_in_Buggy%27s_Flashback.png/revision/latest?cb=20250207040230",
+    "crop": [
+      0.17,
+      0.31,
+      0.57
+    ],
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "5d7928b834b96c4a1d1a4d2de02bf21a819edb7e"
+    }
+  },
+  {
+    "id": "gaban",
+    "throughArc": "egghead",
+    "path": "/avatars/period/gaban-young.webp",
+    "wikiFile": "Scopper Gaban 966 Final Outfit.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/58/Scopper_Gaban_966_Final_Outfit.png/revision/latest?cb=20210710181423",
+    "crop": [
+      0.27,
+      0.045,
+      0.48
+    ],
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "f67b96287a5ccf3a46c89be632051cacaf4bfae0"
+    }
+  },
+  {
+    "id": "garp",
+    "throughArc": "skypiea",
+    "path": "/avatars/period/garp-mask.webp",
+    "wikiFile": "Garp Dog Mask.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/86/Garp_Dog_Mask.png/revision/latest?cb=20250811025853",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "efd380fc5f2d72c53f302875a498bda8b4d96c82"
+    }
+  },
+  {
+    "id": "hawkins",
+    "throughArc": "marineford",
+    "path": "/avatars/period/hawkins-pre.webp",
+    "wikiFile": "Basil Hawkins Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/48/Basil_Hawkins_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20231002032946",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d33aadc014bc2fbf589252342fb5e580080adf42"
+    }
+  },
+  {
+    "id": "helmeppo",
+    "throughArc": "skypiea",
+    "path": "/avatars/period/helmeppo-cadet.webp",
+    "wikiFile": "Helmeppo Before Training Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6c/Helmeppo_Before_Training_Portrait.png/revision/latest?cb=20200105082633",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7f1512a31d13475ff0c4268afe0d82dd6bb8cbca"
+    }
+  },
+  {
+    "id": "helmeppo",
+    "throughArc": "marineford",
+    "path": "/avatars/period/helmeppo-pre.webp",
+    "wikiFile": "Helmeppo Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cc/Helmeppo_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20160819202756",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "55ceb244db7146ca28d14cd20d8a02b3be1a6637"
+    }
+  },
+  {
+    "id": "igaram",
+    "throughArc": "marineford",
+    "path": "/avatars/period/igaram-pre.webp",
+    "wikiFile": "Igaram Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d9/Igaram_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221003170030",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "cd66f7c3e7288c11a7a76f0182893e5123e65e4c"
+    }
+  },
+  {
+    "id": "izo",
+    "throughArc": "marineford",
+    "path": "/avatars/period/izo-pre.webp",
+    "wikiFile": "Izou Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/47/Izou_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20130504121637",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c46f94b97da8fd7acc08fde6a3dacd67dda77e0a"
+    }
+  },
+  {
+    "id": "jabra",
+    "throughArc": "marineford",
+    "path": "/avatars/period/jabra-pre.webp",
+    "wikiFile": "Jabra Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Jabra_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20250216232648",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "fcc98b383f539440c7227d86a88c90e2d29cd9ac"
+    }
+  },
+  {
+    "id": "jarul",
+    "throughArc": "egghead",
+    "path": "/avatars/period/jarul-early.webp",
+    "wikiFile": "Jarul Digitally Colored Manga.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Jarul_Digitally_Colored_Manga.png/revision/latest?cb=20211124172410",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9d218ca1b03796263b15ceb44ce98f90dd013921"
+    }
+  },
+  {
+    "id": "kaku",
+    "throughArc": "marineford",
+    "path": "/avatars/period/kaku-pre.webp",
+    "wikiFile": "Kaku Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/11/Kaku_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221212230116",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "a433baa9551cc5ee50aa943dfc27920a949ae77f"
+    }
+  },
+  {
+    "id": "kalifa",
+    "throughArc": "marineford",
+    "path": "/avatars/period/kalifa-pre.webp",
+    "wikiFile": "Kalifa Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/59/Kalifa_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20240612223256",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "84da58642d94baafb15bcf4632bd7db82db79e9d"
+    }
+  },
+  {
+    "id": "kid",
+    "throughArc": "marineford",
+    "path": "/avatars/period/kid-pre.webp",
+    "wikiFile": "Eustass Kid Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5b/Eustass_Kid_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230207013430",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d19e5d72c7ad46e99858ec2ae6f0c4732a83de7d"
+    }
+  },
+  {
+    "id": "killer",
+    "throughArc": "marineford",
+    "path": "/avatars/period/killer-pre.webp",
+    "wikiFile": "Killer Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/98/Killer_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20210202064751",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "fd4e73476a9c2d80cbe9632b9cdb346f36f2e79f"
+    }
+  },
+  {
+    "id": "koala",
+    "throughArc": "punk-hazard",
+    "path": "/avatars/period/koala-child.webp",
+    "wikiFile": "Koala at Age 11.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Koala_at_Age_11.png/revision/latest?cb=20130316030141",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "94c883b640d4d2d9c927e9538fecb4f6580f86b8"
+    }
+  },
+  {
+    "id": "koby",
+    "throughArc": "skypiea",
+    "path": "/avatars/period/koby-cadet.webp",
+    "wikiFile": "Koby Before Training Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Koby_Before_Training_Portrait.png/revision/latest?cb=20130929181351",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "06b58d20854988f1fe52a5627640f8afb4b5f38e"
+    }
+  },
+  {
+    "id": "koby",
+    "throughArc": "marineford",
+    "path": "/avatars/period/koby-pre.webp",
+    "wikiFile": "Koby Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/64/Koby_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20160819204148",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7f716f765f644d480aebaea9c7139879ca668995"
+    }
+  },
+  {
+    "id": "kohza",
+    "throughArc": "marineford",
+    "path": "/avatars/period/kohza-pre.webp",
+    "wikiFile": "Koza Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Koza_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221117145953",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "29485da9121dbd403eccaf6f02e3c5a48204ee93"
+    }
+  },
+  {
+    "id": "law",
+    "throughArc": "marineford",
+    "path": "/avatars/period/law-pre.webp",
+    "wikiFile": "Trafalgar D. Water Law Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/21/Trafalgar_D._Water_Law_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230824081504",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "1e7ed0f59afb78658f82c6aba4c21f7a8d668ff5"
+    }
+  },
+  {
+    "id": "lucci",
+    "throughArc": "marineford",
+    "path": "/avatars/period/lucci-pre.webp",
+    "wikiFile": "Rob Lucci Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/08/Rob_Lucci_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221011222455",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "fd805cd168c81f8e7ebe97ef0a4ae8cc7781efbb"
+    }
+  },
+  {
+    "id": "luffy",
+    "throughArc": "marineford",
+    "path": "/avatars/period/luffy-pre.webp",
+    "wikiFile": "Monkey D. Luffy Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Monkey_D._Luffy_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20260611005119",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "35a7fb673d6a2eab029f21556b08586dc0c35f92"
+    }
+  },
+  {
+    "id": "marco",
+    "throughArc": "marineford",
+    "path": "/avatars/period/marco-pre.webp",
+    "wikiFile": "Marco Pre Timeskip Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Marco_Pre_Timeskip_Portrait.png/revision/latest?cb=20230116073955",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "f913d3d6af60bedadf10581b8ce87dc39a012451"
+    }
+  },
+  {
+    "id": "momonosuke",
+    "throughArc": "whole-cake",
+    "path": "/avatars/period/momonosuke-child.webp",
+    "wikiFile": "Momonosuke at Age 8.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Momonosuke_at_Age_8.png/revision/latest?cb=20200302153018",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "bf2f856f3937d82744a926c0b08a6adca26db49e"
+    }
+  },
+  {
+    "id": "nami",
+    "throughArc": "marineford",
+    "path": "/avatars/period/nami-pre.webp",
+    "wikiFile": "Nami Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/dd/Nami_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230320223827",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "62df1e6d133abfe7cab002f677414d5ead22459d"
+    }
+  },
+  {
+    "id": "paulie",
+    "throughArc": "marineford",
+    "path": "/avatars/period/paulie-pre.webp",
+    "wikiFile": "Paulie Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Paulie_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230117225854",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "dcd9c8263220f380ecf32a586d6c7f474e6d7b1f"
+    }
+  },
+  {
+    "id": "perona",
+    "throughArc": "marineford",
+    "path": "/avatars/period/perona-pre.webp",
+    "wikiFile": "Perona Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Perona_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20160812223500",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9cc780beb99a527fea202c3094a9f96c30ba61c1"
+    }
+  },
+  {
+    "id": "pudding",
+    "throughArc": "zou",
+    "path": "/avatars/period/pudding-early.webp",
+    "wikiFile": "Charlotte Pudding Fish-Man Island Arc Outfit.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/ce/Charlotte_Pudding_Fish-Man_Island_Arc_Outfit.png/revision/latest?cb=20210710042134",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "85ad3455007c10c34318525181ee73ce093cd630"
+    }
+  },
+  {
+    "id": "rayleigh",
+    "throughArc": "thriller-bark",
+    "path": "/avatars/period/rayleigh-young.webp",
+    "wikiFile": "Young Rayleigh in the Anime.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Young_Rayleigh_in_the_Anime.png/revision/latest?cb=20130215095530",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "a5719e4bc9e345d5c8f64bacc550b3ec07b71d56"
+    }
+  },
+  {
+    "id": "robin",
+    "throughArc": "alabasta",
+    "path": "/avatars/period/robin-agent.webp",
+    "wikiFile": "Nico Robin Miss All Sunday Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/10/Nico_Robin_Miss_All_Sunday_Portrait.png/revision/latest?cb=20200819224633",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "2d391a9d38bc2312283c183005f2df8f92ff27d5"
+    }
+  },
+  {
+    "id": "robin",
+    "throughArc": "marineford",
+    "path": "/avatars/period/robin-pre.webp",
+    "wikiFile": "Nico Robin Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5d/Nico_Robin_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221108174409",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "eb897670f3c48ab1aa0dbe36f0171aefaa5387b0"
+    }
+  },
+  {
+    "id": "rocks",
+    "throughArc": "egghead",
+    "path": "/avatars/period/rocks-shadow.webp",
+    "wikiFile": "Rocks D. Xebec Face Silhouette.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Rocks_D._Xebec_Face_Silhouette.png/revision/latest?cb=20230423234513",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "af5c0e8c5d2606fad82865a8442369d977241d95"
+    }
+  },
+  {
+    "id": "sabo",
+    "throughArc": "punk-hazard",
+    "path": "/avatars/period/sabo-child.webp",
+    "wikiFile": "Sabo at Age 10.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/34/Sabo_at_Age_10.png/revision/latest?cb=20200925172004",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ccf6eed0f8e1fba079de0c84bf43884760b7e590"
+    }
+  },
+  {
+    "id": "sanji",
+    "throughArc": "marineford",
+    "path": "/avatars/period/sanji-pre.webp",
+    "wikiFile": "Sanji Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Sanji_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20260725195409",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "3564461c5080352c7ff6bebf1c61eb3f34ce1338"
+    }
+  },
+  {
+    "id": "saul",
+    "throughArc": "egghead",
+    "path": "/avatars/period/saul-ohara.webp",
+    "wikiFile": "Jaguar D. Saul Marine Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/81/Jaguar_D._Saul_Marine_Portrait.png/revision/latest?cb=20250307162545",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "6fbe360e3c838394ac328460d4b150ca4d1e4eff"
+    }
+  },
+  {
+    "id": "sengoku",
+    "throughArc": "marineford",
+    "path": "/avatars/period/sengoku-pre.webp",
+    "wikiFile": "Sengoku Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/08/Sengoku_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230213230306",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "1ca5bf726ad373aae9b3fa46b4d102f306f5d407"
+    }
+  },
+  {
+    "id": "shamrock",
+    "throughArc": "egghead",
+    "path": "/avatars/period/shamrock-cloak.webp",
+    "wikiFile": "Shamrock with the Five Elders.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/54/Shamrock_with_the_Five_Elders.png/revision/latest?cb=20230212140452",
+    "crop": [
+      0.57,
+      0,
+      0.43
+    ],
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "fcb2a04e263f99c718d8d367f74b9ec3cb4a5b00"
+    }
+  },
+  {
+    "id": "shanks",
+    "throughArc": "alabasta",
+    "path": "/avatars/period/shanks-early.webp",
+    "wikiFile": "Shanks Saves Luffy.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Shanks_Saves_Luffy.png/revision/latest?cb=20220726034054",
+    "crop": [
+      0.2,
+      0,
+      0.55
+    ],
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "701b0e904d02df4110f90469be366b18b96483a4"
+    }
+  },
+  {
+    "id": "smoker",
+    "throughArc": "marineford",
+    "path": "/avatars/period/smoker-pre.webp",
+    "wikiFile": "Smoker Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1c/Smoker_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20160102184944",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9e41fc44df82defb71f1522d3306fbd11b3acf07"
+    }
+  },
+  {
+    "id": "spandam",
+    "throughArc": "marineford",
+    "path": "/avatars/period/spandam-pre.webp",
+    "wikiFile": "Spandam Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bd/Spandam_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230120135641",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ba28b6c28ea4ab0063c22541b34ec9014d84ad93"
+    }
+  },
+  {
+    "id": "stansen",
+    "throughArc": "marineford",
+    "path": "/avatars/period/stansen-pre.webp",
+    "wikiFile": "Stansen Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0d/Stansen_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20241203195729",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "937d2f20ea5ac5122e2cbea9c3719cafdefe5593"
+    }
+  },
+  {
+    "id": "tashigi",
+    "throughArc": "marineford",
+    "path": "/avatars/period/tashigi-pre.webp",
+    "wikiFile": "Tashigi Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b3/Tashigi_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230908003655",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "22d42be61f9e7f15c1efa053e777c93847ea1dcc"
+    }
+  },
+  {
+    "id": "usopp",
+    "throughArc": "marineford",
+    "path": "/avatars/period/usopp-pre.webp",
+    "wikiFile": "Usopp Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1d/Usopp_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221127232558",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "81143d7dfdd742561525651d62d57c99f9e746c8"
+    }
+  },
+  {
+    "id": "vegapunk",
+    "throughArc": "wano",
+    "path": "/avatars/period/vegapunk-shadow.webp",
+    "wikiFile": "Vegapunk Manga Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Vegapunk_Manga_Infobox.png/revision/20221113154452",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "revisionDate": "2017-03-19T02:00:57Z",
+      "sha1": "e03b8b417ba8c2b4da17b3cb8724afb0241745dd"
+    }
+  },
+  {
+    "id": "vivi",
+    "throughArc": "alabasta",
+    "path": "/avatars/period/vivi-agent.webp",
+    "wikiFile": "Nefertari Vivi Miss Wednesday Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/84/Nefertari_Vivi_Miss_Wednesday_Portrait.png/revision/latest?cb=20250130014213",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "65beda60242764b2f59fa3d80930ffb22d78e668"
+    }
+  },
+  {
+    "id": "vivi",
+    "throughArc": "marineford",
+    "path": "/avatars/period/vivi-pre.webp",
+    "wikiFile": "Nefertari Vivi Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/25/Nefertari_Vivi_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20240622194525",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "670806d0885f2069f7cb48133e3c883c8be14041"
+    }
+  },
+  {
+    "id": "wapol",
+    "throughArc": "marineford",
+    "path": "/avatars/period/wapol-pre.webp",
+    "wikiFile": "Wapol Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bc/Wapol_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221010220208",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "21fbd46cb53d1440b8653b692936fc9dcc447661"
+    }
+  },
+  {
+    "id": "x-drake",
+    "throughArc": "marineford",
+    "path": "/avatars/period/x-drake-pre.webp",
+    "wikiFile": "X Drake Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/36/X_Drake_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20230127014013",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c3fccaf626d22f74d91d0d16f44653dae7d1c3e8"
+    }
+  },
+  {
+    "id": "yasopp",
+    "throughArc": "alabasta",
+    "path": "/avatars/period/yasopp-early.webp",
+    "wikiFile": "Yasopp at Foosha Village.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/11/Yasopp_at_Foosha_Village.png/revision/latest?cb=20230213172705",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "92a1411fbc08fac3e13b0e6b6cb8cb2fe21c1cb6"
+    }
+  },
+  {
+    "id": "zoro",
+    "throughArc": "marineford",
+    "path": "/avatars/period/zoro-pre.webp",
+    "wikiFile": "Roronoa Zoro Anime Pre Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/64/Roronoa_Zoro_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20240101000317",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "a35dc1d75bf73663a8dca324215344bca60b9eea"
+    }
+  }
+]

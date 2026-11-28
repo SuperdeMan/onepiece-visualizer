@@ -1,0 +1,71 @@
+{
+  "id": "gunko",
+  "name": "军子",
+  "nameEn": "Manmayer Gunko",
+  "aliases": [
+    "军子",
+    "曼麦亚·军子",
+    "曼麥亞·軍子",
+    "军子宫",
+    "Manmayer Gunko",
+    "gunko"
+  ],
+  "factions": [
+    "gods-knights"
+  ],
+  "bounty": null,
+  "fruit": {
+    "name": "箭头果实",
+    "type": "paramecia",
+    "awakened": false
+  },
+  "haki": [],
+  "origin": "西海·艾斯佩利亚王国",
+  "firstArc": "elbaf",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "神之骑士团成员，使用箭头果实，参与了艾尔巴夫的人质行动。",
+  "bio": "军子与夏姆洛克潜入艾尔巴夫，在冥界向洛基提出加入骑士团的要求。招揽失败后，她把目标转向巨人族的孩子。面对布鲁克时浮现的记忆，又使她的身份多了一条线索。",
+  "avatar": "/avatars/gunko.webp",
+  "reference": {
+    "title": "曼麥亞·軍子",
+    "revision": 56994,
+    "debut": 1134
+  },
+  "history": [
+    {
+      "chapter": 1134,
+      "name": "披斗篷的入侵者",
+      "description": "与另一人从魔法阵现身艾尔巴夫。",
+      "factions": [],
+      "aliases": [
+        "披斗篷的入侵者"
+      ]
+    },
+    {
+      "chapter": 1136,
+      "name": "军子",
+      "aliases": [
+        "军子",
+        "Gunko"
+      ],
+      "factions": [
+        "gods-knights"
+      ]
+    },
+    {
+      "chapter": 1137,
+      "fruit": {
+        "name": "箭头果实",
+        "type": "paramecia",
+        "awakened": false
+      },
+      "description": "用箭头果实攻击拒绝招揽的洛基。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "08742fe0782ec792"
+  }
+}

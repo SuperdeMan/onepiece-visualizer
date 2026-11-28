@@ -31,10 +31,20 @@
       "chapter": 23,
       "name": "克拉巴特尔",
       "description": "在漫画第 23 话登场。"
+    },
+    {
+      "chapter": 26,
+      "name": "克洛",
+      "aliases": [
+        "克洛",
+        "Kuro",
+        "克拉巴特尔"
+      ],
+      "description": "管家克拉巴特尔是海贼克洛，他计划夺取可雅的财产。"
     }
   ],
   "bioCredit": {
     "kind": "editorial",
-    "inputHash": "84c8ab7e8d196fa3"
+    "inputHash": "4de6a864c2455427"
   }
 }

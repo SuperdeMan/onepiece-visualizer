@@ -5,7 +5,7 @@ import type {
   RelationType,
   FruitType,
 } from '../data';
-import { characterAtArc, searchCharacters } from './atlas';
+import { characterAtArc, includesEdition, searchCharacters } from './atlas';
 export type BountyFilter =
   | 'all'
   | 'known'
@@ -82,12 +82,13 @@ export function filterGraph(
   links: RelationshipLink[],
   filters: GraphFilters,
   arcs: Arc[] = [],
+  reviewedThrough?: number,
 ): FilteredGraph {
   const orders = new Map(arcs.map((a) => [a.id, a.order]));
   const arc = arcs.find((a) => a.id === filters.arcId);
   let visible = nodes
     .filter((n) => !arc || (orders.get(n.firstArc) ?? Infinity) <= arc.order)
-    .map((n) => characterAtArc(n, arc))
+    .map((n) => characterAtArc(n, arc, reviewedThrough))
     .filter(
       (n) =>
         (filters.factionId === 'all' ||
@@ -96,7 +97,11 @@ export function filterGraph(
         matchesFruit(n, filters.fruit),
     );
   if (filters.query.trim())
-    visible = searchCharacters(visible, filters.query, !!arc);
+    visible = searchCharacters(
+      visible,
+      filters.query,
+      !!arc && !includesEdition(arc, reviewedThrough),
+    );
   const ids = new Set(visible.map((n) => n.id));
   const edges = links.filter(
     (e) =>

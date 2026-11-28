@@ -29,6 +29,8 @@ export function validateEdition(data: ProjectData): string[] {
     if (
       c.reference &&
       (!c.reference.title ||
+        (c.reference.language !== undefined &&
+          !['zh', 'en'].includes(c.reference.language)) ||
         !Number.isSafeInteger(c.reference.revision) ||
         c.reference.revision < 1 ||
         !validChapter(c.reference.debut) ||
@@ -42,7 +44,8 @@ export function validateEdition(data: ProjectData): string[] {
       errors.push(c.id + ' 的简介已过期，需复核或撤下署名');
     if (
       c.bioCredit?.kind === 'minimax' &&
-      c.bioCredit.requestHash !== makeRequest(data, 'bio', [c.id]).hash
+      (c.bioCredit.reviewedInputHash ?? c.bioCredit.requestHash) !==
+        makeRequest(data, 'bio', [c.id]).hash
     )
       errors.push(c.id + ' 的模型文稿所据关系已变动');
     let previous = 0;
@@ -94,7 +97,10 @@ export function validateEdition(data: ProjectData): string[] {
       continue;
     }
     try {
-      if (makeRequest(data, v.kind, v.ids).hash !== v.inputHash)
+      if (
+        makeRequest(data, v.kind, v.ids).hash !==
+        (v.reviewedInputHash ?? v.inputHash)
+      )
         errors.push('双人稿依据已变化 ' + key);
     } catch {
       errors.push('双人稿缺少关系资料 ' + key);

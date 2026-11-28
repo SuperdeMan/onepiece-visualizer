@@ -31,10 +31,20 @@
       "chapter": 909,
       "name": "神秘女子",
       "description": "在漫画第 909 话登场。"
+    },
+    {
+      "chapter": 938,
+      "name": "光月日和",
+      "aliases": [
+        "光月日和",
+        "Kozuki Hiyori",
+        "神秘女子"
+      ],
+      "description": "日和向索隆说明，她正在寻找自己的兄长桃之助。"
     }
   ],
   "bioCredit": {
     "kind": "editorial",
-    "inputHash": "40a0ba4eb2eb91d4"
+    "inputHash": "4ab95b8e9502d61f"
   }
 }

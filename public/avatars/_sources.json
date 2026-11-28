@@ -5,7 +5,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4f/Portgas_D._Ace_Anime_Infobox.png/revision/latest?cb=20240629132600",
     "sourceWidth": 678,
     "sourceHeight": 1132,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4cfd35b69a0ced865a016c3e74820258ff26ce9905cf903f2d229e89d93a6c63",
+    "wikiFile": "Portgas D. Ace Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0d4469e8f3f7b6225d78f76c878c05e088b49307"
+    }
   },
   "akainu": {
     "kind": "fandom-pageimage",
@@ -13,7 +19,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Sakazuki_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20220829052511",
     "sourceWidth": 1920,
     "sourceHeight": 3204,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "d5760fdbdf7eabe76ac9bc0bcbe67af949b4d5548a625484bd8ca61d3b7f976b",
+    "wikiFile": "Sakazuki Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "008f20dd6e6de7e50466119812dbb982d3b5096c"
+    }
   },
   "alvida": {
     "kind": "fandom-pageimage",
@@ -21,7 +33,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Alvida_Anime_Infobox.png/revision/latest?cb=20221116234952",
     "sourceWidth": 1783,
     "sourceHeight": 3091,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "0530de66967bbcba32c1248603569ad1ac20c3262b858bf825ec90d374725d8f",
+    "wikiFile": "Alvida Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d5990c501ddddfc87b8fbd9720bbaa13f8bc3426"
+    }
   },
   "aokiji": {
     "kind": "fandom-pageimage",
@@ -29,7 +47,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Kuzan_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240811021341",
     "sourceWidth": 762,
     "sourceHeight": 935,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "7fced553d7656b34284f7274035580e79c963a6d006161d5f2389ee5ae307a36",
+    "wikiFile": "Kuzan Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "f35ba82953eecf707a548feafae66eece8cbb272"
+    }
   },
   "apoo": {
     "kind": "fandom-pageimage",
@@ -37,7 +61,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d0/Scratchmen_Apoo_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210426143015",
     "sourceWidth": 992,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "65a2f343a8496054f007bfb2a004dd2c6f736a0ed6e3088331dc64407add641e",
+    "wikiFile": "Scratchmen Apoo Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "a7ee8689f6a204dd88bbf9bde1277fda2849aa52"
+    }
   },
   "arlong": {
     "kind": "fandom-pageimage",
@@ -45,7 +75,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/01/Arlong_Anime_Infobox.png/revision/latest?cb=20230403145629",
     "sourceWidth": 815,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "8f798259053e4211868bdabe1e70d03b8c519bfd95ee963338f9ac8e3c8f0f0f",
+    "wikiFile": "Arlong Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "52c33f5461fa5f43a19bff39173b7d743b223202"
+    }
   },
   "ashura-doji": {
     "kind": "fandom-pageimage",
@@ -53,7 +89,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/44/Ashura_Doji_Anime_Infobox.png/revision/latest?cb=20191201102956",
     "sourceWidth": 1126,
     "sourceHeight": 946,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "d9f970583c78650c3c7628f7970c5afa52fcf90aa57c2002460f75e23250ea22",
+    "wikiFile": "Ashura Doji Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "433c48bd9c796cbcb8a5c4d6a61d0d7fcc12c738"
+    }
   },
   "bartolomeo": {
     "kind": "fandom-pageimage",
@@ -61,15 +103,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/eb/Bartolomeo_Anime_Infobox.png/revision/latest?cb=20221027202808",
     "sourceWidth": 948,
     "sourceHeight": 2155,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "e2f8cb13b88666988e5be7f1e4dbe0eef9d79b11e8ced87fa03923e59fdb39e0",
+    "wikiFile": "Bartolomeo Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "6518aad20a0a78329d7c953813619504214465d4"
+    }
   },
   "beckman": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Benn Beckman",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/12/Benn_Beckman_Anime_Infobox.png/revision/latest?cb=20240623091906",
-    "sourceWidth": 1212,
-    "sourceHeight": 1048,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Benn Beckman Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/85/Benn_Beckman_Portrait.png/revision/latest?cb=20200109003611",
+    "sourceWidth": 584,
+    "sourceHeight": 584,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "96c5ef9695579832021bd45f4ad51601eb141417e88471ea2d68e0e26991e7e1",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ea468b781a4acf83bff7780c7ab3a11d9bd1caeb"
+    }
   },
   "bege": {
     "kind": "fandom-pageimage",
@@ -77,7 +131,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/99/Capone_Bege_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20160911163015",
     "sourceWidth": 1280,
     "sourceHeight": 2092,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "dc1804b9d92456580aeb12cfca9b860482ec79dc5b79fa8dad89d77c4c7f8c28",
+    "wikiFile": "Capone Bege Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0836e33f9f2645403ae7f9433198d08cb3608a45"
+    }
   },
   "bepo": {
     "kind": "fandom-pageimage",
@@ -85,7 +145,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Bepo_Anime_Infobox.png/revision/latest?cb=20231210123641",
     "sourceWidth": 698,
     "sourceHeight": 1066,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "6e5500cbe752859d67043d40e8b4fea8469015d644f28c510e592aa87ef22035",
+    "wikiFile": "Bepo Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "871448027cbe95e7f191a1808dba26ef8ff3230e"
+    }
   },
   "bigmom": {
     "kind": "fandom-pageimage",
@@ -93,15 +159,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Charlotte_Linlin_Anime_Infobox.png/revision/latest?cb=20180423150804",
     "sourceWidth": 1153,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "f8502172473b5649073a53da0cf1ea4fa7e5dc4f2ef6bed6deec7247d287bac1",
+    "wikiFile": "Charlotte Linlin Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "371946e1cccb4d2cab52b12b39cedbc54075a99e"
+    }
   },
   "blackbeard": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Marshall D. Teach",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/ff/Marshall_D._Teach_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240128044952",
-    "sourceWidth": 1920,
-    "sourceHeight": 2185,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Marshall D. Teach Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e2/Marshall_D._Teach_Portrait.png/revision/latest?cb=20200112052537",
+    "sourceWidth": 632,
+    "sourceHeight": 632,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "a41d93d28b7850a97b5e458f05a8e927bb5d23a03f631587364c3482cfcc0573",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7d9f914660c3a950ef5d0468ab74db26a1b9a3f6"
+    }
   },
   "blueno": {
     "kind": "fandom-pageimage",
@@ -109,7 +187,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Blueno_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240915021752",
     "sourceWidth": 1450,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "d2955e8687399b1c51164df5f41863a1a0eb47bbf46d6b2c27523aa187ce0bef",
+    "wikiFile": "Blueno Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "60fa86ef1a585313a6423059298d3bf3c0c84554"
+    }
   },
   "bonney": {
     "kind": "fandom-pageimage",
@@ -117,7 +201,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Jewelry_Bonney_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230123001318",
     "sourceWidth": 1913,
     "sourceHeight": 2875,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "6a9ce33a39b4bd8e8cf7c35efcd1e1e934ce92772a970c4d1d044f0d357548e7",
+    "wikiFile": "Jewelry Bonney Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "2494124990f46c4924cb0034a07823fe2f9ebfa3"
+    }
+  },
+  "brogy": {
+    "kind": "fandom-file",
+    "title": "Brogy",
+    "wikiFile": "Brogy Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Brogy_Portrait.png/revision/latest?cb=20200426063341",
+    "sourceWidth": 245,
+    "sourceHeight": 245,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "b2112adc36a65dacba1190847ec097ed1c9e684a6943a3b63ec12e838d3b64c7",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "bd6e6ff2ae871e715ea545cd13383d225a4ac4d6"
+    }
   },
   "brook": {
     "kind": "fandom-pageimage",
@@ -125,15 +229,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/41/Brook_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20161016160925",
     "sourceWidth": 898,
     "sourceHeight": 2095,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "957133ee72179bdfbf940c5794a3e33e7c6fbbdc809d124e8cc4865dd0bba6d4",
+    "wikiFile": "Brook Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "57913beefda8d9bdbd231cd536fc9d58a904c740"
+    }
   },
   "buggy": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Buggy",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f7/Buggy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240813025900",
-    "sourceWidth": 1920,
-    "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Buggy Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Buggy_Portrait.png/revision/latest?cb=20200815023436",
+    "sourceWidth": 768,
+    "sourceHeight": 768,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "4812075b3865d6ffba891c25a3ed9076c80e517d768ea9cf110258dc610733dc",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4c52b89a616eab3cc6d4fce65ce8e0eab7773c11"
+    }
   },
   "caesar-clown": {
     "kind": "fandom-pageimage",
@@ -141,7 +257,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a6/Caesar_Clown_Anime_Infobox.png/revision/latest?cb=20221101011307",
     "sourceWidth": 1633,
     "sourceHeight": 2002,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "ace82a5ef3c865c548cde20beb43174f9be3b446bb094fe4814814141b0277e5",
+    "wikiFile": "Caesar Clown Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "b47d95f90bbc5da799e0d331a2808112c111775e"
+    }
   },
   "camie": {
     "kind": "fandom-pageimage",
@@ -149,7 +271,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Camie_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20130912213617",
     "sourceWidth": 1186,
     "sourceHeight": 2112,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "51d50deaa86f1c8aa23482873ef48481e600eff46ae30171f28c86353df32aa2",
+    "wikiFile": "Camie Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9475a524912caa963c3b9142d0dd0bf6d22ce09a"
+    }
   },
   "carrot": {
     "kind": "fandom-pageimage",
@@ -157,7 +285,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e2/Carrot_Anime_Infobox.png/revision/latest?cb=20180826142459",
     "sourceWidth": 331,
     "sourceHeight": 878,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "e4840047322b26bd8bed8edafa0cc6f88f57b02d271e948dbd78a7122718fb9e",
+    "wikiFile": "Carrot Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7268db0575ce2adbc8a49649c8b24abc2f0d52b6"
+    }
   },
   "cavendish": {
     "kind": "fandom-pageimage",
@@ -165,7 +299,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a1/Cavendish_Anime_Infobox.png/revision/latest?cb=20140224010824",
     "sourceWidth": 1280,
     "sourceHeight": 2485,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "0c22443866282606948a40dea079fa0dd39b1b5fb18399ec4b26094ba182769f",
+    "wikiFile": "Cavendish Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "37339172b236d2faa3b9669f8ef6cdff033229f3"
+    }
   },
   "chopper": {
     "kind": "fandom-pageimage",
@@ -173,7 +313,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Tony_Tony_Chopper_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240720150824",
     "sourceWidth": 544,
     "sourceHeight": 697,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "3f6e43da78aa139fb80c6ab2db91bd9df0389fa51b554650e69e5e48d8931484",
+    "wikiFile": "Tony Tony Chopper Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9d3a7957669d30079968a03802b76b47956ed06a"
+    }
   },
   "cobra": {
     "kind": "fandom-pageimage",
@@ -181,7 +327,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7f/Nefertari_Cobra_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20170219154108",
     "sourceWidth": 1561,
     "sourceHeight": 1838,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "119d626f30710ac1e1e04c18e6daca8adaefb932bd4593d1756cb432eeee2370",
+    "wikiFile": "Nefertari Cobra Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "75ee312428c45ddf09d5276dbdbc481ea26e1b8e"
+    }
+  },
+  "colon": {
+    "kind": "fandom-pageimage",
+    "title": "Colon",
+    "wikiFile": "Colon Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ea/Colon_Anime_Infobox.png/revision/latest?cb=20260517170531",
+    "sourceWidth": 535,
+    "sourceHeight": 930,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "923efa1676c484cd96d19463edd88e83a4ba807896696dd42f2c4cef9f0315f2",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "5588cecd1ead3301f67b476b2560b9336997ebdc"
+    }
   },
   "corazon": {
     "kind": "fandom-pageimage",
@@ -189,7 +355,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/71/Donquixote_Rosinante_Anime_Infobox.png/revision/latest?cb=20150802160734",
     "sourceWidth": 1280,
     "sourceHeight": 1897,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "db6827b979fd78381f9f786c58b92be5ba9ee0f3c479b5f90e5601556bbc7040",
+    "wikiFile": "Donquixote Rosinante Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0205dbdd58214b00f5a2a41cdb70df4c874b95b5"
+    }
   },
   "cracker": {
     "kind": "fandom-pageimage",
@@ -197,7 +369,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/64/Charlotte_Cracker_Anime_Infobox.png/revision/latest?cb=20170730021804",
     "sourceWidth": 1920,
     "sourceHeight": 3220,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "406ab06ef45b64956bf46ee98a15e8b8d4cc6b6cfe81dc5c34fd9b7d59155b49",
+    "wikiFile": "Charlotte Cracker Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "abfb501f096157bccce3b482117912dff5295ae7"
+    }
   },
   "crocodile": {
     "kind": "fandom-pageimage",
@@ -205,7 +383,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fd/Crocodile_Anime_Infobox.png/revision/latest?cb=20230125235528",
     "sourceWidth": 1635,
     "sourceHeight": 2055,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "26a6e15b91ed5b030a95c00982c16e0c8a62a12ad58c10394e3061bcfdd08a5d",
+    "wikiFile": "Crocodile Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "806cbdef51f751c501dce69d116438534d9b83fc"
+    }
   },
   "daifuku": {
     "kind": "fandom-pageimage",
@@ -213,7 +397,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Charlotte_Daifuku_Anime_Infobox.png/revision/latest?cb=20230215154338",
     "sourceWidth": 848,
     "sourceHeight": 1065,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "182afcccbb77c8abc331f8c00fa10bdf47312cce719aeffd112dc74fe2a50375",
+    "wikiFile": "Charlotte Daifuku Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "74996f2b1953497c62ce371efe11e92155fc158b"
+    }
   },
   "dalton": {
     "kind": "fandom-pageimage",
@@ -221,7 +411,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/07/Dalton_Anime_Infobox.png/revision/latest?cb=20230101225126",
     "sourceWidth": 1035,
     "sourceHeight": 1067,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4e5b2115b489291b7827b423b469804d77afc9f78e90f57ab72fdff1227b0daf",
+    "wikiFile": "Dalton Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "5a5ee043f3ddd89a57bdd6cd0468495008a9f084"
+    }
   },
   "denjiro": {
     "kind": "fandom-pageimage",
@@ -229,7 +425,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Denjiro_Anime_Infobox.png/revision/latest?cb=20210718045127",
     "sourceWidth": 915,
     "sourceHeight": 1420,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "9e05b12e9ae504753fe62f3f306b290dee646b5c042e7c4b114b91972900758b",
+    "wikiFile": "Denjiro Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "20c1a5d0cad8b745dc1241d467901cd085863d77"
+    }
   },
   "diamante": {
     "kind": "fandom-pageimage",
@@ -237,7 +439,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/72/Diamante_Anime_Infobox.png/revision/latest?cb=20151011043134",
     "sourceWidth": 1636,
     "sourceHeight": 2124,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "46fabdd63e5850702c1250fe79343f8a25da2d40ff03658b0246716358fe39f9",
+    "wikiFile": "Diamante Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8f64726601a0d561fba20c52d9b7dd041662beb6"
+    }
   },
   "doflamingo": {
     "kind": "fandom-pageimage",
@@ -245,7 +453,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Donquixote_Doflamingo_Anime_Infobox.png/revision/latest?cb=20231017082245",
     "sourceWidth": 930,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "c1dc19951466d8ce8179a515026df98f540bb83dd9badabbac5be418aa859aca",
+    "wikiFile": "Donquixote Doflamingo Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "fc441d301df395deb5d85da8b419edd3ff7a38f0"
+    }
   },
   "don-krieg": {
     "kind": "fandom-pageimage",
@@ -253,7 +467,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Krieg_Anime_Infobox.png/revision/latest?cb=20230123170612",
     "sourceWidth": 1610,
     "sourceHeight": 2021,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4eca69c78688c5ab90ee9bdbec2b5c578b457f1586aed395e5b52b9068ffc1e1",
+    "wikiFile": "Krieg Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "b8935dbe7b8918eb93a2fa1c63bb0e9c8ea1c016"
+    }
+  },
+  "dorry": {
+    "kind": "fandom-file",
+    "title": "Dorry",
+    "wikiFile": "Dorry Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/39/Dorry_Portrait.png/revision/latest?cb=20260524161320",
+    "sourceWidth": 707,
+    "sourceHeight": 707,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "992c09cae53689c5beae92f8f0ffba4ab238bf1f6b78d3191ccee5eb547b40ba",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "2cf0c7daf458dd24b25bc3f68c615ca334c94440"
+    }
   },
   "dragon": {
     "kind": "fandom-pageimage",
@@ -261,7 +495,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Monkey_D._Dragon_Anime_Infobox.png/revision/latest?cb=20250621010227",
     "sourceWidth": 741,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "1e570da7944081b1107a8e2d55b2ede5cb4c77d6ca58bf6bfab3553971c79622",
+    "wikiFile": "Monkey D. Dragon Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ad25a5a80260fa6b0fdbd6366e60ec3a62e87f3d"
+    }
   },
   "duval": {
     "kind": "fandom-pageimage",
@@ -269,7 +509,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/86/Duval_Anime_Infobox.png/revision/latest?cb=20230707025409",
     "sourceWidth": 1300,
     "sourceHeight": 976,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "2ccc26a07dfb6627fa95a12307833d42aa3a423fce427c6088a68ef60eba98c1",
+    "wikiFile": "Duval Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4a5c2414aa4a81acce638846d4f4286f2194cf23"
+    }
   },
   "enel": {
     "kind": "fandom-pageimage",
@@ -277,7 +523,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Enel_Anime_Infobox.png/revision/latest?cb=20230520213625",
     "sourceWidth": 1125,
     "sourceHeight": 1051,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "8acfce67f405cc45cf73f8da4e00fd96a69b37cfa6da6c3eb9dd119a096258f3",
+    "wikiFile": "Enel Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "30474b5f3d974b57db6bcd760f8e599825a90480"
+    }
   },
   "fisher-tiger": {
     "kind": "fandom-pageimage",
@@ -285,15 +537,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c5/Fisher_Tiger_Anime_Infobox.png/revision/latest?cb=20230214162116",
     "sourceWidth": 1293,
     "sourceHeight": 1604,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4abdfc67a2e2e0678ad23d29ce6eb718d6dd148b5c250e0c349c61d9d5f7bac4",
+    "wikiFile": "Fisher Tiger Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4da3626ed4ac18641f482734f6a89f86e6a1eff4"
+    }
   },
   "franky": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Franky",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8c/Franky_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20241110020715",
-    "sourceWidth": 1039,
-    "sourceHeight": 1028,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Franky Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Franky_Portrait.png/revision/latest?cb=20200426030735",
+    "sourceWidth": 578,
+    "sourceHeight": 578,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "d50f5a11f30826b28bd1b3727b942c48c50fd73253dafaeb975a39ff3deac0fe",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "a1c221a203af0b20e9c5da341395b603d778053a"
+    }
   },
   "fujitora": {
     "kind": "fandom-pageimage",
@@ -301,7 +565,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Issho_Anime_Infobox.png/revision/latest?cb=20220718140829",
     "sourceWidth": 1210,
     "sourceHeight": 1966,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "9c1fa135586e30dff6d830367462f6cc2b5fc6edf246abe75ebf17e44000100a",
+    "wikiFile": "Issho Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0a4afce72d6d74783f654b27710dfaaecded00e6"
+    }
+  },
+  "gaban": {
+    "kind": "fandom-file",
+    "title": "Scopper Gaban",
+    "wikiFile": "Scopper Gaban Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Scopper_Gaban_Portrait.png/revision/latest?cb=20260823173606",
+    "sourceWidth": 531,
+    "sourceHeight": 531,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "6ee14f7ab6edd3a6f98bdfb0eb80bf2b1e68d682518d4e855a3b78567dd19a03",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ab7020b8ebb7ff48e896c00764dca7888b40930e"
+    }
   },
   "gan-fall": {
     "kind": "fandom-pageimage",
@@ -309,15 +593,74 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Gan_Fall_Anime_Infobox.png/revision/latest?cb=20221111195904",
     "sourceWidth": 768,
     "sourceHeight": 1079,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "f8d1292900a58059cc4fa6830e212890986db5a1cc29c6841011e9f14845111b",
+    "wikiFile": "Gan Fall Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ded046af44bb857dccf02dc09e810974b4417109"
+    }
+  },
+  "garling": {
+    "kind": "fandom-pageimage",
+    "title": "Figarland Garling",
+    "wikiFile": "Figarland Garling Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Figarland_Garling_Anime_Infobox.png/revision/latest?cb=20251228161247",
+    "sourceWidth": 915,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "2511dfbabc39bb7b0e5c9b2e8802283b0efdabfcf1dd585194cd2f167177d5f5",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c8042ee2a8c9d3350dcb569820797bf2edbdc331"
+    }
   },
   "garp": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Monkey D. Garp",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Monkey_D._Garp_Anime_Infobox.png/revision/latest?cb=20230207160645",
-    "sourceWidth": 1060,
-    "sourceHeight": 1029,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Monkey D. Garp Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e6/Monkey_D._Garp_Portrait.png/revision/latest?cb=20240728034155",
+    "sourceWidth": 1035,
+    "sourceHeight": 1035,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "104126cae91b3994466015aa50b39f700e20bb6adcf7818091306582d3d8d7a6",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "da63185e69bcc2dde6bd437b0eef587696231715"
+    }
+  },
+  "gerd": {
+    "kind": "fandom-pageimage",
+    "title": "Gerd",
+    "wikiFile": "Gerd Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/83/Gerd_Anime_Infobox.png/revision/latest?cb=20260517171556",
+    "sourceWidth": 515,
+    "sourceHeight": 990,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "bcf997ad3fbf9bb1e965ce61a66aeb55cb852a2afb02d0470738e3a751d67b98",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "3f58f22964bb3f34707482f6b0e8bc2202899296"
+    }
+  },
+  "goldberg": {
+    "kind": "fandom-pageimage",
+    "title": "Goldberg",
+    "wikiFile": "Goldberg Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/15/Goldberg_Anime_Infobox.png/revision/latest?cb=20260517171643",
+    "sourceWidth": 808,
+    "sourceHeight": 1036,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "crop": [
+      0.24,
+      0,
+      0.54
+    ],
+    "localSha256": "e5845e72518cf7f66331a23c964990521114072e497185a1ca01f724045bf943",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "357cb709f0a37c0ecf4a5c8847e33d6357a3b727"
+    }
   },
   "greenbull": {
     "kind": "fandom-pageimage",
@@ -325,7 +668,46 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/05/Aramaki_Anime_Infobox.png/revision/latest?cb=20240930142146",
     "sourceWidth": 578,
     "sourceHeight": 991,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "690cbc320277c38fb27edb0d22ed9eb02526203b932d19dc992b1ff3b0e9e1b5",
+    "wikiFile": "Aramaki Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7d7c8a8288a4767d4f8c6e0840a75f3676b03461"
+    }
+  },
+  "gunko": {
+    "kind": "fandom-file",
+    "title": "Manmayer Gunko",
+    "wikiFile": "Manmayer Gunko Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5b/Manmayer_Gunko_Portrait.png/revision/latest?cb=20260920162034",
+    "sourceWidth": 646,
+    "sourceHeight": 646,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "6e49f938c296044a6e8f4a4de02c4f306ac51c8d5b1e1aea27df161fd440787b",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "e51845b1ce053129b370fe4079e9827e680255f7"
+    }
+  },
+  "hajrudin": {
+    "kind": "fandom-pageimage",
+    "title": "Hajrudin",
+    "wikiFile": "Hajrudin Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b8/Hajrudin_Anime_Infobox.png/revision/latest?cb=20240319195654",
+    "sourceWidth": 710,
+    "sourceHeight": 1080,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "crop": [
+      0.37,
+      0,
+      0.6
+    ],
+    "localSha256": "cd4b577c3835f44639b12d7fff9a3039e5d8908e7f042807b53958d976d63210",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c767eac5896ceda63f3eea31bc2fd5c2256ae429"
+    }
   },
   "hancock": {
     "kind": "fandom-pageimage",
@@ -333,7 +715,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f0/Boa_Hancock_Anime_Infobox.png/revision/latest?cb=20230126022456",
     "sourceWidth": 1000,
     "sourceHeight": 2062,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "6e794b05952ae352b531f44cc800833c93ef3e8546c12619f71a06a3194435ea",
+    "wikiFile": "Boa Hancock Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "47c04a3c07b458bd28e33dba6f2fea8b8514439b"
+    }
+  },
+  "harald": {
+    "kind": "fandom-file",
+    "title": "Harald",
+    "wikiFile": "Harald Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d0/Harald_Portrait.png/revision/latest?cb=20260621161230",
+    "sourceWidth": 780,
+    "sourceHeight": 780,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "e3ca89a2e46b3869736a4736214f2a840356c0ff03d0daf51a2ad1a9e684710b",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "cec714c7720a7ceea4e373eff965027cceff242a"
+    }
   },
   "hatchan": {
     "kind": "fandom-pageimage",
@@ -341,7 +743,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Hatchan_Anime_Infobox.png/revision/latest?cb=20221003174139",
     "sourceWidth": 655,
     "sourceHeight": 1082,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "c8010d7e075c5572694a5d0d276366c4dd673ca0c3cb6a568b63ba3ddb57f61c",
+    "wikiFile": "Hatchan Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "41508de62eaa5269b909d388b83acf43430d4ea3"
+    }
   },
   "hawkins": {
     "kind": "fandom-pageimage",
@@ -349,7 +757,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f8/Basil_Hawkins_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230906163534",
     "sourceWidth": 1870,
     "sourceHeight": 1588,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4bb9a709bfbd4a4f7f79a2dadeb88c2140a1377f806c96227e6c3c5c5d0ee326",
+    "wikiFile": "Basil Hawkins Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "cd712e40bf0e76236b66c9fface63a35f43018cc"
+    }
   },
   "helmeppo": {
     "kind": "fandom-pageimage",
@@ -357,7 +771,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Helmeppo_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230723204723",
     "sourceWidth": 828,
     "sourceHeight": 1560,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "9e00aee05b86c044acd398a2a597cdbfdabc0b4c8eb14a9d6c37dfe88f64a55c",
+    "wikiFile": "Helmeppo Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8af7de3f1b064c22597b9dc0b8395d2a99ebec3a"
+    }
   },
   "hiriluk": {
     "kind": "fandom-pageimage",
@@ -365,7 +785,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c0/Hiriluk_Anime_Infobox.png/revision/latest?cb=20190519083444",
     "sourceWidth": 1584,
     "sourceHeight": 2936,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "bcd71d71b6302f82372c4d38ab799d71f8554a2a1d7936cdb8c74d5a970d0ab1",
+    "wikiFile": "Hiriluk Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d9ba680df2916cf51a4f4de743144a0b48ca1d05"
+    }
   },
   "hiyori": {
     "kind": "fandom-pageimage",
@@ -373,7 +799,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/97/Kouzuki_Hiyori_Anime_Infobox.png/revision/latest?cb=20200811195812",
     "sourceWidth": 1632,
     "sourceHeight": 2084,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "8d06715feff53cd6918c635dfdbe6b7e00f5765d448dcf40abd4caeb89cf262d",
+    "wikiFile": "Kouzuki Hiyori Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "2491ca22394bd0a9fb3b7a15c21e77ddc516cfb1"
+    }
   },
   "hody-jones": {
     "kind": "fandom-pageimage",
@@ -381,7 +813,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f3/Hody_Jones_Anime_Infobox.png/revision/latest?cb=20230609234039",
     "sourceWidth": 984,
     "sourceHeight": 1047,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "811e78ddfda872b617c246e05aeedb447ff30129e84c2c7043c5f3f5172d01e1",
+    "wikiFile": "Hody Jones Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "5a657044b3ca36e158598ce682ee9791b8988509"
+    }
   },
   "hogback": {
     "kind": "fandom-pageimage",
@@ -389,7 +827,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Hogback_Anime_Infobox.png/revision/latest?cb=20240720150902",
     "sourceWidth": 969,
     "sourceHeight": 930,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "d2b99ea19575bb3f1d06b2962ff623700a90a85c3ccfe7844c226976b8a5d140",
+    "wikiFile": "Hogback Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "f1975fb94c074feb559e4c3514d52537884e5606"
+    }
   },
   "iceburg": {
     "kind": "fandom-pageimage",
@@ -397,7 +841,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/00/Iceburg_Anime_Infobox.png/revision/latest?cb=20230620131854",
     "sourceWidth": 775,
     "sourceHeight": 956,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "589f8d797d1b946cbfb461ed45c2678d212ed992e9d531c44cbe1d96eb965da0",
+    "wikiFile": "Iceburg Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8ac6ea65e52615242fae24361e811d881a04455b"
+    }
   },
   "igaram": {
     "kind": "fandom-pageimage",
@@ -405,7 +855,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Igaram_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190625115148",
     "sourceWidth": 650,
     "sourceHeight": 680,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "01018faeae5a6c7c25ede4b1737d4c5a206840e12581681b17b5f5eb6732a797",
+    "wikiFile": "Igaram Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "25c67bdaf628917299980164c2b028fa048511c0"
+    }
   },
   "imu": {
     "kind": "fandom-pageimage",
@@ -413,7 +869,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Imu_Face_Silhouette.png/revision/latest?cb=20240908022207",
     "sourceWidth": 1677,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T15:23:00.709274+00:00"
+    "downloadedAt": "2026-05-04T15:23:00.709274+00:00",
+    "localSha256": "b236162b7c3b841f5ffaef0eca9ddcd4e7b9663a8b88a5a6f4981e802599930d",
+    "wikiFile": "Imu Face Silhouette.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "381526831435e72acc860c444014d91c72a08c33"
+    }
   },
   "inuarashi": {
     "kind": "fandom-pageimage",
@@ -421,7 +883,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9f/Inuarashi_Anime_Infobox.png/revision/latest?cb=20250516022630",
     "sourceWidth": 1920,
     "sourceHeight": 3036,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "2efc61c9699b885e99e021f1a2308e7d929126767136afab787ca6d65a1fbab2",
+    "wikiFile": "Inuarashi Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "2eb639551aab4f67898213d02f6b691210a7b2a1"
+    }
   },
   "ivankov": {
     "kind": "fandom-pageimage",
@@ -429,7 +897,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Emporio_Ivankov_Anime_Infobox.png/revision/latest?cb=20180624120810",
     "sourceWidth": 427,
     "sourceHeight": 653,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "17edd5def2be9e825e93b5a9b6e2daf3da615a33078197b2e99f02c1391ad0d8",
+    "wikiFile": "Emporio Ivankov Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "e13f78690790abf5100edb6194eeb46f5cb0bb23"
+    }
   },
   "izo": {
     "kind": "fandom-pageimage",
@@ -437,7 +911,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/81/Izou_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210919035558",
     "sourceWidth": 830,
     "sourceHeight": 1305,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "f7b45c925bf50dc9ae78fbfae010ac46f555d11b4823ae74e28ba0cc05d68148",
+    "wikiFile": "Izou Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "24a43da691db1c9a3a6fd46c595f48d0c11978a5"
+    }
   },
   "jabra": {
     "kind": "fandom-pageimage",
@@ -445,7 +925,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/12/Jabra_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240915021445",
     "sourceWidth": 584,
     "sourceHeight": 742,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "f794b755d81a95d4908c642f1dd2da3d72bdfb332df7ecbbc424c8f85f9f5f03",
+    "wikiFile": "Jabra Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "870b8f22ffed2e236ed986d1bf7306cdf504701c"
+    }
   },
   "jack": {
     "kind": "fandom-pageimage",
@@ -453,7 +939,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3f/Jack_Anime_Infobox.png/revision/latest?cb=20161009223938",
     "sourceWidth": 1280,
     "sourceHeight": 1622,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "053e351b0b93d2f9290e4fcd29b819a8444e8f2909997c8946bf4971aac890c5",
+    "wikiFile": "Jack Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c4527fa7174ed11e7339a3bec8462977bcd9a441"
+    }
+  },
+  "jarul": {
+    "kind": "fandom-file",
+    "title": "Jarul",
+    "wikiFile": "Jarul Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/96/Jarul_Portrait.png/revision/latest?cb=20260914010615",
+    "sourceWidth": 665,
+    "sourceHeight": 665,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "6f3da576a8e3833b9e85980bb04ee34ab713d8c8f410ee40dea318e08ae49402",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d05fc59e7e3ab9f066696ee176a2327ec3c146de"
+    }
   },
   "jinbe": {
     "kind": "fandom-pageimage",
@@ -461,7 +967,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/81/Jinbe_Anime_Infobox.png/revision/latest?cb=20170521201349",
     "sourceWidth": 994,
     "sourceHeight": 1268,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "8e2a351cb65ccf73add270d24c734364e3da1e4a8a12ab2c36cd81c6b75c3c3b",
+    "wikiFile": "Jinbe Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4621f2aae10f570cfff51e750e6b79293c1a2e28"
+    }
   },
   "jozu": {
     "kind": "fandom-pageimage",
@@ -469,7 +981,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/61/Jozu_Anime_Infobox.png/revision/latest?cb=20220702104233",
     "sourceWidth": 1178,
     "sourceHeight": 1030,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "10013851888b97ca5f44f45f8deb16ba67fa2daef044a8bb9dd0972d15244ac3",
+    "wikiFile": "Jozu Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "6fc05806122a0ac1dab95622866c608c011faff9"
+    }
   },
   "jupiter": {
     "kind": "fandom-pageimage",
@@ -477,7 +995,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b6/Shepherd_Ju_Peter_Anime_Infobox.png/revision/latest?cb=20230308192302",
     "sourceWidth": 414,
     "sourceHeight": 793,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "1cf4d4d6c76fde2a03703a63e0728276749a694ef89ec6748c5cce16dad51fea",
+    "wikiFile": "Shepherd Ju Peter Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8f52540b26f4fe58dcaecaef40f58c15ca572419"
+    }
   },
   "kaido": {
     "kind": "fandom-pageimage",
@@ -485,7 +1009,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Kaidou_Anime_Infobox.png/revision/latest?cb=20231102015517",
     "sourceWidth": 985,
     "sourceHeight": 1020,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "416b3f2928b7ce5c17191748b41f9099c2815d3df63d9e2331c36184d8f408b0",
+    "wikiFile": "Kaidou Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9f00d75afdabae21dbcaee95309ed72f5b3784db"
+    }
   },
   "kaku": {
     "kind": "fandom-pageimage",
@@ -493,7 +1023,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Kaku_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221127204534",
     "sourceWidth": 1520,
     "sourceHeight": 2273,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "bfedfa367ac555749f8785f17e37ab4c0fe293948706993c123cd6d7428faf6e",
+    "wikiFile": "Kaku Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "b8d7e4fa435173f7a35ec97ac63c76f2adf88714"
+    }
   },
   "kalgara": {
     "kind": "fandom-pageimage",
@@ -501,7 +1037,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Kalgara_Anime_Infobox.png/revision/latest?cb=20260419014810",
     "sourceWidth": 430,
     "sourceHeight": 788,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "81e861c9cc68085f47131aa234e0760989ac225f9efb6481f5d1d0b99be61c12",
+    "wikiFile": "Kalgara Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "de3fc975542bb39325a709d332669357eb077ec5"
+    }
   },
   "kalifa": {
     "kind": "fandom-pageimage",
@@ -509,7 +1051,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b3/Kalifa_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240915021516",
     "sourceWidth": 453,
     "sourceHeight": 994,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "607776b354cb612ebbd91e3e2f608e80ddec95746f7b3c2787bcc1c6a781ae6a",
+    "wikiFile": "Kalifa Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c7da32829bcf35d8cd6e7f929e482e51cd26a545"
+    }
   },
   "kanjuro": {
     "kind": "fandom-pageimage",
@@ -517,7 +1065,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Kurozumi_Kanjuro_Anime_Infobox.png/revision/latest?cb=20150503144042",
     "sourceWidth": 1179,
     "sourceHeight": 1060,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "efaab2a0d336e23eb9c45304966e0d182d35a14ab32de4772973305de2f8b6ac",
+    "wikiFile": "Kurozumi Kanjuro Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7fbd3a8820fd866b6df1bc0d2585c5b300eabb3b"
+    }
   },
   "katakuri": {
     "kind": "fandom-pageimage",
@@ -525,7 +1079,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2e/Charlotte_Katakuri_Anime_Infobox.png/revision/latest?cb=20230204155539",
     "sourceWidth": 649,
     "sourceHeight": 973,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "26825bad14d9deb2a97efe4a96946742a5839ee9318fdf4a70d9064a51caee2b",
+    "wikiFile": "Charlotte Katakuri Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0def1bde94424f9b8a4ea7b27105520278467056"
+    }
   },
   "kawamatsu": {
     "kind": "fandom-pageimage",
@@ -533,7 +1093,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5e/Kawamatsu_Anime_Infobox.png/revision/latest?cb=20201215013006",
     "sourceWidth": 1730,
     "sourceHeight": 1440,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "00cb43142a9940687c6d3feda5f913abf0bf85a49adf516999310a1019074aa3",
+    "wikiFile": "Kawamatsu Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ddd459aaf4493e68155a2ce9e174ee424f60141f"
+    }
   },
   "kaya": {
     "kind": "fandom-pageimage",
@@ -541,7 +1107,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/da/Kaya_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20130710070622",
     "sourceWidth": 1144,
     "sourceHeight": 2412,
-    "downloadedAt": "2026-05-04T15:20:33.429923+00:00"
+    "downloadedAt": "2026-05-04T15:20:33.429923+00:00",
+    "localSha256": "6431014e35e9d6ada29b8a008fdc1453ffcd7b1d37359b1023f34f62dd19ec2f",
+    "wikiFile": "Kaya Anime Pre Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d686b6884a1a6ed04488f66bd77791f6c929867d"
+    }
   },
   "kid": {
     "kind": "fandom-pageimage",
@@ -549,7 +1121,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/47/Eustass_Kid_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240505021859",
     "sourceWidth": 844,
     "sourceHeight": 1004,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "a3f1eda22d6f1bfbd4a619c6b21193e32d18bdadda1f1d8600db0edb44d2c3e7",
+    "wikiFile": "Eustass Kid Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d97745e4d66c17985617a57aeec7feccc61842a0"
+    }
   },
   "killer": {
     "kind": "fandom-pageimage",
@@ -557,7 +1135,32 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/70/Killer_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210815025653",
     "sourceWidth": 727,
     "sourceHeight": 768,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "a2ffeabb3fa63471b6466e7e11a35050e2584c826f8c520861f22fcb6bce720c",
+    "wikiFile": "Killer Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4975cf179b8ba3f343bfdc62e3bef5f4fcef547d"
+    }
+  },
+  "killingham": {
+    "kind": "fandom-pageimage",
+    "title": "Rimoshifu Killingham",
+    "wikiFile": "Rimoshifu Killingham Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/64/Rimoshifu_Killingham_Anime_Infobox.png/revision/latest?cb=20260906163722",
+    "sourceWidth": 873,
+    "sourceHeight": 873,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "crop": [
+      0.06,
+      0,
+      0.63
+    ],
+    "localSha256": "8b1efb50004475da5a1fc7a34eea270f7f986802b62e5faee25d4b2b8a354258",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "6918015c98af7695ef1c978fe9e7dcf2db4c42e2"
+    }
   },
   "kinemon": {
     "kind": "fandom-pageimage",
@@ -565,7 +1168,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ec/Kin%27emon_Anime_Infobox.png/revision/latest?cb=20191124100115",
     "sourceWidth": 583,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "c31d444a992dcd94f2863f3b95269f952bd9528f9224ed7a4cf0437389ba88f7",
+    "wikiFile": "Kin'emon Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "04540eb077775e5849ea0e81437f9b93178de8d0"
+    }
   },
   "king": {
     "kind": "fandom-pageimage",
@@ -573,15 +1182,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/King_Anime_Infobox.png/revision/latest?cb=20230423142631",
     "sourceWidth": 541,
     "sourceHeight": 901,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "e7748325493d472f12e6318ee79ae047ced846148fe24174c0a3e53b73adc0c9",
+    "wikiFile": "King Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4896dc2121e2ebeae3520e2eef4c6bf7dd2d0b3e"
+    }
   },
   "kizaru": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Borsalino",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Borsalino_Anime_Infobox.png/revision/latest?cb=20190603023753",
-    "sourceWidth": 1187,
-    "sourceHeight": 2395,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "wikiFile": "Borsalino Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/97/Borsalino_Portrait.png/revision/latest?cb=20250817163437",
+    "sourceWidth": 584,
+    "sourceHeight": 584,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "bad763193cf0fe0dda111f5a6a2499859fb47595974fa2190c61f467eb20a664",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "64b1b147cdf45a6429927fded588bd66759a0c17"
+    }
   },
   "koala": {
     "kind": "fandom-pageimage",
@@ -589,7 +1210,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Koala_Anime_Infobox.png/revision/latest?cb=20140928211728",
     "sourceWidth": 1248,
     "sourceHeight": 2022,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "1494082a29bb4d134a064e1eef894a7608034a87e4925cd5e3b0b976f7c6b429",
+    "wikiFile": "Koala Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "69c5d0111f4d8ce9c0e8d89c53433ba2e562b5ff"
+    }
   },
   "koby": {
     "kind": "fandom-pageimage",
@@ -597,7 +1224,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b8/Koby_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20241114130518",
     "sourceWidth": 1585,
     "sourceHeight": 2113,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "1e8526a66b419df145c06b2cf4cfc23c8339dc1a69ed6cd41b98348570aafca2",
+    "wikiFile": "Koby Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c8259a0f1687752d550b33c038ac7ecafea91b39"
+    }
   },
   "kohza": {
     "kind": "fandom-pageimage",
@@ -605,7 +1238,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Koza_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20171228110510",
     "sourceWidth": 761,
     "sourceHeight": 980,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "237073bca7725ce2b669c9d238a4902940628dfad314f204d00d00a3480e6b59",
+    "wikiFile": "Koza Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "1db7a068b735c4992ad8d49b842eaa4706d1309c"
+    }
   },
   "kokoro": {
     "kind": "fandom-pageimage",
@@ -613,7 +1252,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cc/Kokoro_Anime_Infobox.png/revision/latest?cb=20250318233550",
     "sourceWidth": 711,
     "sourceHeight": 1029,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "5b50ae96efdf49b1de1493cfa4ea876a992e3d48cfce7fc6b1327185ecd3da9c",
+    "wikiFile": "Kokoro Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "34bef4e4f28c2d4bb94a2af96e7db4807ab5d394"
+    }
   },
   "kong": {
     "kind": "fandom-pageimage",
@@ -621,7 +1266,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6b/Kong_Anime_Infobox.png/revision/latest?cb=20220920203131",
     "sourceWidth": 1920,
     "sourceHeight": 2025,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "845877b268742672b6cbd3bd3e5003cf9d50eab45fd21e9d696440d925feee43",
+    "wikiFile": "Kong Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7f647406e425a91b56f63a4c6a0f92da27ca6552"
+    }
   },
   "kuina": {
     "kind": "fandom-pageimage",
@@ -629,15 +1280,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Shimotsuki_Kuina_Anime_Infobox.png/revision/latest?cb=20241110050028",
     "sourceWidth": 564,
     "sourceHeight": 889,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "25f8380b55d20b868e1e8821cdd0642d7d71a08ee38db1ce6fd27d72648058a6",
+    "wikiFile": "Shimotsuki Kuina Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "cdf28252e615188d5a20d745000536e75a50f4f2"
+    }
   },
   "kuma": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Bartholomew Kuma",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Bartholomew_Kuma_Anime_Infobox.png/revision/latest?cb=20221012030835",
-    "sourceWidth": 636,
-    "sourceHeight": 1069,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "wikiFile": "Bartholomew Kuma Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Bartholomew_Kuma_Portrait.png/revision/latest?cb=20190823034703",
+    "sourceWidth": 405,
+    "sourceHeight": 405,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "b195233f2574038fd7c1b705c77fdcba8f80ceb9e79c283dabe9e09db4805bbe",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "bb066f788d60a549d41792c11dc3581fe8345199"
+    }
   },
   "kureha": {
     "kind": "fandom-pageimage",
@@ -645,7 +1308,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Kureha_Anime_Infobox.png/revision/latest?cb=20150819163116",
     "sourceWidth": 758,
     "sourceHeight": 1524,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "1f9affd50d9600dfbb4088e66f7676c3490c495560acf5e964948d3f428c7220",
+    "wikiFile": "Kureha Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "00d63d334be71eda535573f04cbf9526999187b9"
+    }
   },
   "kuro": {
     "kind": "fandom-pageimage",
@@ -653,7 +1322,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Kuro_Anime_Infobox.png/revision/latest?cb=20231006042805",
     "sourceWidth": 333,
     "sourceHeight": 528,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "6ee7eab08182f1032a5c94ebb51df6ed91d40e65bca0f2b6d70bd8971c359c2c",
+    "wikiFile": "Kuro Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "2670ddb0464408468c22ed5a2868f626a23a0037"
+    }
   },
   "kyros": {
     "kind": "fandom-pageimage",
@@ -661,15 +1336,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Kyros_Anime_Infobox.png/revision/latest?cb=20221018190117",
     "sourceWidth": 1920,
     "sourceHeight": 4196,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "971fe234a598b4f06bd20be2eaae52dc26ea95d1ec1f47271208abee8bbd64b4",
+    "wikiFile": "Kyros Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0bec3e47532923647bd8b543877596833bdbc36f"
+    }
   },
   "law": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Trafalgar D. Water Law",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Trafalgar_D._Water_Law_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230124163510",
-    "sourceWidth": 752,
-    "sourceHeight": 1694,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Trafalgar D. Water Law Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/31/Trafalgar_D._Water_Law_Portrait.png/revision/latest?cb=20200207042244",
+    "sourceWidth": 550,
+    "sourceHeight": 550,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "f1730222b4d5c300fc4068be0dcb944b29b2973bbe2bbd48c5d4a0e779150a00",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "b2cab97a14441e25dee19e595f4add7334dce0c1"
+    }
   },
   "leo": {
     "kind": "fandom-pageimage",
@@ -677,7 +1364,41 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Leo_Anime_Infobox.png/revision/latest?cb=20200422024534",
     "sourceWidth": 275,
     "sourceHeight": 391,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "f82f74cd580a77081719b74ebce575bfd4dd81759e119e858bdf2e033dac3041",
+    "wikiFile": "Leo Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "658c58b06d6df61695df1df7ff305e4273bef48e"
+    }
+  },
+  "lilith": {
+    "kind": "fandom-file",
+    "title": "Vegapunk/Lilith",
+    "wikiFile": "Lilith Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Lilith_Portrait.png/revision/latest?cb=20251206215027",
+    "sourceWidth": 530,
+    "sourceHeight": 530,
+    "downloadedAt": "2026-11-28T17:18:32.561988+00:00",
+    "localSha256": "ddcccb348286175d15fb121febf8769f48d3dfa74b60be39c0457111184df9c6",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "543d8de73cde3e5402207d53f2417ce856a79634"
+    }
+  },
+  "loki": {
+    "kind": "fandom-file",
+    "title": "Loki",
+    "wikiFile": "Loki Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b7/Loki_Portrait.png/revision/latest?cb=20260503161312",
+    "sourceWidth": 844,
+    "sourceHeight": 844,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "392a0fa8abe26782bb980138dc5a5f2411f118e15efe167bf6777a0f2a7e9597",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "91579bae1905f2f0d305aefabb23a9a2db6adac7"
+    }
   },
   "lucci": {
     "kind": "fandom-pageimage",
@@ -685,7 +1406,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Rob_Lucci_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230102052113",
     "sourceWidth": 1170,
     "sourceHeight": 2178,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "e73920def14978a678ea781f3b6d6a5c4bd356e1ab1c913ebbfd08c2dad89acc",
+    "wikiFile": "Rob Lucci Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "bd7bd114901149120a5ad05de6e8a4b5949b1fee"
+    }
   },
   "luffy": {
     "kind": "fandom-pageimage",
@@ -693,15 +1420,28 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240306200817",
     "sourceWidth": 686,
     "sourceHeight": 1435,
-    "downloadedAt": "2026-05-04T10:42:24.367292+00:00"
+    "downloadedAt": "2026-05-04T10:42:24.367292+00:00",
+    "localSha256": "787188295663462147a67d7850afe137e25f99e185103c3ed1a61938fab2347b",
+    "wikiFile": "Monkey D. Luffy Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "3ab31a59d2942d23487ff2a332af7b29493076ae"
+    }
   },
   "marco": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Marco",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2c/Marco_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221010015200",
-    "sourceWidth": 1141,
-    "sourceHeight": 3186,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "canonicalTitle": "Polo Marco",
+    "wikiFile": "Polo Marco Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1c/Polo_Marco_Portrait.png/revision/latest?cb=20251207162608",
+    "sourceWidth": 942,
+    "sourceHeight": 942,
+    "downloadedAt": "2026-11-28T17:05:08.150464+00:00",
+    "localSha256": "e08554c127ca20e5c8702fdb91c5b66f4806275bf88bb30ea8e4e6c43bd32fba",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8a3489c2503c908d924da29409405cb86858e46e"
+    }
   },
   "mars": {
     "kind": "fandom-pageimage",
@@ -709,7 +1449,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ea/Marcus_Mars_Anime_Infobox.png/revision/latest?cb=20230617153420",
     "sourceWidth": 569,
     "sourceHeight": 1031,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "7a25b49bf5834cac20f0b6b92b1bd73bb3284d84cd306918cade526ab9ccb7d1",
+    "wikiFile": "Marcus Mars Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8d9168f7a2c77e9ba94e25e9e6b7f6a97c4a0696"
+    }
   },
   "mihawk": {
     "kind": "fandom-pageimage",
@@ -717,7 +1463,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bf/Dracule_Mihawk_Anime_Infobox.png/revision/latest?cb=20151222105910",
     "sourceWidth": 1328,
     "sourceHeight": 2064,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "022209cc8f014fe8139676da2c82c15e784c601dff26fcbbbccd96f187fcb97e",
+    "wikiFile": "Dracule Mihawk Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "933bcfde48c1edf55cf346ce22a8affe43adbc2e"
+    }
   },
   "momonosuke": {
     "kind": "fandom-pageimage",
@@ -725,7 +1477,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Kouzuki_Momonosuke_Anime_Infobox.png/revision/latest?cb=20240904123638",
     "sourceWidth": 828,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "b6070faaf079e0afe031fdcbf04c4834fa40c6bae4d5ebb5e0103956952d152a",
+    "wikiFile": "Kouzuki Momonosuke Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "507987d39598e0385712222adb3c0812f47388ab"
+    }
   },
   "monet": {
     "kind": "fandom-pageimage",
@@ -733,7 +1491,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/98/Monet_Anime_Infobox.png/revision/latest?cb=20140616000310",
     "sourceWidth": 1280,
     "sourceHeight": 1993,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "92da32de2e4da3b9ca68d0e6da5c2f3954fe3b204caab8f8991024bbec0b5e10",
+    "wikiFile": "Monet Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "2d5dafcbe6380c383f15911b32a990cadce310ef"
+    }
   },
   "moria": {
     "kind": "fandom-pageimage",
@@ -741,7 +1505,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Gecko_Moria_Anime_Infobox.png/revision/latest?cb=20181127062446",
     "sourceWidth": 1359,
     "sourceHeight": 1304,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "ee51e1a4e67d81bc2d40df4ded58ba359c3882f6913b9a6e502bdf96e313c7d7",
+    "wikiFile": "Gecko Moria Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9d581cf579e5aaa1d217535bf2b3b32c90fe8828"
+    }
   },
   "mr-1-daz-bones": {
     "kind": "fandom-pageimage",
@@ -749,7 +1519,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e9/Daz_Bonez_Anime_Infobox.png/revision/latest?cb=20221102004113",
     "sourceWidth": 684,
     "sourceHeight": 1467,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "16551bb14da3944d98c682087ca5e8a03e7e14c80e8ccec476a7e1f05f5e1e4e",
+    "wikiFile": "Daz Bonez Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4ebf47acafe9b48a5dcd890fa08a03b8d5a01331"
+    }
   },
   "mr-2-bon-clay": {
     "kind": "fandom-pageimage",
@@ -757,7 +1533,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Bentham_Anime_Infobox.png/revision/latest?cb=20160929070742",
     "sourceWidth": 1640,
     "sourceHeight": 2920,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "1f21f81424538cd86f2b68f97d4a747f016ecc084ba26553d6ac8315e07586a9",
+    "wikiFile": "Bentham Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4ff440d302bb8fbee9058ac81cfedd008f538a4e"
+    }
   },
   "mr-3-galdino": {
     "kind": "fandom-pageimage",
@@ -765,7 +1547,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/13/Galdino_Anime_Infobox.png/revision/latest?cb=20221003165116",
     "sourceWidth": 370,
     "sourceHeight": 478,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "5eda7dd7d92f89acfd7a242e17ac2702b951ad144d6bfddf65459f72dc5b5139",
+    "wikiFile": "Galdino Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "6e98f5283000b7d3247e438e247d7ddb3ffdbc90"
+    }
   },
   "nami": {
     "kind": "fandom-pageimage",
@@ -773,7 +1561,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/68/Nami_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20260315214841",
     "sourceWidth": 1146,
     "sourceHeight": 1920,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "6dda62763a6c2515c3a9afea54a9abebff3e92879e6ff5c48048711059114384",
+    "wikiFile": "Nami Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "293a998889c9da418062aceeced81e1ca1a49a8a"
+    }
   },
   "nekomamushi": {
     "kind": "fandom-pageimage",
@@ -781,7 +1575,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Nekomamushi_Anime_Infobox.png/revision/latest?cb=20220419121421",
     "sourceWidth": 786,
     "sourceHeight": 726,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "061ddfba67b5e6584aa0bfa5cf141bf00933c01231f9be19a2f6770775b7bbf6",
+    "wikiFile": "Nekomamushi Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "f4ac0483d5b906588715ec7b66f61d786d0a28ef"
+    }
   },
   "neptune": {
     "kind": "fandom-pageimage",
@@ -789,7 +1589,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/40/Neptune_Anime_Infobox.png/revision/latest?cb=20131206042454",
     "sourceWidth": 1182,
     "sourceHeight": 1420,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4d9142de64de4e40a1e64181806345b48bd499993efefc7f906a61ed1d179d51",
+    "wikiFile": "Neptune Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "b2a90c96b2cb77510bc7f061b113af7ec0fb9003"
+    }
   },
   "noland": {
     "kind": "fandom-pageimage",
@@ -797,7 +1603,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/27/Mont_Blanc_Noland_Anime_Infobox.png/revision/latest?cb=20230806162218",
     "sourceWidth": 622,
     "sourceHeight": 514,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "be410de3061170c084c25dfac061af83ddfcd6f1382b775855880f78771e4fcc",
+    "wikiFile": "Mont Blanc Noland Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "667eadd637adab55cf322739dff6871973f9a093"
+    }
   },
   "nusjuro": {
     "kind": "fandom-pageimage",
@@ -805,7 +1617,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e0/Ethanbaron_V._Nusjuro_Anime_Infobox.png/revision/latest?cb=20230308192359",
     "sourceWidth": 750,
     "sourceHeight": 1067,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "1bd69b808a371adc87419e541ea559170cd93618150cd40e4a416ef4461f0f9c",
+    "wikiFile": "Ethanbaron V. Nusjuro Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "6b76e8153381b42f3f3c03f2d14bb732437c06b1"
+    }
   },
   "oden": {
     "kind": "fandom-pageimage",
@@ -813,7 +1631,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7a/Kouzuki_Oden_Anime_Infobox.png/revision/latest?cb=20210425071747",
     "sourceWidth": 1060,
     "sourceHeight": 1044,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4952c233336f277f4ef3f0ef964b5b9323f7cea3fc01bd986c695e96a7536a45",
+    "wikiFile": "Kouzuki Oden Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "edd9f8c78deab014b20be9fc5989afb4d6cf4cb0"
+    }
   },
   "orochi": {
     "kind": "fandom-pageimage",
@@ -821,7 +1645,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Kurozumi_Orochi_Anime_Infobox.png/revision/latest?cb=20230911061118",
     "sourceWidth": 1785,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "29b0b51e2a570688f81364f28bea517b75887aff98c16d6093693de89131ea42",
+    "wikiFile": "Kurozumi Orochi Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0eb3b804b8e5de36fcf0210bb71bc64e28baee97"
+    }
   },
   "oven": {
     "kind": "fandom-pageimage",
@@ -829,7 +1659,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f0/Charlotte_Oven_Anime_Infobox.png/revision/latest?cb=20181028111159",
     "sourceWidth": 402,
     "sourceHeight": 769,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "cbd151f5a928bf23ed103f6834fe2775c13d4bf73b06d6f36ee57bf28031e1de",
+    "wikiFile": "Charlotte Oven Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "691fc121ab9a3caa96ca2fd36c4b74c158cab32d"
+    }
   },
   "paulie": {
     "kind": "fandom-pageimage",
@@ -837,7 +1673,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Paulie_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20251102160614",
     "sourceWidth": 1304,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "c7e61ae79ef40a436990c15defbaf96c814e62644a6675ced5f1831b439eb8e2",
+    "wikiFile": "Paulie Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ae2df4b32015cd86aeee7a1906bc20826cbfebf8"
+    }
   },
   "pedro": {
     "kind": "fandom-pageimage",
@@ -845,7 +1687,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Pedro_Anime_Infobox.png/revision/latest?cb=20170423080015",
     "sourceWidth": 580,
     "sourceHeight": 720,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "954ae79cef429d7f2976786564b72e9c3324fb5ea849f4a8d527783ba8840805",
+    "wikiFile": "Pedro Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "cda5bc2bc4034e59e7ac5bd0096ab3e0a4b75aa9"
+    }
   },
   "pell": {
     "kind": "fandom-pageimage",
@@ -853,7 +1701,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Pell_Anime_Infobox.png/revision/latest?cb=20240903112506",
     "sourceWidth": 836,
     "sourceHeight": 998,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "c6ba3ec5f39bec99880cb7de46a94556b82a21a40fe6ea4dd028578a6e08e6c7",
+    "wikiFile": "Pell Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "280f009aeda82ffcb23b9309095904cadc632157"
+    }
   },
   "perona": {
     "kind": "fandom-pageimage",
@@ -861,7 +1715,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Perona_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221124200121",
     "sourceWidth": 1408,
     "sourceHeight": 2416,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "afb89a049dc7b183178a132d7c8ad1963db76344045a954dacccc4128a198c7d",
+    "wikiFile": "Perona Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "06b22d08d3558fc9646d52623404bf674faa6708"
+    }
   },
   "perospero": {
     "kind": "fandom-pageimage",
@@ -869,7 +1729,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Charlotte_Perospero_Anime_Infobox.png/revision/latest?cb=20211101122146",
     "sourceWidth": 832,
     "sourceHeight": 1078,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "444485861ce2471bc72ff0230c9edbc4b663ea5f3cd53c0e652384ca888564d0",
+    "wikiFile": "Charlotte Perospero Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8fddafe23c7d2b2c4ca6b060d3f36e0c1c29c252"
+    }
   },
   "pica": {
     "kind": "fandom-pageimage",
@@ -877,7 +1743,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Pica_Anime_Infobox.png/revision/latest?cb=20221117040111",
     "sourceWidth": 1920,
     "sourceHeight": 2067,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "0b890fa7523929b76431a533ef2c61b2871f1083b656e0dae8e697fd937309ae",
+    "wikiFile": "Pica Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "62d3111112d4de604caaab8f66ad1c031c1a299d"
+    }
   },
   "pudding": {
     "kind": "fandom-pageimage",
@@ -885,7 +1757,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/60/Charlotte_Pudding_Anime_Infobox.png/revision/latest?cb=20250106015531",
     "sourceWidth": 522,
     "sourceHeight": 1001,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "77ab2fae683204285c3b5a61249a475bf07dd79e42da0bcb56863033d9b4ebe1",
+    "wikiFile": "Charlotte Pudding Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "81dc70069d32c295b26a06f5c74c53e95d9ab140"
+    }
   },
   "queen": {
     "kind": "fandom-pageimage",
@@ -893,7 +1771,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/52/Queen_Anime_Infobox.png/revision/latest?cb=20200920174728",
     "sourceWidth": 826,
     "sourceHeight": 754,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "13b61a9b241fa931bb60d7d5790e0d5ab82cb3fa157498b58c35a700686e2403",
+    "wikiFile": "Queen Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "e94b9bd253203f3b877d3be7a9d960f1d5d09b2d"
+    }
   },
   "raizo": {
     "kind": "fandom-pageimage",
@@ -901,7 +1785,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/23/Raizo_Anime_Infobox.png/revision/latest?cb=20161218152812",
     "sourceWidth": 1920,
     "sourceHeight": 2339,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "ec80e9093ef9f25aa1e35513dfc8ee87b11566be768ca7337d8461d0a7f6ede5",
+    "wikiFile": "Raizo Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9711a4dc3cabc423a0016c6d22cdd691400d1d84"
+    }
   },
   "rayleigh": {
     "kind": "fandom-pageimage",
@@ -909,7 +1799,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b1/Silvers_Rayleigh_Anime_Infobox.png/revision/latest?cb=20230601221758",
     "sourceWidth": 824,
     "sourceHeight": 1573,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "3c29b771d2d902fd53447a9c92666e6d1b69f3ed6568799fa76637e400fef37c",
+    "wikiFile": "Silvers Rayleigh Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "bb29fd8faaa5cd9d0d7de8b2591da6c885321c47"
+    }
   },
   "rebecca": {
     "kind": "fandom-pageimage",
@@ -917,7 +1813,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f6/Rebecca_Anime_Infobox.png/revision/latest?cb=20190519094508",
     "sourceWidth": 1543,
     "sourceHeight": 3211,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "37d172b9fa393ddea7095cfccae88736f4b4ca61e77ee3ef37ac83453b2812ed",
+    "wikiFile": "Rebecca Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "1472af66cefeebf37592417e9b137b702870288c"
+    }
   },
   "riku": {
     "kind": "fandom-pageimage",
@@ -925,7 +1827,51 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/48/Riku_Doldo_III_Anime_Infobox.png/revision/latest?cb=20230114034249",
     "sourceWidth": 927,
     "sourceHeight": 1765,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "cde8648bd4d6ee3952cf94a22732b450dfd3321f3af19a03ca92c99f070c77c9",
+    "wikiFile": "Riku Doldo III Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "f926776d81860a77d20875e1ca672e7576eeb474"
+    }
+  },
+  "ripley": {
+    "kind": "fandom-pageimage",
+    "title": "Ripley",
+    "wikiFile": "Ripley Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ef/Ripley_Anime_Infobox.png/revision/latest?cb=20260607203926",
+    "sourceWidth": 852,
+    "sourceHeight": 1861,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "crop": [
+      0.25,
+      0.015,
+      0.62
+    ],
+    "localSha256": "c25ebab743962769b9643195cb5f108baea745889d1dd95be1bece14cb0c183f",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "05fd9ad3811938f7233e72d4e3650ef093c2f33e"
+    }
+  },
+  "road": {
+    "kind": "fandom-pageimage",
+    "title": "Road",
+    "wikiFile": "Road Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Road_Anime_Infobox.png/revision/latest?cb=20260621160746",
+    "sourceWidth": 759,
+    "sourceHeight": 1067,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "crop": [
+      0.21,
+      0.025,
+      0.55
+    ],
+    "localSha256": "1590329c07d9426668de76eadb9751ea0bd83bd6092b0054701b20de315ca468",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "bcc6ff3453c484fc5c800789f15d3edac9e5bdb1"
+    }
   },
   "robin": {
     "kind": "fandom-pageimage",
@@ -933,7 +1879,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bc/Nico_Robin_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190202051257",
     "sourceWidth": 700,
     "sourceHeight": 1360,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "6b25cef192f905d934bc4c2a5fc4e58c20e21070516e9f9a1e1cdec362df7b6d",
+    "wikiFile": "Nico Robin Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4aa704487db1de81c0a2fd7e6128ec7a9d0a4444"
+    }
+  },
+  "rocks": {
+    "kind": "fandom-file",
+    "title": "Rocks D. Xebec",
+    "wikiFile": "Rocks D. Xebec Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/65/Rocks_D._Xebec_Portrait.png/revision/latest?cb=20251123151751",
+    "sourceWidth": 222,
+    "sourceHeight": 222,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "400e4f0508453a543d7f84d6bbf41f197f2f1defa06cbbb2b8b149ff3c06a08d",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "16de8d327881f0c7dfae8668ab9185958e04e550"
+    }
   },
   "roger": {
     "kind": "fandom-pageimage",
@@ -941,7 +1907,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/24/Gol_D._Roger_Anime_Infobox.png/revision/latest?cb=20230612100153",
     "sourceWidth": 1188,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "8d1d45451e51829dffe06fde1ec918fc4a1ddea4f897fb77ed3ea4b72a0a21c6",
+    "wikiFile": "Gol D. Roger Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "95d541a349d1e0e2364eeaec6c30879f895220fe"
+    }
   },
   "ryuma": {
     "kind": "fandom-pageimage",
@@ -949,7 +1921,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cf/Ryuma_%28Zombie%29_Anime_Infobox.png/revision/latest?cb=20221128045101",
     "sourceWidth": 1901,
     "sourceHeight": 2058,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "4d28aed3d9565973fff70bc9304cb36d6894dcfcb3699ffa27ce2d2b25fb431d",
+    "wikiFile": "Ryuma (Zombie) Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d66d02d553ee8a871bc2609190cbb4eb1c1570c0"
+    }
   },
   "sabo": {
     "kind": "fandom-pageimage",
@@ -957,7 +1935,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c2/Sabo_Anime_Infobox.png/revision/latest?cb=20230804035141",
     "sourceWidth": 1390,
     "sourceHeight": 2102,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "671c661d34d40ec60017c715db8e17c262f586276cdf5b72f8d92a9536281a47",
+    "wikiFile": "Sabo Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0d0eb63ed1736b9b5954cf0b41a5359c6297701d"
+    }
   },
   "sai": {
     "kind": "fandom-pageimage",
@@ -965,7 +1949,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/db/Sai_Anime_Infobox.png/revision/latest?cb=20230301234122",
     "sourceWidth": 1747,
     "sourceHeight": 1053,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "1b3ea1960797dd2b7b1aca44b476c502a829e0035d739612a1254a211234b3b3",
+    "wikiFile": "Sai Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7c5dc927f7e8974d8162917658925c3f78ab2be0"
+    }
   },
   "sanji": {
     "kind": "fandom-pageimage",
@@ -973,7 +1963,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b6/Sanji_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240122012744",
     "sourceWidth": 968,
     "sourceHeight": 2898,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "703268f145334c0efaa246077488fcfe531cbc16ebc1aceabf346df3ddfd3b06",
+    "wikiFile": "Sanji Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9751e86d04063d862c86650be25c2f14e534d5c5"
+    }
   },
   "saturn": {
     "kind": "fandom-pageimage",
@@ -981,7 +1977,32 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ae/Jaygarcia_Saturn_Anime_Infobox.png/revision/latest?cb=20250409120617",
     "sourceWidth": 832,
     "sourceHeight": 1013,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "01b68f7b095248caf25fe05af13115db66b4f77a3ea08ca2fb70f322fec471e5",
+    "wikiFile": "Jaygarcia Saturn Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "81781e563752f0109c631d6c9f55d7fe88d628a2"
+    }
+  },
+  "saul": {
+    "kind": "fandom-pageimage",
+    "title": "Jaguar D. Saul",
+    "wikiFile": "Jaguar D. Saul Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cc/Jaguar_D._Saul_Anime_Infobox.png/revision/latest?cb=20260802161348",
+    "sourceWidth": 768,
+    "sourceHeight": 1156,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "crop": [
+      0.27,
+      0,
+      0.59
+    ],
+    "localSha256": "c1fc1398d36794f625f7937bd5a4add3ce0e34862f892a6904897eb19223163a",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "3ee6d1ff592ca2a9dfaa8d3201c973a9c4b6182e"
+    }
   },
   "sengoku": {
     "kind": "fandom-pageimage",
@@ -989,7 +2010,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/2/24/Sengoku_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20210208064630",
     "sourceWidth": 770,
     "sourceHeight": 1063,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "431fb2081575324c237ea042dbc47a1d8581227b13f25ed8dbe5d5afd4939810",
+    "wikiFile": "Sengoku Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "850bb6c2857df014e0f79beb859300bdce90686e"
+    }
   },
   "senor-pink": {
     "kind": "fandom-pageimage",
@@ -997,15 +2024,41 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/48/Senor_Pink_Anime_Infobox.png/revision/latest?cb=20241014120619",
     "sourceWidth": 916,
     "sourceHeight": 1066,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "ee1f895b911cd043b35e573251e0d760d57454157ed641847f3770676d6246c4",
+    "wikiFile": "Senor Pink Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8bbb3a9899440998e0bb233002a1b634b3f27e4a"
+    }
+  },
+  "shamrock": {
+    "kind": "fandom-file",
+    "title": "Figarland Shamrock",
+    "wikiFile": "Figarland Shamrock Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/7/76/Figarland_Shamrock_Portrait.png/revision/latest?cb=20260719161604",
+    "sourceWidth": 394,
+    "sourceHeight": 394,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "295f22f83cac7384b07a01179a6fcf31011a34c11c0c513cbddd2ca6f334562b",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "6a1f6d0f85cbeb9111c991e6d039ddd74570de8e"
+    }
   },
   "shanks": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Shanks",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/66/Shanks_Anime_Infobox.png/revision/latest?cb=20240829145447",
-    "sourceWidth": 586,
-    "sourceHeight": 841,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Shanks Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/db/Shanks_Portrait.png/revision/latest?cb=20240716034053",
+    "sourceWidth": 520,
+    "sourceHeight": 520,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "8fe5cfbedb3751222293e7bdeb2bd85328a67f1d724e2a93c4f29f6c8df5f223",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "229647c6b93822b6dbe11f6aa7fd61d3a414e59b"
+    }
   },
   "shirahoshi": {
     "kind": "fandom-pageimage",
@@ -1013,7 +2066,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Shirahoshi_Anime_Infobox.png/revision/latest?cb=20240814220909",
     "sourceWidth": 1879,
     "sourceHeight": 1756,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "3f74251b3607c2e1affc84271e8342a92c1cb644342f0925a81d096da92ff4b7",
+    "wikiFile": "Shirahoshi Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ee5a79ce7e28ecef72c9a4c7baa0eee909af72b3"
+    }
   },
   "shiryu": {
     "kind": "fandom-pageimage",
@@ -1021,7 +2080,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Shiryu_Anime_Infobox.png/revision/latest?cb=20240728020909",
     "sourceWidth": 974,
     "sourceHeight": 1041,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "e255545c7be1fe74230e455921a83f2bd67f3cfed446087ca92c6b6d84b745f0",
+    "wikiFile": "Shiryu Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "5451d6aa3038755ff85a48b4bd92dc595d36d189"
+    }
   },
   "smoker": {
     "kind": "fandom-pageimage",
@@ -1029,7 +2094,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Smoker_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221101011905",
     "sourceWidth": 1650,
     "sourceHeight": 2158,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "0ab394f3fa4388a3c3bd811293000ae85439080512c53b73ae58925589ff8ac5",
+    "wikiFile": "Smoker Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d5bdcb253622dab2d2a32d29a036f7fcb8a925d2"
+    }
   },
   "smoothie": {
     "kind": "fandom-pageimage",
@@ -1037,7 +2108,27 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c5/Charlotte_Smoothie_Anime_Infobox.png/revision/latest?cb=20180423150946",
     "sourceWidth": 798,
     "sourceHeight": 1866,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "80d079b3bc7dd8f55f1f77696345c0ae64e042aace09e660807cc03912b0573c",
+    "wikiFile": "Charlotte Smoothie Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4163ae3e7272e3a2f486784b872d2323c6605bef"
+    }
+  },
+  "sommers": {
+    "kind": "fandom-pageimage",
+    "title": "Shepherd Sommers",
+    "wikiFile": "Shepherd Sommers Anime Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Shepherd_Sommers_Anime_Infobox.png/revision/latest?cb=20260906182716",
+    "sourceWidth": 613,
+    "sourceHeight": 1073,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "e153e187a32096dd808933e39f96517afd6b188f619750f2c4d7adbb72910149",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "1cc8c88b7d54c690c89116e94d1aacc756207ae8"
+    }
   },
   "spandam": {
     "kind": "fandom-pageimage",
@@ -1045,7 +2136,32 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Spandam_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20230913231907",
     "sourceWidth": 682,
     "sourceHeight": 845,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "9bdcb8ea2adee88274fbcc9f3776a215f87c3ec30a64a53511d803c973dbc8af",
+    "wikiFile": "Spandam Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ad22e62af2fb4394b4b1ba2df6183ae084d8d8a8"
+    }
+  },
+  "stansen": {
+    "kind": "fandom-pageimage",
+    "title": "Stansen",
+    "wikiFile": "Stansen Anime Post Timeskip Infobox.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Stansen_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20260823173332",
+    "sourceWidth": 667,
+    "sourceHeight": 751,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "crop": [
+      0.24,
+      0,
+      0.54
+    ],
+    "localSha256": "887d88b5e1f5de9aefd349fba2448cb55a68691054089e682dec3a758b282133",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9bb65f567e1591bebd427972615f005de7956ae7"
+    }
   },
   "sugar": {
     "kind": "fandom-pageimage",
@@ -1053,7 +2169,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e9/Sugar_Anime_Infobox.png/revision/latest?cb=20141005232110",
     "sourceWidth": 404,
     "sourceHeight": 674,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "f266708a95672aa72935cb6a04bd72d3c352d0ab7b308152f38dc1df8ff3c35c",
+    "wikiFile": "Sugar Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8b67c515897470f3c6319d47a01f9e7a9a962cd3"
+    }
   },
   "tama": {
     "kind": "fandom-pageimage",
@@ -1061,7 +2183,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Kurozumi_Tama_Anime_Infobox.png/revision/latest?cb=20210210051806",
     "sourceWidth": 554,
     "sourceHeight": 1078,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "b2686c145d62c3532a268d46cfa0021ee2ea0300781165a59f4372243605ca93",
+    "wikiFile": "Kurozumi Tama Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "c5d8eec932cd657d04d8085ba5b2ed959965389c"
+    }
   },
   "tashigi": {
     "kind": "fandom-pageimage",
@@ -1069,7 +2197,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1e/Tashigi_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20251127120726",
     "sourceWidth": 1210,
     "sourceHeight": 1851,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "5c601297f95ae43ba5ad5dffa7d40c86f4027ccf1ebb6d741fd119d01b10dc47",
+    "wikiFile": "Tashigi Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0c43163c270f258d4f2741f325f64f06f39895ad"
+    }
   },
   "toki": {
     "kind": "fandom-pageimage",
@@ -1077,7 +2211,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Kouzuki_Toki_Anime_Infobox.png/revision/latest?cb=20240923154828",
     "sourceWidth": 745,
     "sourceHeight": 1912,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "ca7ae2417baf06f12d92efa6cc3350ab68abd45995e0bdbab18750451b7dad69",
+    "wikiFile": "Kouzuki Toki Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "9ad4a41ea99e41fc136b90f08fd5feea4f7045e7"
+    }
   },
   "tom": {
     "kind": "fandom-pageimage",
@@ -1085,7 +2225,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Tom_Anime_Infobox.png/revision/latest?cb=20210404151116",
     "sourceWidth": 515,
     "sourceHeight": 480,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "7800b92cd31c0fc96ebbd6a24f869cf55b9defa8f726efc0e17b62cc82a902c0",
+    "wikiFile": "Tom Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "d218ee87722004e13db9bc248303d1ae78badff6"
+    }
   },
   "trebol": {
     "kind": "fandom-pageimage",
@@ -1093,23 +2239,55 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Trebol_Anime_Infobox.png/revision/latest?cb=20221117040446",
     "sourceWidth": 1566,
     "sourceHeight": 1061,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "0681e0d9abbc47e4853687d07f7c264b997e5f93ba236b07c8d85eee03de8e6d",
+    "wikiFile": "Trebol Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "7ef350b427d6849bc06553e7a20c97750729fa1d"
+    }
   },
   "usopp": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Usopp",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/35/Usopp_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20221127233827",
-    "sourceWidth": 1704,
-    "sourceHeight": 3168,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "wikiFile": "Usopp Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/9/97/Usopp_Portrait.png/revision/latest?cb=20251106004211",
+    "sourceWidth": 862,
+    "sourceHeight": 862,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "a41031078e9bdc4d11013b6b8e1b4fa9a77c4f54031767b086cfd7d421f05a10",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "69d99a4cf344a43290da53163316b0957d91384f"
+    }
+  },
+  "vegapunk": {
+    "kind": "fandom-file",
+    "title": "Vegapunk",
+    "wikiFile": "Vegapunk Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Vegapunk_Portrait.png/revision/latest?cb=20251110022407",
+    "sourceWidth": 780,
+    "sourceHeight": 780,
+    "downloadedAt": "2026-11-28T17:18:32.543651+00:00",
+    "localSha256": "d7df6b6abe93a38bc708707ecc14e09bb754667900afca4728e101f5efd4c4a3",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ccbbc92370660c108143a7f41c5cd1c943de84d7"
+    }
   },
   "vergo": {
-    "kind": "fandom-pageimage",
+    "kind": "fandom-file",
     "title": "Vergo",
-    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cf/Vergo_Anime_Infobox.png/revision/latest?cb=20230101232239",
-    "sourceWidth": 1185,
-    "sourceHeight": 2695,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "wikiFile": "Vergo Portrait.png",
+    "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Vergo_Portrait.png/revision/latest?cb=20190723190511",
+    "sourceWidth": 595,
+    "sourceHeight": 595,
+    "downloadedAt": "2026-11-28T16:46:41.260913+00:00",
+    "localSha256": "da8fca452a09f30e3ffe547b63465ddc48fa2b6f9e9cc28673b8dae51d181588",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "774fe33b85017100ee1a4d1b2a155791bcc43bb0"
+    }
   },
   "viola": {
     "kind": "fandom-pageimage",
@@ -1117,7 +2295,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Viola_Anime_Infobox.png/revision/latest?cb=20221027021751",
     "sourceWidth": 1914,
     "sourceHeight": 3059,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "62d1e47bc69a155c64a1f2342ce3add1eb56da30ea0214d665ac2be7f3244145",
+    "wikiFile": "Viola Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "0c1d1d16b1bfe925097cb9b865dc1f0c03f7ff3d"
+    }
   },
   "vivi": {
     "kind": "fandom-pageimage",
@@ -1125,7 +2309,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Nefertari_Vivi_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190505023647",
     "sourceWidth": 736,
     "sourceHeight": 2016,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "03efeb439ca5aa4415bfe916c657d243f09c611ed0a7ce66e5cc7fcf0b804fe0",
+    "wikiFile": "Nefertari Vivi Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "e214d86eadc74ee79e0c9905026b9f4cc2eed1e0"
+    }
   },
   "wapol": {
     "kind": "fandom-pageimage",
@@ -1133,7 +2323,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/3/33/Wapol_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20190519090502",
     "sourceWidth": 1920,
     "sourceHeight": 2143,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "5a9b9aec1e66ca43152fb80881d8e83b6110127d9d90381a8af23aae0113d812",
+    "wikiFile": "Wapol Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "8002fc20b6caa7d6279d5a0868bb14774f378d53"
+    }
   },
   "warcury": {
     "kind": "fandom-pageimage",
@@ -1141,7 +2337,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Topman_Warcury_Anime_Infobox.png/revision/latest?cb=20250914161645",
     "sourceWidth": 1029,
     "sourceHeight": 806,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "69d6b2e3326e197f31d27594942ab08e62eeb2978736b818af91e17febf714dc",
+    "wikiFile": "Topman Warcury Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "616630eb93e447e358730ae62c5e6921bb4adaca"
+    }
   },
   "whitebeard": {
     "kind": "fandom-pageimage",
@@ -1149,7 +2351,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b7/Edward_Newgate_Anime_Infobox.png/revision/latest?cb=20220926165737",
     "sourceWidth": 1920,
     "sourceHeight": 1900,
-    "downloadedAt": "2026-05-04T10:02:59.616159+00:00"
+    "downloadedAt": "2026-05-04T10:02:59.616159+00:00",
+    "localSha256": "a1bed9e8db028e53199cdd8c71117a1b6c09a68db4f8f76a925e843ad7970d03",
+    "wikiFile": "Edward Newgate Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "759adc881a2b2c65170b8dfacb16b00e6f4a1ba4"
+    }
   },
   "wyper": {
     "kind": "fandom-pageimage",
@@ -1157,7 +2365,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a6/Wyper_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20221123062252",
     "sourceWidth": 1175,
     "sourceHeight": 2001,
-    "downloadedAt": "2026-05-04T15:20:33.429923+00:00"
+    "downloadedAt": "2026-05-04T15:20:33.429923+00:00",
+    "localSha256": "57ff7f6a975d4fc569ca3af3cc85edd9b994d1cd818fc3d03ec5ed8ba686976a",
+    "wikiFile": "Wyper Anime Pre Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "4438581f752674754717b81ff6388decbe033a80"
+    }
   },
   "x-drake": {
     "kind": "fandom-pageimage",
@@ -1165,7 +2379,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/0/04/X_Drake_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20200209080003",
     "sourceWidth": 640,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00",
+    "localSha256": "d0559c8766916be486ed37a8ec2c1790faa45d35eeae7677afa7a6b3fde929f3",
+    "wikiFile": "X Drake Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "62efe01b7bff137ef760d01f7420d598f1838bd1"
+    }
   },
   "yamato": {
     "kind": "fandom-pageimage",
@@ -1173,7 +2393,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bd/Yamato_Anime_Infobox.png/revision/latest?cb=20260126165014",
     "sourceWidth": 1059,
     "sourceHeight": 1575,
-    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00",
+    "localSha256": "07bf5f0e4de1e58ff84f5e35b00240a2cd9a077db592bdec7578c7435af5ec87",
+    "wikiFile": "Yamato Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "e0b6cd966b9cfb2d4a18a7fcd9407d4321750262"
+    }
   },
   "yasopp": {
     "kind": "fandom-pageimage",
@@ -1181,7 +2407,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/1/15/Yasopp_Anime_Infobox.png/revision/latest?cb=20240623091749",
     "sourceWidth": 775,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00",
+    "localSha256": "6b4931dcb4f33c97e85977814ce207855b6d3fd0f80a147463f4477f492ebac3",
+    "wikiFile": "Yasopp Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "5ad20f9e70d9e08b7a123b5ee15f6d71ec304aee"
+    }
   },
   "zeff": {
     "kind": "fandom-pageimage",
@@ -1189,7 +2421,13 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d9/Zeff_Anime_Infobox.png/revision/latest?cb=20230617083525",
     "sourceWidth": 722,
     "sourceHeight": 1080,
-    "downloadedAt": "2026-05-04T10:19:51.833623+00:00"
+    "downloadedAt": "2026-05-04T10:19:51.833623+00:00",
+    "localSha256": "d82dbc804d5630e89543263aa3461ae9f2c21e71a2255ac20c99385417e421af",
+    "wikiFile": "Zeff Anime Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "f98db7e246130ac60e01b4c2bf8178503743732a"
+    }
   },
   "zoro": {
     "kind": "fandom-pageimage",
@@ -1197,6 +2435,12 @@
     "sourceUrl": "https://static.wikia.nocookie.net/onepiece/images/5/52/Roronoa_Zoro_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20241029161719",
     "sourceWidth": 901,
     "sourceHeight": 2397,
-    "downloadedAt": "2026-05-04T16:27:54.063670+00:00"
+    "downloadedAt": "2026-05-04T16:27:54.063670+00:00",
+    "localSha256": "a6c0543d3003f4fcd2936da3d6762e7b0dbca5a299d93c9d029b755c0bfedb7e",
+    "wikiFile": "Roronoa Zoro Anime Post Timeskip Infobox.png",
+    "wikiCheck": {
+      "date": "2026-11-29",
+      "sha1": "ff762e6af544a35eab976b082dac19d9cb22cdd0"
+    }
   }
 }

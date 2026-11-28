@@ -59,6 +59,7 @@
     "kind": "minimax",
     "model": "MiniMax-M3.1-Flash",
     "inputHash": "76a095d4a7ab92e6",
-    "requestHash": "df09b03928e524c0"
+    "requestHash": "df09b03928e524c0",
+    "reviewedInputHash": "97c8729d2bb93f23"
   }
 }

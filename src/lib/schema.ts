@@ -76,6 +76,7 @@ export interface Character {
     title: string;
     revision: number;
     boxRevision?: number;
+    language?: 'en' | 'zh';
     debut?: number;
   };
   bioCredit?: {
@@ -83,6 +84,7 @@ export interface Character {
     inputHash: string;
     model?: string;
     requestHash?: string;
+    reviewedInputHash?: string;
   };
   fruitState?: 'none' | 'undisclosed';
   bountyState?: 'undisclosed';
@@ -118,6 +120,7 @@ export interface Narrative {
   ids: string[];
   model: string;
   inputHash: string;
+  reviewedInputHash?: string;
   text: string;
 }
 

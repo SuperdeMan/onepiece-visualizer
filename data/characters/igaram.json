@@ -29,12 +29,25 @@
   "history": [
     {
       "chapter": 106,
-      "name": "伊卡莱姆（Mr.8）",
-      "description": "在漫画第 106 话登场。"
+      "name": "Mr.8",
+      "description": "在漫画第 106 话登场。",
+      "aliases": [
+        "Mr.8"
+      ]
+    },
+    {
+      "chapter": 110,
+      "name": "伊卡莱姆",
+      "aliases": [
+        "伊卡莱姆",
+        "Igaram",
+        "伊卡莱姆（Mr.8）"
+      ],
+      "description": "代号 Mr.8 的伊卡莱姆是与薇薇一起调查巴洛克工作社的王国护卫。"
     }
   ],
   "bioCredit": {
     "kind": "editorial",
-    "inputHash": "d07ab98c8b1e9d78"
+    "inputHash": "45447fc5898d9c76"
   }
 }

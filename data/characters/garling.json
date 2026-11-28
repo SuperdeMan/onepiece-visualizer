@@ -1,0 +1,62 @@
+{
+  "id": "garling",
+  "name": "费加兰德·格林古",
+  "nameEn": "Figarland Garling",
+  "aliases": [
+    "费加兰德·格林古",
+    "格林古圣",
+    "费加兰德·加林格",
+    "加林格",
+    "贾林各圣",
+    "費加蘭德·賈林各",
+    "Figarland Garling",
+    "garling"
+  ],
+  "factions": [
+    "gods-knights",
+    "faction-16"
+  ],
+  "bounty": null,
+  "fruit": null,
+  "haki": [],
+  "origin": null,
+  "firstArc": "egghead",
+  "lastArc": null,
+  "status": "alive",
+  "importance": 8,
+  "description": "原神之骑士团最高司令官，后来接替萨坦成为五老星成员。",
+  "bio": "格林古在玛丽乔亚主持对天龙人的裁决，蛋头岛事件后进入五老星。他的儿子夏姆洛克以骑士团团长身份踏上艾尔巴夫，王国的往事又牵出了格林古在神之谷的行动。",
+  "avatar": "/avatars/garling.webp",
+  "reference": {
+    "title": "Figarland Garling",
+    "revision": 2128201,
+    "debut": 1086,
+    "language": "en"
+  },
+  "history": [
+    {
+      "chapter": 1086,
+      "name": "格林古圣",
+      "description": "在玛丽乔亚执行裁决的神之骑士团最高司令官。",
+      "factions": [
+        "gods-knights"
+      ],
+      "aliases": [
+        "格林古圣",
+        "费加兰德·格林古",
+        "Figarland Garling"
+      ]
+    },
+    {
+      "chapter": 1125,
+      "factions": [
+        "faction-16"
+      ],
+      "description": "接替萨坦成为五老星的科学防卫武神。"
+    }
+  ],
+  "bioCredit": {
+    "kind": "editorial",
+    "inputHash": "02524b0a7311933f"
+  }
+}

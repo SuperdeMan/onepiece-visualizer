@@ -1,8 +1,23 @@
 import { promises as fs } from 'node:fs';
+import { validateEdition } from './edition-quality';
+import { writeText } from './data-edit';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { FRUIT_TYPES, HAKI_TYPES, RELATION_TYPES, STATUS_TYPES, type Arc, type Character, type Edition, type Faction, type Narrative, type ProjectData, type Relation, type RelationType } from '../src/lib/schema';
+import {
+  FRUIT_TYPES,
+  HAKI_TYPES,
+  RELATION_TYPES,
+  STATUS_TYPES,
+  type Arc,
+  type Character,
+  type Edition,
+  type Faction,
+  type Narrative,
+  type ProjectData,
+  type Relation,
+  type RelationType,
+} from '../src/lib/schema';
 export * from '../src/lib/schema';
 
 export interface ValidationResult {
@@ -31,7 +46,9 @@ export async function loadProjectData(): Promise<ProjectData> {
     readJsonFile<Arc[]>(path.join(DATA_DIR, 'arcs.json')),
     readJsonFile<Relation[]>(path.join(DATA_DIR, 'relations.json')),
     readJsonFile<Edition>(path.join(DATA_DIR, 'edition.json')),
-    readJsonFile<Record<string, Narrative>>(path.join(DATA_DIR, 'narratives.json')),
+    readJsonFile<Record<string, Narrative>>(
+      path.join(DATA_DIR, 'narratives.json'),
+    ),
   ]);
 
   const characterFiles = (await fs.readdir(CHARACTERS_DIR))
@@ -39,7 +56,9 @@ export async function loadProjectData(): Promise<ProjectData> {
     .sort();
 
   const characters = await Promise.all(
-    characterFiles.map((file) => readJsonFile<Character>(path.join(CHARACTERS_DIR, file))),
+    characterFiles.map((file) =>
+      readJsonFile<Character>(path.join(CHARACTERS_DIR, file)),
+    ),
   );
 
   return {
@@ -61,15 +80,19 @@ export function validateProjectData(data: ProjectData): ValidationResult {
 
   for (const faction of data.factions) {
     validateId(faction.id, `faction ${faction.id}`, errors);
-    if (factionIds.has(faction.id)) errors.push(`Duplicate faction id: ${faction.id}`);
+    if (factionIds.has(faction.id))
+      errors.push(`Duplicate faction id: ${faction.id}`);
     factionIds.add(faction.id);
     if (!faction.name) errors.push(`Faction ${faction.id} is missing name`);
-    if (!HEX_COLOR_PATTERN.test(faction.color)) errors.push(`Faction ${faction.id} has invalid color`);
+    if (!HEX_COLOR_PATTERN.test(faction.color))
+      errors.push(`Faction ${faction.id} has invalid color`);
   }
 
   for (const faction of data.factions) {
     if (faction.parent && !factionIds.has(faction.parent)) {
-      errors.push(`Faction ${faction.id} references missing parent ${faction.parent}`);
+      errors.push(
+        `Faction ${faction.id} references missing parent ${faction.parent}`,
+      );
     }
   }
 
@@ -78,12 +101,20 @@ export function validateProjectData(data: ProjectData): ValidationResult {
     if (arcIds.has(arc.id)) errors.push(`Duplicate arc id: ${arc.id}`);
     arcIds.add(arc.id);
     if (!arc.name) errors.push(`Arc ${arc.id} is missing name`);
-    if (!Number.isInteger(arc.order)) errors.push(`Arc ${arc.id} order must be an integer`);
+    if (!Number.isInteger(arc.order))
+      errors.push(`Arc ${arc.id} order must be an integer`);
     if (!arc.chapters) errors.push(`Arc ${arc.id} is missing chapters`);
   }
 
   for (const character of data.characters) {
-    validateCharacter(character, characterIds, factionIds, arcIds, errors, warnings);
+    validateCharacter(
+      character,
+      characterIds,
+      factionIds,
+      arcIds,
+      errors,
+      warnings,
+    );
   }
 
   const relationKeys = new Set<string>();
@@ -91,6 +122,7 @@ export function validateProjectData(data: ProjectData): ValidationResult {
     validateRelation(relation, relationKeys, characterIds, arcIds, errors);
   }
 
+  errors.push(...validateEdition(data));
   return { errors, warnings };
 }
 
@@ -107,27 +139,40 @@ function validateCharacter(
   warnings: string[],
 ): void {
   validateId(character.id, `character ${character.id}`, errors);
-  if (characterIds.has(character.id)) errors.push(`Duplicate character id: ${character.id}`);
+  if (characterIds.has(character.id))
+    errors.push(`Duplicate character id: ${character.id}`);
   characterIds.add(character.id);
 
   if (!character.name) errors.push(`Character ${character.id} is missing name`);
-  if (!character.nameEn) warnings.push(`Character ${character.id} is missing English name`);
-  if (!Array.isArray(character.aliases)) errors.push(`Character ${character.id} aliases must be an array`);
+  if (!character.nameEn)
+    warnings.push(`Character ${character.id} is missing English name`);
+  if (!Array.isArray(character.aliases))
+    errors.push(`Character ${character.id} aliases must be an array`);
   if (!Array.isArray(character.factions) || character.factions.length === 0) {
     errors.push(`Character ${character.id} must have at least one faction`);
   } else {
     for (const faction of character.factions) {
-      if (!factionIds.has(faction)) errors.push(`Character ${character.id} references missing faction ${faction}`);
+      if (!factionIds.has(faction))
+        errors.push(
+          `Character ${character.id} references missing faction ${faction}`,
+        );
     }
   }
 
-  if (character.bounty !== null && (!Number.isInteger(character.bounty) || character.bounty < 0)) {
-    errors.push(`Character ${character.id} bounty must be a non-negative integer or null`);
+  if (
+    character.bounty !== null &&
+    (!Number.isInteger(character.bounty) || character.bounty < 0)
+  ) {
+    errors.push(
+      `Character ${character.id} bounty must be a non-negative integer or null`,
+    );
   }
 
   if (character.fruit !== null) {
-    if (!character.fruit.name) errors.push(`Character ${character.id} fruit is missing name`);
-    if (!FRUIT_TYPES.includes(character.fruit.type)) errors.push(`Character ${character.id} has invalid fruit type`);
+    if (!character.fruit.name)
+      errors.push(`Character ${character.id} fruit is missing name`);
+    if (!FRUIT_TYPES.includes(character.fruit.type))
+      errors.push(`Character ${character.id} has invalid fruit type`);
     if (typeof character.fruit.awakened !== 'boolean') {
       errors.push(`Character ${character.id} fruit.awakened must be boolean`);
     }
@@ -137,22 +182,37 @@ function validateCharacter(
     errors.push(`Character ${character.id} haki must be an array`);
   } else {
     for (const haki of character.haki) {
-      if (!HAKI_TYPES.includes(haki)) errors.push(`Character ${character.id} has invalid haki ${haki}`);
+      if (!HAKI_TYPES.includes(haki))
+        errors.push(`Character ${character.id} has invalid haki ${haki}`);
     }
   }
 
-  if (!arcIds.has(character.firstArc)) errors.push(`Character ${character.id} references missing firstArc ${character.firstArc}`);
+  if (!arcIds.has(character.firstArc))
+    errors.push(
+      `Character ${character.id} references missing firstArc ${character.firstArc}`,
+    );
   if (character.lastArc !== null && !arcIds.has(character.lastArc)) {
-    errors.push(`Character ${character.id} references missing lastArc ${character.lastArc}`);
+    errors.push(
+      `Character ${character.id} references missing lastArc ${character.lastArc}`,
+    );
   }
-  if (!STATUS_TYPES.includes(character.status)) errors.push(`Character ${character.id} has invalid status`);
-  if (!Number.isInteger(character.importance) || character.importance < 1 || character.importance > 10) {
+  if (!STATUS_TYPES.includes(character.status))
+    errors.push(`Character ${character.id} has invalid status`);
+  if (
+    !Number.isInteger(character.importance) ||
+    character.importance < 1 ||
+    character.importance > 10
+  ) {
     errors.push(`Character ${character.id} importance must be 1-10`);
   }
-  if (!character.description) errors.push(`Character ${character.id} is missing description`);
-  if (character.bio !== null && typeof character.bio !== 'string') errors.push(`Character ${character.id} bio must be string or null`);
+  if (!character.description)
+    errors.push(`Character ${character.id} is missing description`);
+  if (character.bio !== null && typeof character.bio !== 'string')
+    errors.push(`Character ${character.id} bio must be string or null`);
   if (character.avatar !== `/avatars/${character.id}.webp`) {
-    errors.push(`Character ${character.id} avatar must be /avatars/${character.id}.webp`);
+    errors.push(
+      `Character ${character.id} avatar must be /avatars/${character.id}.webp`,
+    );
   }
 }
 
@@ -163,13 +223,31 @@ function validateRelation(
   arcIds: Set<string>,
   errors: string[],
 ): void {
-  if (!characterIds.has(relation.source)) errors.push(`Relation references missing source ${relation.source}`);
-  if (!characterIds.has(relation.target)) errors.push(`Relation references missing target ${relation.target}`);
-  if (!RELATION_TYPES.includes(relation.type)) errors.push(`Relation ${relation.source}->${relation.target} has invalid type ${relation.type}`);
-  if (!relation.label) errors.push(`Relation ${relation.source}->${relation.target} is missing label`);
-  if (!arcIds.has(relation.sinceArc)) errors.push(`Relation ${relation.source}->${relation.target} references missing sinceArc ${relation.sinceArc}`);
+  if (!characterIds.has(relation.source))
+    errors.push(`Relation references missing source ${relation.source}`);
+  if (!characterIds.has(relation.target))
+    errors.push(`Relation references missing target ${relation.target}`);
+  if (!RELATION_TYPES.includes(relation.type))
+    errors.push(
+      `Relation ${relation.source}->${relation.target} has invalid type ${relation.type}`,
+    );
+  if (!relation.label)
+    errors.push(
+      `Relation ${relation.source}->${relation.target} is missing label`,
+    );
+  if (!arcIds.has(relation.sinceArc))
+    errors.push(
+      `Relation ${relation.source}->${relation.target} references missing sinceArc ${relation.sinceArc}`,
+    );
 
-  const unorderedTypes: RelationType[] = ['crew', 'family', 'ally', 'rival', 'lover', 'compatriot'];
+  const unorderedTypes: RelationType[] = [
+    'crew',
+    'family',
+    'ally',
+    'rival',
+    'lover',
+    'compatriot',
+  ];
   const pair = unorderedTypes.includes(relation.type)
     ? [relation.source, relation.target].sort().join('<->')
     : `${relation.source}->${relation.target}`;
@@ -179,7 +257,9 @@ function validateRelation(
 }
 
 export function renderDataIndex(data: ProjectData): string {
-  const factionColorEntries = data.factions.map((faction) => [faction.id, faction.color] as const);
+  const factionColorEntries = data.factions.map(
+    (faction) => [faction.id, faction.color] as const,
+  );
   const generated = {
     characters: data.characters,
     relations: data.relations,
@@ -214,11 +294,13 @@ export const links = relations;
 `;
 }
 
-export async function writeDataIndex(outputPath = path.join(ROOT, 'src', 'data', 'index.ts')): Promise<void> {
+export async function writeDataIndex(
+  outputPath = path.join(ROOT, 'src', 'data', 'index.ts'),
+): Promise<void> {
   const data = await loadProjectData();
   const result = validateProjectData(data);
   if (result.errors.length > 0) {
     throw new Error(result.errors.join('\n'));
   }
-  await fs.writeFile(outputPath, renderDataIndex(data), 'utf8');
+  await writeText(outputPath, renderDataIndex(data));
 }

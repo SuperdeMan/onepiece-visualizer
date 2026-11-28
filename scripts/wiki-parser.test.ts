@@ -74,16 +74,33 @@ const html = `
 
 test('parses common bounty formats', () => {
   assert.equal(parseBounty(`3,000,000,000 ${cn.berry}`), 3000000000);
-  assert.equal(parseBounty(`3,000,000,000 ${cn.berry} [15] 1,500,000,000 ${cn.berry}`), 3000000000);
+  assert.equal(
+    parseBounty(`3,000,000,000 ${cn.berry} [15] 1,500,000,000 ${cn.berry}`),
+    3000000000,
+  );
   assert.equal(parseBounty(`1,032,000,000[33]`), 1032000000);
   assert.equal(parseBounty(`500 ${cn.berry}[2]`), 500);
   assert.equal(parseBounty(`30\u5104${cn.berry}`), 3000000000);
   assert.equal(parseBounty(`11\u51041100\u842c${cn.berry}`), 1111000000);
   assert.equal(parseBounty(`3\u51046600\u842c${cn.berry}`), 366000000);
   assert.equal(parseBounty(`5\u5104${cn.berry}[2]`), 500000000);
-  assert.equal(parseBounty(`6600\u842c${cn.berry} 3\u51046600\u842c${cn.berry}`), 366000000);
-  assert.equal(parseBounty(`7700\u842c${cn.berry} 3\u51043000\u842c${cn.berry} 10\u51043200\u842c${cn.berry}`), 1032000000);
+  assert.equal(
+    parseBounty(`6600\u842c${cn.berry} 3\u51046600\u842c${cn.berry}`),
+    366000000,
+  );
+  assert.equal(
+    parseBounty(
+      `7700\u842c${cn.berry} 3\u51043000\u842c${cn.berry} 10\u51043200\u842c${cn.berry}`,
+    ),
+    1032000000,
+  );
   assert.equal(parseBounty(cn.unknown), null);
+});
+
+test('preserves modern composite units and refuses ambiguous truncated amounts', () => {
+  assert.equal(parseBounty('3亿2千万贝里'), 320_000_000);
+  assert.equal(parseBounty('3亿6,600万贝里'), 366_000_000);
+  assert.equal(parseBounty('3亿6600'), null);
 });
 
 test('maps chapter numbers to arc ids', () => {
@@ -93,7 +110,10 @@ test('maps chapter numbers to arc ids', () => {
 });
 
 test('extracts character fields from portable infobox html', () => {
-  const parsed = parseWikiCharacter(html, { id: 'monkey-d-luffy', wikiSlug: cn.luffy });
+  const parsed = parseWikiCharacter(html, {
+    id: 'monkey-d-luffy',
+    wikiSlug: cn.luffy,
+  });
 
   assert.equal(parsed.character.name, cn.luffy);
   assert.equal(parsed.character.nameEn, 'Monkey D. Luffy');
@@ -104,8 +124,15 @@ test('extracts character fields from portable infobox html', () => {
     type: 'zoan-mythical',
     awakened: true,
   });
-  assert.deepEqual(parsed.character.haki, [cn.observation, cn.armament, cn.conqueror]);
+  assert.deepEqual(parsed.character.haki, [
+    cn.observation,
+    cn.armament,
+    cn.conqueror,
+  ]);
   assert.equal(parsed.character.origin, cn.windmill);
   assert.equal(parsed.character.firstArc, 'romance-dawn');
-  assert.equal(parsed.avatarSourceUrl, 'https://static.wikia.nocookie.net/onepiece/images/luffy.webp');
+  assert.equal(
+    parsed.avatarSourceUrl,
+    'https://static.wikia.nocookie.net/onepiece/images/luffy.webp',
+  );
 });

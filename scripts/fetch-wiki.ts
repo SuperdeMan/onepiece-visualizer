@@ -1,40 +1,83 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-import type { Character } from './data-pipeline';
-import { readFetchCliOptions } from './cli-options';
-import { loadProjectData, validateProjectData, writeDataIndex } from './data-pipeline';
-import { mergeFailedRecords, readFailedRecords, writeFailedRecords, type FailedRecord } from './failure-log';
+import {
+  type Character,
+  loadProjectData,
+  validateProjectData,
+  writeDataIndex,
+} from './data-pipeline';
+import {
+  mergeFailedRecords,
+  readFailedRecords,
+  type FailedRecord,
+} from './failure-log';
 import { fetchWithRetry, sleep } from './fetch-utils';
+import { readFetchCliOptions } from './cli-options';
 import { getTargets } from './target-list';
 import { parseWikiCharacter } from './wiki-parser';
+import { projectRoot, withDataWrite, writeJson } from './data-edit';
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const dataDir = path.join(root, 'data');
-const characterDir = path.join(dataDir, 'characters');
-const failedPath = path.join(dataDir, '_failed.json');
-const options = readFetchCliOptions();
-const wikiApiUrl = 'https://onepiece.fandom.com/zh/api.php';
-
+const options = readFetchCliOptions(),
+  targets = getTargets(options);
+const fields = [
+  'name',
+  'nameEn',
+  'aliases',
+  'bounty',
+  'fruit',
+  'haki',
+  'origin',
+  'firstArc',
+  'status',
+] as const;
+const apply = (
+  process.argv.find((s) => s.startsWith('--apply='))?.slice(8) ?? ''
+)
+  .split(',')
+  .filter(Boolean);
+if (apply.some((k) => !fields.some((f) => f === k)))
+  throw Error('未知的采集字段');
+const failures: FailedRecord[] = [],
+  proposals = new Map<string, Partial<Character>>();
 const data = await loadProjectData();
-const characterById = new Map(data.characters.map((character) => [character.id, character]));
-const failures: FailedRecord[] = [];
-const targets = getTargets({ limit: options.limit, offset: options.offset });
-
 for (const target of targets) {
   try {
-    const response = await fetchWithRetry(buildParseApiUrl(target.wikiSlug), {
-      retries: options.retries,
-      delayMs: options.delayMs,
+    const args = new URLSearchParams({
+      action: 'parse',
+      page: target.wikiSlug,
+      prop: 'text',
+      format: 'json',
+      variant: 'zh-hans',
     });
-    const html = await readParsedHtml(response);
-    const parsed = parseWikiCharacter(html, target);
-    const existing = characterById.get(target.id);
-    if (!existing) throw new Error(`Missing local character ${target.id}`);
-
-    const next = mergeCharacter(existing, parsed.character);
-    await fs.writeFile(path.join(characterDir, `${target.id}.json`), `${JSON.stringify(next, null, 2)}\n`, 'utf8');
-    console.log(`Fetched ${target.id}: ${next.name}`);
+    const response = await fetchWithRetry(
+      'https://onepiece.fandom.com/zh/api.php?' + args,
+      { retries: options.retries, delayMs: options.delayMs },
+    );
+    const packet = (await response.json()) as {
+      parse?: { text?: { '*'?: string } };
+      error?: { info: string };
+    };
+    const html = packet.parse?.text?.['*'];
+    if (!html) throw Error(packet.error?.info ?? '缺少页面正文');
+    const parsed = parseWikiCharacter(html, target).character,
+      prior = data.characters.find((c) => c.id === target.id)!;
+    const changes: Partial<Character> = {};
+    for (const field of fields) {
+      let v = parsed[field];
+      if (
+        v == null ||
+        v === '' ||
+        v === 'unknown' ||
+        (Array.isArray(v) && !v.length)
+      )
+        continue;
+      if (field === 'aliases')
+        v = [...new Set([...prior.aliases, ...(v as string[])])];
+      if (JSON.stringify(v) !== JSON.stringify(prior[field]))
+        Object.assign(changes, { [field]: v });
+    }
+    proposals.set(prior.id, changes);
+    console.log(JSON.stringify({ id: prior.id, changes }));
   } catch (error) {
     failures.push({
       id: target.id,
@@ -42,63 +85,50 @@ for (const target of targets) {
       message: error instanceof Error ? error.message : String(error),
       at: new Date().toISOString(),
     });
-    console.error(`Failed ${target.id}: ${failures[failures.length - 1].message}`);
   }
-
   await sleep(options.delayMs);
 }
-
-const existingFailures = await readFailedRecords(failedPath);
-await writeFailedRecords(
-  failedPath,
-  mergeFailedRecords(existingFailures, failures, targets.map((target) => target.id), 'wiki'),
-);
-
-const nextData = await loadProjectData();
-const result = validateProjectData(nextData);
-if (result.errors.length > 0) {
-  throw new Error(result.errors.join('\n'));
-}
-
-await writeDataIndex();
-console.log(`Wiki fetch finished with ${failures.length} failures.`);
-
-function mergeCharacter(existing: Character, incoming: Partial<Character>): Character {
-  return {
-    ...existing,
-    name: incoming.name || existing.name,
-    nameEn: incoming.nameEn || existing.nameEn,
-    aliases: mergeAliases(existing.aliases, incoming.aliases),
-    bounty: incoming.bounty ?? existing.bounty,
-    fruit: incoming.fruit ?? existing.fruit,
-    haki: incoming.haki && incoming.haki.length > 0 ? incoming.haki : existing.haki,
-    origin: incoming.origin ?? existing.origin,
-    firstArc: incoming.firstArc || existing.firstArc,
-    status: incoming.status && incoming.status !== 'unknown' ? incoming.status : existing.status,
-  };
-}
-
-function mergeAliases(current: string[], incoming: string[] | undefined): string[] {
-  return Array.from(new Set([...(incoming ?? []), ...current])).filter(Boolean);
-}
-
-function buildParseApiUrl(title: string): string {
-  const params = new URLSearchParams({
-    action: 'parse',
-    page: title,
-    prop: 'text',
-    format: 'json',
-  });
-  return `${wikiApiUrl}?${params.toString()}`;
-}
-
-async function readParsedHtml(response: Response): Promise<string> {
-  const payload = await response.json() as {
-    parse?: { text?: { '*': string } };
-    error?: { info?: string };
-  };
-  if (payload.error) throw new Error(payload.error.info ?? 'Wiki API returned an error');
-  const html = payload.parse?.text?.['*'];
-  if (!html) throw new Error('Wiki API response did not include parsed HTML');
-  return html;
+await withDataWrite(async () => {
+  const failedPath = path.join(projectRoot, 'data/_failed.json');
+  await writeJson(
+    failedPath,
+    mergeFailedRecords(
+      await readFailedRecords(failedPath),
+      failures,
+      targets.map((t) => t.id),
+      'wiki',
+    ),
+  );
+  if (!apply.length) return;
+  const current = await loadProjectData(),
+    updates: Character[] = [];
+  for (const c of current.characters) {
+    const changes = proposals.get(c.id);
+    if (!changes) continue;
+    const selected = Object.fromEntries(
+      Object.entries(changes).filter(([field]) => apply.includes(field)),
+    );
+    if (!Object.keys(selected).length) continue;
+    const prior = data.characters.find((n) => n.id === c.id);
+    if (JSON.stringify(prior) !== JSON.stringify(c))
+      throw Error('采集期间资料已变动，需重新查看差异 ' + c.id);
+    Object.assign(c, selected);
+    c.bioCredit = undefined;
+    updates.push(c);
+  }
+  const result = validateProjectData(current);
+  if (result.errors.length) throw Error(result.errors.join('\n'));
+  try {
+    for (const c of updates)
+      await writeJson(
+        path.join(projectRoot, 'data/characters', c.id + '.json'),
+        c,
+      );
+  } finally {
+    await writeDataIndex();
+  }
+});
+if (failures.length) {
+  console.error('采集失败 ' + failures.length + ' 项，见 data/_failed.json');
+  process.exitCode = 1;
 }

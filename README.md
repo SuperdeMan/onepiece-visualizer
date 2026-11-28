@@ -1,108 +1,52 @@
-# One Piece Visualizer
+# 伟大航路 · 海贼王人物关系图谱
 
-海贼王人物关系图谱，用 React、TypeScript 和 D3 展示 150 个核心角色、636 条人物关系，并支持搜索、筛选、时间线切片和角色侧栏详情。
+从一个角色出发，沿着同船、亲缘、师徒与敌对关系看他遇见过谁。选择漫画篇章后，海图、搜索和人物档案会一起切换到当时已经揭示的资料。
 
-## 功能特性
+![草帽一伙的关系海图与人物档案](public/atlas-preview.webp)
 
-- 力导向关系图：基于 D3 force simulation 渲染角色节点和关系边。
-- 150 人本地数据集：角色数据存放在 `data/characters/*.json`，关系数据存放在 `data/relations.json`。
-- 本地头像资源：角色头像位于 `public/avatars/*.webp`，页面不依赖远程图片 CDN。
-- 搜索和筛选：支持按关键词、势力、赏金、恶魔果实、关系类型筛选。
-- 剧情时间线：支持按篇章切片显示当前可见角色与关系。
-- 角色详情侧栏：展示赏金、势力、果实、状态、简介与当前可见关系。
-- 数据管线：通过脚本校验 schema、构建生成数据索引、审计数据质量。
-- 性能优化：全量图自动进入 dense 模式，降低关系标签、SVG 滤镜和 D3 tick 带来的卡顿。
+<!-- atlas-stats:start -->
+**150 位人物 · 517 条关系 · 40 个势力 · 15 个有记录的篇章**
 
-## 技术栈
+选录至漫画第 1199 话，最近校订于 2026-11-28。
+<!-- atlas-stats:end -->
 
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS 4
-- D3.js v7
-- Motion
-- Lucide React
+## 开始探索
 
-## 项目结构
+使用 Node.js 22.12+ 的 22.x 版本或 Node.js 24+。本项目验证使用 Node.js 22.15.0 与 npm 10.9.2。
 
-```text
-data/
-  characters/          # 一人一份角色 JSON
-  relations.json       # 人物关系边
-  factions.json        # 势力元数据
-  arcs.json            # 篇章顺序
-public/
-  avatars/             # 本地 webp 头像
-scripts/               # 数据构建、校验、爬取、审计脚本
-src/
-  components/          # UI 组件
-  data/index.ts        # 由 build:data 自动生成
-  lib/                 # 过滤、关系、性能策略、Codex API 相关逻辑
-```
-
-## 快速开始
-
-```bash
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-开发服务器默认运行在：
+打开 [本地海图](http://127.0.0.1:3000/)。角色、头像和已校订文本随项目提供，浏览图谱无需 API key。
 
-```text
-http://127.0.0.1:3000/
-```
+- 搜索「路飞」或 `Monkey D. Luffy`，按 Enter。点「查看关系」，沿同船关系打开索隆，再点「返回」。地址栏可以保存或分享当前角色与篇章。
+- 选择「东海」再看路飞，查看当时的果实名称和悬赏。全篇章模式包含后期剧情。「人物目录」支持键盘选择。
+- 在「人物对照与关系叙事」中选择关联人物。路飞与索隆提供经校订的 MiniMax 叙事和对比，其余组合可比较已收录的事实。
 
-## 常用命令
+<details><summary>查看手机端实图</summary>
 
-```bash
-npm run dev           # 启动开发服务器
-npm run build         # 生产构建
-npm run lint          # TypeScript 类型检查
-npm run validate      # 校验 data/**/*.json schema 与引用
-npm run build:data    # 从 data/**/*.json 生成 src/data/index.ts
-npm run audit:data    # 数据质量审计
-npm run check:budget  # 构建产物体积预算检查
-```
+<img src="docs/atlas-mobile.webp" alt="手机上的人物海图，篇章与筛选按需展开" width="320">
 
-## 数据维护约定
+</details>
 
-- 不要手动修改 `src/data/index.ts`，它由 `npm run build:data` 自动生成。
-- 修改角色、关系、势力或篇章时，优先修改 `data/**/*.json`。
-- 改完数据后运行：
+## 开发与数据
 
-```bash
-npm run build:data
-npm run validate
-npm run lint
-```
+React 19、TypeScript 7、Vite 8、Tailwind CSS 4、D3 7。网站构建为静态文件。数据源位于 `data/`，每位角色独立一份 JSON，本地头像位于 `public/avatars/`。
 
-- 头像必须本地化到 `public/avatars/{id}.webp`。
-- `.env.local` 用于本地 API key，不应提交到仓库。
+| 命令 | 用途 |
+| --- | --- |
+| `npm run check` | 类型、数据、测试、索引与统计一致性、生产构建和体积预算 |
+| `npm run build:data` | 从源 JSON 重新生成索引并同步本页统计 |
+| `npm run test:browser` | 在生产构建上验证桌面、移动、搜索、剧透边界及交互耗时 |
+| `npm run audit:data` | 查看头像、姓名和文本质量 |
+| `npm run audit:relations` | 查看孤立节点和关系覆盖 |
 
-## 当前数据规模
+[数据维护、纠错与 MiniMax 接入](docs/data-maintenance.md) · [本版验收记录](docs/verification-2026-11-28.md)
 
-- 角色：150
-- 关系：636
-- 本地头像：150+
-- 支持篇章：东海篇到艾尔巴夫
+## 来源与授权
 
-## 构建验证
+剧情以漫画话数定位，角色资料保留中文 Wiki 修订号。关系详情提供漫画线索，成员关系也可查看两端人物资料。[官方篇章目录](https://one-piece.com/story/index.html) · [漫画连载](https://www.viz.com/shonenjump/chapters/one-piece) · [头像来源清单](public/avatars/_sources.json)
 
-当前项目已通过：
-
-```bash
-npm run lint
-npm run validate
-npx tsx --test scripts/*.test.ts
-npm run build
-npm run check:budget
-```
-
-## 说明
-
-本项目是粉丝向数据可视化实验，角色、世界观和相关设定版权归原作品权利方所有。本仓库仅用于学习、研究和可视化展示。
-
-## License
-
-项目代码以 MIT License 开源。角色、头像、世界观与相关设定版权归原作品权利方所有，不包含在代码开源授权范围内。
+项目代码采用 [MIT License](LICENSE)。角色、头像和原作设定的权利归各权利方所有。

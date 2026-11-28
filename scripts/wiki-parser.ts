@@ -77,48 +77,76 @@ export function chapterToArcId(chapter: number): string {
 }
 
 export function parseBounty(value: string | null | undefined): number | null {
-  if (!value || includesAny(value, [TEXT.unknown, TEXT.unclear, TEXT.none, 'N/A'])) return null;
-  const withoutReferences = value
-    .replace(/\^\{?\[[^\]]+\]\}?/g, '')
-    .replace(/\[[^\]]+\]/g, '');
-  const amounts: number[] = [];
-  for (const match of withoutReferences.matchAll(/\d{1,3}(?:,\d{3})+/g)) {
-    amounts.push(Number(match[0].replace(/,/g, '')));
+  if (
+    !value ||
+    includesAny(value, [TEXT.unknown, TEXT.unclear, TEXT.none, 'N/A'])
+  )
+    return null;
+  const clean = value
+    .replace(/\[[^\]]*\]/g, '')
+    .replace(/,(?=\d{3}(?:\D|$))/g, '')
+    .replaceAll('億', '亿')
+    .replaceAll('萬', '万');
+  const values: number[] = [];
+  for (const part of clean.matchAll(
+    /\d+(?:\.\d+)?(?:[亿万千百十]\d*(?:\.\d+)?)*(?:[亿万千百十])?/g,
+  )) {
+    const token = part[0];
+    // Mixed shorthand without a closing unit is ambiguous (e.g. “3亿6600”).
+    if (/[亿万]\d+$/.test(token)) continue;
+    let total = 0,
+      section = 0;
+    for (const m of token.matchAll(/(\d+(?:\.\d+)?)?([亿万千百十]|$)/g)) {
+      if (!m[0]) continue;
+      const n = m[1] ? Number(m[1]) : 0;
+      if (m[2] === '亿' || m[2] === '万') {
+        total += (section + n) * (m[2] === '亿' ? 1e8 : 1e4);
+        section = 0;
+      } else
+        section +=
+          n *
+          (({ 千: 1000, 百: 100, 十: 10 } as Record<string, number>)[m[2]] ??
+            1);
+    }
+    const amount = total + section;
+    if (Number.isSafeInteger(amount)) values.push(amount);
   }
-  const compact = withoutReferences.replace(/\s+/g, '');
-  const oku = '[\\u5104\\u4ebf]';
-  const man = '[\\u842c\\u4e07]';
-  const compositePattern = new RegExp(`(\\d+(?:\\.\\d+)?)${oku}(?:(\\d+(?:\\.\\d+)?)${man})?`, 'g');
-  for (const match of compact.matchAll(compositePattern)) {
-    amounts.push(Math.round(Number(match[1]) * 100_000_000 + Number(match[2] ?? 0) * 10_000));
-  }
-  const tenThousandPattern = new RegExp(`(\\d+(?:\\.\\d+)?)${man}`, 'g');
-  for (const match of compact.matchAll(tenThousandPattern)) {
-    amounts.push(Math.round(Number(match[1]) * 10_000));
-  }
-  if (amounts.length > 0) return Math.max(...amounts);
-
-  const plainAmount = withoutReferences.match(/\d+/);
-  return plainAmount ? Number(plainAmount[0]) : null;
+  return values.length ? Math.max(...values) : null;
 }
 
-export function parseWikiCharacter(html: string, target: WikiTarget): ParsedWikiCharacter {
+export function parseWikiCharacter(
+  html: string,
+  target: WikiTarget,
+): ParsedWikiCharacter {
   const infobox = extractInfoboxData(html);
   const title = extractTitle(html) ?? target.wikiSlug;
   const fruitText = findValue(infobox, [TEXT.devilFruit, TEXT.fruit]);
   const hakiText = findValue(infobox, [TEXT.haki]);
-  const firstAppearanceText = findValue(infobox, [TEXT.firstAppearance, TEXT.firstAppeared, TEXT.firstSeen]);
+  const firstAppearanceText = findValue(infobox, [
+    TEXT.firstAppearance,
+    TEXT.firstAppeared,
+    TEXT.firstSeen,
+  ]);
 
   return {
     character: {
       id: target.id,
-      name: findValue(infobox, [TEXT.mainlandName, TEXT.mainlandNameTraditional]) ?? title,
-      nameEn: findValue(infobox, [TEXT.englishName, TEXT.englishNameAlt]) ?? findValue(infobox, [TEXT.romaji]) ?? title,
-      aliases: splitAliases(findValue(infobox, [TEXT.alias, TEXT.nickname, TEXT.title])),
+      name:
+        findValue(infobox, [TEXT.mainlandName, TEXT.mainlandNameTraditional]) ??
+        title,
+      nameEn:
+        findValue(infobox, [TEXT.englishName, TEXT.englishNameAlt]) ??
+        findValue(infobox, [TEXT.romaji]) ??
+        title,
+      aliases: splitAliases(
+        findValue(infobox, [TEXT.alias, TEXT.nickname, TEXT.title]),
+      ),
       bounty: parseBounty(findValue(infobox, [TEXT.bounty, TEXT.bountyShort])),
       fruit: parseFruit(fruitText),
       haki: parseHaki(hakiText),
-      origin: findValue(infobox, [TEXT.origin, TEXT.birthplace, TEXT.hometown]) ?? null,
+      origin:
+        findValue(infobox, [TEXT.origin, TEXT.birthplace, TEXT.hometown]) ??
+        null,
       firstArc: parseFirstArc(firstAppearanceText),
       status: parseStatus(findValue(infobox, [TEXT.status, TEXT.lifeDeath])),
     },
@@ -133,20 +161,31 @@ function extractInfoboxData(html: string): Map<string, string> {
   return data;
 }
 
-function extractPortableInfoboxData(html: string, data: Map<string, string>): void {
-  const itemPattern = /<(?<tag>section|div)\b[^>]*class=["'][^"']*\bpi-item\b[^"']*\bpi-data\b[^"']*["'][^>]*>(?<body>[\s\S]*?)<\/\k<tag>>/gi;
+function extractPortableInfoboxData(
+  html: string,
+  data: Map<string, string>,
+): void {
+  const itemPattern =
+    /<(?<tag>section|div)\b[^>]*class=["'][^"']*\bpi-item\b[^"']*\bpi-data\b[^"']*["'][^>]*>(?<body>[\s\S]*?)<\/\k<tag>>/gi;
   let match: RegExpExecArray | null;
 
   while ((match = itemPattern.exec(html))) {
     const body = match.groups?.body ?? '';
-    const label = firstMatch(body, /<h3\b[^>]*class=["'][^"']*\bpi-data-label\b[^"']*["'][^>]*>([\s\S]*?)<\/h3>/i);
-    const value = firstMatch(body, /<div\b[^>]*class=["'][^"']*\bpi-data-value\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
+    const label = firstMatch(
+      body,
+      /<h3\b[^>]*class=["'][^"']*\bpi-data-label\b[^"']*["'][^>]*>([\s\S]*?)<\/h3>/i,
+    );
+    const value = firstMatch(
+      body,
+      /<div\b[^>]*class=["'][^"']*\bpi-data-value\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/i,
+    );
     if (label && value) data.set(cleanText(label), cleanText(value));
   }
 }
 
 function extractHeadingData(html: string, data: Map<string, string>): void {
-  const headingPattern = /<h3\b[^>]*>([\s\S]*?)<\/h3>(?<value>[\s\S]*?)(?=<h[23]\b|<\/aside>|<div\b[^>]*class=["'][^"']*page-footer|$)/gi;
+  const headingPattern =
+    /<h3\b[^>]*>([\s\S]*?)<\/h3>(?<value>[\s\S]*?)(?=<h[23]\b|<\/aside>|<div\b[^>]*class=["'][^"']*page-footer|$)/gi;
   let match: RegExpExecArray | null;
 
   while ((match = headingPattern.exec(html))) {
@@ -165,37 +204,50 @@ function findValue(data: Map<string, string>, labels: string[]): string | null {
 }
 
 function extractTitle(html: string): string | null {
-  const title = firstMatch(html, /<h1\b[^>]*class=["'][^"']*\bpage-header__title\b[^"']*["'][^>]*>([\s\S]*?)<\/h1>/i)
-    ?? firstMatch(html, /<h1\b[^>]*>([\s\S]*?)<\/h1>/i)
-    ?? firstMatch(html, /<h2\b[^>]*>([\s\S]*?)<\/h2>/i);
+  const title =
+    firstMatch(
+      html,
+      /<h1\b[^>]*class=["'][^"']*\bpage-header__title\b[^"']*["'][^>]*>([\s\S]*?)<\/h1>/i,
+    ) ??
+    firstMatch(html, /<h1\b[^>]*>([\s\S]*?)<\/h1>/i) ??
+    firstMatch(html, /<h2\b[^>]*>([\s\S]*?)<\/h2>/i);
   return title ? cleanText(title) : null;
 }
 
 function extractAvatarUrl(html: string): string | null {
-  const ogImage = firstMatch(html, /<meta\b[^>]*property=["']og:image["'][^>]*content=["']([^"']+)["'][^>]*>/i);
+  const ogImage = firstMatch(
+    html,
+    /<meta\b[^>]*property=["']og:image["'][^>]*content=["']([^"']+)["'][^>]*>/i,
+  );
   if (ogImage) return decodeEntities(ogImage);
 
-  const image = firstMatch(html, /<img\b[^>]*(?:data-src|src)=["']([^"']+)["'][^>]*>/i);
+  const image = firstMatch(
+    html,
+    /<img\b[^>]*(?:data-src|src)=["']([^"']+)["'][^>]*>/i,
+  );
   return image ? decodeEntities(image) : null;
 }
 
 function parseFruit(value: string | null): Character['fruit'] {
-  if (!value || includesAny(value, [TEXT.none, TEXT.unknown, TEXT.unclear])) return null;
+  if (!value || includesAny(value, [TEXT.none, TEXT.unknown, TEXT.unclear]))
+    return null;
   const name = value.split(/[（(]/)[0].trim();
+  const type = parseFruitType(value);
+  if (!type) return null;
   return {
     name,
-    type: parseFruitType(value),
+    type,
     awakened: value.includes(TEXT.awakened),
   };
 }
 
-function parseFruitType(value: string): FruitType {
+function parseFruitType(value: string): FruitType | null {
   if (/SMILE/i.test(value)) return 'smile';
   if (value.includes(TEXT.mythical)) return 'zoan-mythical';
   if (value.includes(TEXT.ancient)) return 'zoan-ancient';
   if (value.includes(TEXT.zoan)) return 'zoan';
   if (value.includes(TEXT.logia)) return 'logia';
-  return 'paramecia';
+  return value.includes(TEXT.paramecia) ? 'paramecia' : null;
 }
 
 function parseHaki(value: string | null): HakiType[] {
@@ -211,19 +263,34 @@ function parseFirstArc(value: string | null): string | undefined {
   if (!value) return undefined;
   const chapter = value.match(/(?:第\s*)?(\d+)\s*话|Chapter\s*(\d+)/i);
   const number = chapter ? Number(chapter[1] ?? chapter[2]) : NaN;
-  return Number.isFinite(number) && number > 0 ? chapterToArcId(number) : undefined;
+  return Number.isFinite(number) && number > 0
+    ? chapterToArcId(number)
+    : undefined;
 }
 
 function parseStatus(value: string | null): Character['status'] {
   if (!value) return 'unknown';
   if (includesAny(value, [TEXT.deceased, TEXT.dead])) return 'dead';
-  if (includesAny(value, [TEXT.alive, TEXT.active, TEXT.living])) return 'alive';
+  if (includesAny(value, [TEXT.alive, TEXT.active, TEXT.living]))
+    return 'alive';
   return 'unknown';
 }
 
 function splitAliases(value: string | null): string[] {
   if (!value) return [];
-  return Array.from(new Set(value.split(/[、,，;；\n]/).map((item) => item.trim()).filter(Boolean)));
+  const aliases = new Set<string>();
+  let depth = 0,
+    word = '';
+  for (const char of value) {
+    if ('(（'.includes(char)) depth++;
+    if (')）'.includes(char)) depth = Math.max(0, depth - 1);
+    if (!depth && /[、,，;；\n]/.test(char)) {
+      if (word.trim()) aliases.add(word.trim());
+      word = '';
+    } else word += char;
+  }
+  if (word.trim()) aliases.add(word.trim());
+  return [...aliases];
 }
 
 function cleanText(html: string): string {
@@ -257,5 +324,7 @@ function decodeEntities(value: string): string {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)));
+    .replace(/&#x([0-9a-f]+);/gi, (_, code) =>
+      String.fromCodePoint(Number.parseInt(code, 16)),
+    );
 }

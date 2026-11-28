@@ -1,35 +1,60 @@
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
 export interface FetchRetryOptions {
   retries?: number;
   delayMs?: number;
 }
-
-export function sleep(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+const run = promisify(execFile);
+const agent = 'onepiece-visualizer/0.2 (public character reference data)';
+export function sleep(ms: number) {
+  return new Promise<void>((resolve) => setTimeout(resolve, ms));
 }
 
-export async function fetchWithRetry(url: string, options: FetchRetryOptions = {}): Promise<Response> {
-  const retries = options.retries ?? 3;
-  const delayMs = options.delayMs ?? 1500;
-  let lastError: unknown;
-
-  for (let attempt = 1; attempt <= retries; attempt += 1) {
+export async function fetchWithRetry(
+  url: string,
+  options: FetchRetryOptions = {},
+): Promise<Response> {
+  const attempts = Math.min(3, Math.max(1, options.retries ?? 3));
+  const interval = Math.max(1500, options.delayMs ?? 1500);
+  let useProxy = Boolean(
+    process.env.HTTPS_PROXY || process.env.https_proxy || process.env.ALL_PROXY,
+  );
+  for (let attempt = 1; ; attempt++) {
     try {
+      if (useProxy) {
+        // Node 22's fetch does not read proxy environment variables. curl uses the system trust store.
+        const { stdout } = await run(
+          process.platform === 'win32' ? 'curl.exe' : 'curl',
+          [
+            '--fail',
+            '--silent',
+            '--show-error',
+            '--location',
+            '--connect-timeout',
+            '8',
+            '--max-time',
+            '25',
+            '--user-agent',
+            agent,
+            '--header',
+            'Accept: application/json',
+            url,
+          ],
+          { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024, windowsHide: true },
+        );
+        return new Response(stdout);
+      }
       const response = await fetch(url, {
-        headers: {
-          'user-agent': 'onepiece-visualizer-data-pipeline/0.1',
-          'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
-          'accept-language': 'zh-CN,zh;q=0.9,en;q=0.8',
-        },
+        signal: AbortSignal.timeout(25000),
+        headers: { 'user-agent': agent, accept: 'application/json' },
       });
-
-      if (response.ok) return response;
-      lastError = new Error(`HTTP ${response.status} ${response.statusText}`);
+      if (!response.ok) throw Error('Wiki HTTP ' + response.status);
+      return response;
     } catch (error) {
-      lastError = error;
+      if (attempt >= attempts) throw error;
+      if ((error as NodeJS.ErrnoException).code === 'ENOENT') useProxy = false;
+      await sleep(interval);
     }
-
-    if (attempt < retries) await sleep(delayMs);
   }
-
-  throw lastError instanceof Error ? lastError : new Error(String(lastError));
 }

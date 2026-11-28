@@ -69,14 +69,19 @@ export function auditMilestoneBacklog(
   avatarFiles: Set<string>,
   options: MilestoneBacklogOptions = {},
 ): MilestoneBacklogReport {
-  const targetCharacters = options.targetCharacters ?? DEFAULT_TARGET_CHARACTERS;
+  const targetCharacters =
+    options.targetCharacters ?? DEFAULT_TARGET_CHARACTERS;
   const targetRelations = options.targetRelations ?? DEFAULT_TARGET_RELATIONS;
   const charactersWithAvatars = data.characters.filter((character) => {
     const avatarFile = character.avatar.split('/').pop() ?? '';
     return avatarFiles.has(avatarFile);
   }).length;
-  const charactersWithBio = data.characters.filter((character) => character.bio !== null).length;
-  const characterById = new Map(data.characters.map((character) => [character.id, character]));
+  const charactersWithBio = data.characters.filter(
+    (character) => character.bio !== null,
+  ).length;
+  const characterById = new Map(
+    data.characters.map((character) => [character.id, character]),
+  );
 
   return {
     m4Characters: progress(data.characters.length, targetCharacters),
@@ -84,17 +89,22 @@ export function auditMilestoneBacklog(
     m5Relations: progress(data.relations.length, targetRelations),
     m7Timeline: {
       charactersWithDefaultFirstArc: data.characters
-        .filter((character) => (
-          character.firstArc === 'romance-dawn'
-          && !KNOWN_ROMANCE_DAWN_FIRST_APPEARANCES.has(character.id)
-        ))
+        .filter(
+          (character) =>
+            character.firstArc === 'romance-dawn' &&
+            !(character.reference?.debut && character.reference.debut <= 100) &&
+            !KNOWN_ROMANCE_DAWN_FIRST_APPEARANCES.has(character.id),
+        )
         .map((character) => character.id),
       relationsWithDefaultSinceArc: data.relations
         .filter((relation) => {
           if (relation.sinceArc !== 'romance-dawn') return false;
           const source = characterById.get(relation.source);
           const target = characterById.get(relation.target);
-          return source?.firstArc !== 'romance-dawn' || target?.firstArc !== 'romance-dawn';
+          return (
+            source?.firstArc !== 'romance-dawn' ||
+            target?.firstArc !== 'romance-dawn'
+          );
         })
         .map((relation) => `${relation.source}->${relation.target}`),
     },
@@ -104,7 +114,9 @@ export function auditMilestoneBacklog(
 
 if (process.argv[1]?.endsWith('milestone-backlog.ts')) {
   const data = await loadProjectData();
-  const avatarFiles = new Set((await fs.readdir(AVATAR_DIR)).filter((file) => file.endsWith('.webp')));
+  const avatarFiles = new Set(
+    (await fs.readdir(AVATAR_DIR)).filter((file) => file.endsWith('.webp')),
+  );
   const report = auditMilestoneBacklog(data, avatarFiles);
 
   console.log(JSON.stringify(report, null, 2));

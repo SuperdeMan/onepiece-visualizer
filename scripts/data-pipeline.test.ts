@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { loadProjectData, validateProjectData, renderDataIndex } from './data-pipeline';
+import {
+  loadProjectData,
+  validateProjectData,
+  renderDataIndex,
+} from './data-pipeline';
 
 test('loads and validates migrated project data', async () => {
   const data = await loadProjectData();
@@ -9,7 +13,11 @@ test('loads and validates migrated project data', async () => {
   assert.deepEqual(result.errors, []);
   assert.equal(data.characters.length, 150);
   assert.ok(data.relations.length > 0);
-  assert.ok(data.relations.some(e => e.source === 'luffy' && e.target === 'zoro' && e.type === 'crew'));
+  assert.ok(
+    data.relations.some(
+      (e) => e.source === 'luffy' && e.target === 'zoro' && e.type === 'crew',
+    ),
+  );
 });
 
 test('renders a generated data index with compatibility exports', async () => {

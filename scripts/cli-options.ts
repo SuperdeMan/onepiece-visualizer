@@ -9,8 +9,8 @@ export function readFetchCliOptions(argv = process.argv): FetchCliOptions {
   return {
     limit: readNumberArg(argv, 'limit', 5),
     offset: readNumberArg(argv, 'offset', 0),
-    delayMs: Math.max(1500,readNumberArg(argv, 'delay-ms', 1500)),
-    retries: Math.max(1,Math.min(3,readNumberArg(argv, 'retries', 3))),
+    delayMs: Math.max(1500, readNumberArg(argv, 'delay-ms', 1500)),
+    retries: Math.max(1, Math.min(3, readNumberArg(argv, 'retries', 3))),
   };
 }
 

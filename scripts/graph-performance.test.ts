@@ -1,25 +1,15 @@
 import assert from 'node:assert/strict';
-import { test } from 'node:test';
+import test from 'node:test';
 import { getGraphPerformanceProfile } from '../src/lib/graphPerformance';
-
-test('uses rich rendering for small readable graph slices', () => {
-  const profile = getGraphPerformanceProfile({ nodeCount: 40, linkCount: 90 });
-
-  assert.equal(profile.mode, 'rich');
-  assert.equal(profile.showLinkLabels, true);
-  assert.equal(profile.enableNodeShadow, true);
-  assert.equal(profile.preTickCount, 0);
-  assert.equal(profile.alphaDecay, 0.028);
+test('uses local portraits for every member of a small graph', () => {
+  const p = getGraphPerformanceProfile({ nodeCount: 10, linkCount: 45 });
+  assert.equal(p.mode, 'rich');
+  assert.equal(p.mobilePortraits, 10);
 });
-
-test('uses dense rendering for the full 150 character graph', () => {
-  const profile = getGraphPerformanceProfile({ nodeCount: 150, linkCount: 636 });
-
-  assert.equal(profile.mode, 'dense');
-  assert.equal(profile.showLinkLabels, false);
-  assert.equal(profile.enableNodeShadow, false);
-  assert.equal(profile.alphaDecay, 0.055);
-  assert.equal(profile.chargeStrength, -520);
-  assert.equal(profile.chargeDistanceMax, 360);
-  assert.equal(profile.preTickCount, 160);
+test('limits first-screen portrait fetches and retains the running simulation on large graphs', () => {
+  const p = getGraphPerformanceProfile({ nodeCount: 150, linkCount: 517 });
+  assert.equal(p.mode, 'dense');
+  assert.equal(p.mobilePortraits, 24);
+  assert.ok(p.desktopPortraits < 150);
+  assert.ok(p.updateTicks < p.initialTicks);
 });

@@ -1,123 +1,436 @@
-import { forwardRef, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from 'react';
+import {
+  forwardRef,
+  useEffect,
+  useImperativeHandle,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from 'react';
 import * as d3 from 'd3';
+import { getGraphPerformanceProfile } from '../lib/graphPerformance';
 import type { Character, Relation } from '../lib/schema';
 import { FACTION_COLORS } from '../data';
-import { relationshipStyles } from '../lib/atlas';
+import GraphMarks, { nodeRadius } from './GraphMarks';
 
-interface Point extends d3.SimulationNodeDatum { id: string; faction: string; size: number; x: number; y: number; }
-interface Edge extends d3.SimulationLinkDatum<Point> { source: Point; target: Point; curve: number; }
-export interface GraphCamera { fit(): void; zoom(factor: number): void; focus(id: string): void; }
-interface Props { nodes: Character[]; links: Relation[]; selected: string | null; historical: boolean; onSelect(id: string): void; }
+interface Point extends d3.SimulationNodeDatum {
+  id: string;
+  faction: string;
+  size: number;
+  x: number;
+  y: number;
+}
+interface Edge extends d3.SimulationLinkDatum<Point> {
+  source: Point;
+  target: Point;
+  curve: number;
+}
+export interface Viewport {
+  x: number;
+  y: number;
+  k: number;
+}
+export interface GraphCamera {
+  capture(): Viewport;
+  restore(view: Viewport): void;
+  fit(): void;
+  zoom(factor: number): void;
+  focus(id: string): void;
+}
+interface Props {
+  nodes: Character[];
+  links: Relation[];
+  selected: string | null;
+  historical: boolean;
+  onSelect(id: string): void;
+}
 const factionNames = Object.keys(FACTION_COLORS);
 function anchor(faction: string) {
   const i = factionNames.indexOf(faction);
   if (i < 1) return [0, 0];
-  const angle = i * 2.39996, distance = 110 + 49 * Math.sqrt(i);
+  const angle = i * 2.39996,
+    distance = 110 + 49 * Math.sqrt(i);
   return [Math.cos(angle) * distance * 1.4, Math.sin(angle) * distance];
 }
-function seed(id: string) { return Array.from(id).reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 17); }
-function radius(n: Character) { return 6 + n.importance * 1.65; }
+function seed(id: string) {
+  return Array.from(id).reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 17);
+}
 
-const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph({nodes, links, selected, historical, onSelect}, ref) {
-  const svg = useRef<SVGSVGElement>(null), layer = useRef<SVGGElement>(null);
-  const points = useRef(new Map<string, Point>()), live = useRef<Point[]>([]);
+const NetworkGraph = forwardRef<GraphCamera, Props>(function NetworkGraph(
+  { nodes, links, selected, historical, onSelect },
+  ref,
+) {
+  const svg = useRef<SVGSVGElement>(null),
+    layer = useRef<SVGGElement>(null);
+  const points = useRef(new Map<string, Point>()),
+    live = useRef<Point[]>([]);
   const simulation = useRef<d3.Simulation<Point, Edge> | null>(null);
   const zoom = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
-  const camera = useRef(d3.zoomIdentity), size = useRef({w: 0,h: 0});
-  const didFit = useRef(false), detailLevel = useRef(false);
-  const [portraits, setPortraits] = useState<Set<string>>(new Set());
+  const camera = useRef(d3.zoomIdentity),
+    size = useRef({ w: 0, h: 0 });
+  const didFit = useRef(false);
+  const images = useRef(new Map<string, SVGImageElement>());
+  const choose = useRef(onSelect);
   const [hover, setHover] = useState<string | null>(null);
-  const focused = selected ?? hover;
-  const neighbours = new Set<string>(focused ? [focused] : []);
-  if (focused) for (const e of links) { if (e.source===focused) neighbours.add(e.target); if(e.target===focused) neighbours.add(e.source); }
-  const renderState = useRef({ nodes, selected });
-  useLayoutEffect(() => { renderState.current = {nodes, selected}; }, [nodes,selected]);
+  const active = selected ?? hover;
+  const renderState = useRef({ nodes, links, selected, historical });
+  useLayoutEffect(() => {
+    choose.current = onSelect;
+    renderState.current = { nodes, links, selected, historical };
+  }, [nodes, links, selected, historical, onSelect]);
 
   function refreshPortraits() {
-    const {w,h}=size.current, t=camera.current;
-    const priority = [...renderState.current.nodes].sort((a,b)=>b.importance-a.importance || a.id.localeCompare(b.id));
-    const eligible = priority.filter(n=>{const p=points.current.get(n.id); if(!p)return false;
-      const x=t.applyX(p.x), y=t.applyY(p.y);return x>=-30&&x<=w+30&&y>=-30&&y<=h+30;});
-    const limit = live.current.length<=55 || t.k>=1.35 ? 150 : (w<600?18:36);
-    const next = new Set(eligible.slice(0,limit).map(n=>n.id));
-    if(renderState.current.selected) next.add(renderState.current.selected);
-    const rich = t.k >= 1.35;
-    const levelChanged = rich !== detailLevel.current; detailLevel.current = rich;
-    setPortraits(old=>!levelChanged && old.size===next.size && [...next].every(id=>old.has(id)) ? old : next);
+    const state = renderState.current;
+    if (state.historical) return;
+    const { w, h } = size.current,
+      t = camera.current;
+    const available = state.selected
+      ? new Set([
+          state.selected,
+          ...state.links
+            .filter(
+              (e) => e.source === state.selected || e.target === state.selected,
+            )
+            .map((e) => (e.source === state.selected ? e.target : e.source)),
+        ])
+      : null;
+    const priority = state.nodes
+      .filter((n) => {
+        if (available && !available.has(n.id)) return false;
+        const p = points.current.get(n.id);
+        if (!p) return false;
+        const x = t.applyX(p.x),
+          y = t.applyY(p.y);
+        return x >= -30 && x <= w + 30 && y >= -30 && y <= h + 30;
+      })
+      .sort((a, b) => b.importance - a.importance || a.id.localeCompare(b.id));
+    const profile = getGraphPerformanceProfile({
+      nodeCount: state.nodes.length,
+      linkCount: state.links.length,
+    });
+    const limit =
+      available || t.k >= 1.35
+        ? state.nodes.length
+        : w < 600
+          ? profile.mobilePortraits
+          : profile.desktopPortraits;
+    for (const n of priority.slice(0, limit)) {
+      const img = images.current.get(n.id);
+      if (img && !img.hasAttribute('href')) img.setAttribute('href', n.avatar);
+    }
+    svg.current?.classList.toggle('zoomed', t.k >= 1.35);
   }
   function transform(t: d3.ZoomTransform) {
-    if (svg.current && zoom.current) d3.select(svg.current).call(zoom.current.transform,t);
+    if (svg.current && zoom.current)
+      d3.select(svg.current).call(zoom.current.transform, t);
   }
   function fit() {
-    const {w,h}=size.current, list=live.current;
-    if(!list.length || !w || !h) return;
-    const left=d3.min(list,p=>p.x-p.size)!,right=d3.max(list,p=>p.x+p.size)!;
-    const top=d3.min(list,p=>p.y-p.size)!,bottom=d3.max(list,p=>p.y+p.size)!;
-    const k=Math.max(.18,Math.min(1.55,(w-45)/Math.max(right-left,1),(h-90)/Math.max(bottom-top,1)));
-    transform(d3.zoomIdentity.translate(w/2,h/2+8).scale(k).translate(-(left+right)/2,-(top+bottom)/2));
+    const { w, h } = size.current;
+    const state = renderState.current;
+    const id = state.selected;
+    const visible = id
+      ? new Set([
+          id,
+          ...state.links
+            .filter((edge) => edge.source === id || edge.target === id)
+            .map((edge) => (edge.source === id ? edge.target : edge.source)),
+        ])
+      : null;
+    const list = visible
+      ? live.current.filter((point) => visible.has(point.id))
+      : live.current;
+    if (!list.length || !w || !h) return;
+    const left = d3.min(list, (p) => p.x - p.size)!,
+      right = d3.max(list, (p) => p.x + p.size)!;
+    const top = d3.min(list, (p) => p.y - p.size)!,
+      bottom = d3.max(list, (p) => p.y + p.size)!;
+    const k = Math.max(
+      0.18,
+      Math.min(
+        1.55,
+        (w - 45) / Math.max(right - left, 1),
+        (h - 90) / Math.max(bottom - top, 1),
+      ),
+    );
+    transform(
+      d3.zoomIdentity
+        .translate(w / 2, h / 2 + 8)
+        .scale(k)
+        .translate(-(left + right) / 2, -(top + bottom) / 2),
+    );
   }
-  useImperativeHandle(ref,()=>({fit,zoom(factor){ if(svg.current && zoom.current) d3.select(svg.current).call(zoom.current.scaleBy,factor); },
-    focus(id){ const p=points.current.get(id),{w,h}=size.current;if(p)transform(d3.zoomIdentity.translate(w/2,h/2).scale(Math.max(1.25,camera.current.k)).translate(-p.x,-p.y)); }
+  useImperativeHandle(ref, () => ({
+    fit,
+    capture() {
+      const { w, h } = size.current,
+        t = camera.current;
+      return { x: t.invertX(w / 2), y: t.invertY(h / 2), k: t.k };
+    },
+    restore(v) {
+      const { w, h } = size.current;
+      transform(
+        d3.zoomIdentity
+          .translate(w / 2, h / 2)
+          .scale(v.k)
+          .translate(-v.x, -v.y),
+      );
+    },
+    zoom(factor) {
+      if (svg.current && zoom.current)
+        d3.select(svg.current).call(zoom.current.scaleBy, factor);
+    },
+    focus(id) {
+      const p = points.current.get(id),
+        { w, h } = size.current;
+      if (p)
+        transform(
+          d3.zoomIdentity
+            .translate(w / 2, w < 720 ? h * 0.23 : h / 2)
+            .scale(Math.max(1.15, camera.current.k))
+            .translate(-p.x, -p.y),
+        );
+    },
   }));
 
-  useLayoutEffect(()=>{
-    const el=svg.current!;
-    const behavior=d3.zoom<SVGSVGElement,unknown>().scaleExtent([.15,4]).on('zoom',event=>{
-      camera.current=event.transform;layer.current?.setAttribute('transform',event.transform.toString());
-    }).on('end',refreshPortraits);
-    zoom.current=behavior;d3.select(el).call(behavior).on('dblclick.zoom',null);
-    const resize=()=>{const prev=size.current;const w=el.clientWidth,h=el.clientHeight;size.current={w,h};
-      if(!prev.w){fit();}else if(w && h){const t=camera.current;transform(d3.zoomIdentity.translate(t.x+(w-prev.w)/2,t.y+(h-prev.h)/2).scale(t.k));} };
-    resize();const observer=new ResizeObserver(resize);observer.observe(el);
-    return ()=>{observer.disconnect();d3.select(el).on('.zoom',null);zoom.current=null;};
-  },[]);
+  useLayoutEffect(() => {
+    const el = svg.current!;
+    const behavior = d3
+      .zoom<SVGSVGElement, unknown>()
+      .extent((): [[number, number], [number, number]] => [
+        [0, 0],
+        [size.current.w, size.current.h],
+      ])
+      .scaleExtent([0.15, 4])
+      .on('zoom', (event) => {
+        camera.current = event.transform;
+        layer.current?.setAttribute('transform', event.transform.toString());
+      })
+      .on('end', refreshPortraits);
+    zoom.current = behavior;
+    d3.select(el).call(behavior).on('dblclick.zoom', null);
+    const resize = () => {
+      const prev = size.current;
+      const w = el.clientWidth,
+        h = el.clientHeight;
+      size.current = { w, h };
+      if (!prev.w) {
+        fit();
+      } else if (w && h) {
+        const t = camera.current;
+        transform(
+          d3.zoomIdentity
+            .translate(t.x + (w - prev.w) / 2, t.y + (h - prev.h) / 2)
+            .scale(t.k),
+        );
+      }
+    };
+    resize();
+    const observer = new ResizeObserver(resize);
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      d3.select(el).on('.zoom', null);
+      zoom.current = null;
+    };
+  }, []);
 
-  useLayoutEffect(()=>{
-    const el=svg.current!, cache=points.current;
-    const list=nodes.map(n=>{
-      const faction=n.factions.at(-1)??'', [x,y]=anchor(faction);
-      let p=cache.get(n.id);
-      if(!p){const angle=seed(n.id)*.01;p={id:n.id,faction,size:radius(n),x:x+Math.cos(angle)*65,y:y+Math.sin(angle)*65};cache.set(n.id,p);}
-      p.faction=faction;p.size=radius(n);return p;
+  useLayoutEffect(() => {
+    const el = svg.current!,
+      cache = points.current;
+    images.current = new Map(
+      Array.from(
+        el.querySelectorAll<SVGImageElement>('[data-node-id] image'),
+        (img) => [img.parentElement!.getAttribute('data-node-id')!, img],
+      ),
+    );
+    const list = nodes.map((n) => {
+      const faction = n.factions.at(-1) ?? '',
+        [x, y] = anchor(faction);
+      let p = cache.get(n.id);
+      if (!p) {
+        const angle = seed(n.id) * 0.01;
+        p = {
+          id: n.id,
+          faction,
+          size: nodeRadius(n),
+          x: x + Math.cos(angle) * 65,
+          y: y + Math.sin(angle) * 65,
+        };
+        cache.set(n.id, p);
+      }
+      p.faction = faction;
+      p.size = nodeRadius(n);
+      return p;
     });
-    live.current=list;
-    const pairs=new Map<string,number>();
-    const edges: Edge[]=links.map(e=>{const key=[e.source,e.target].sort().join('|'), i=pairs.get(key)??0;pairs.set(key,i+1);return {source:cache.get(e.source)!,target:cache.get(e.target)!,curve:i%2===1?18*Math.ceil(i/2):-18*Math.ceil(i/2)};});
-    const nodeEls=Array.from(el.querySelectorAll<SVGGElement>('[data-node-id]'));
-    const edgeEls=Array.from(el.querySelectorAll<SVGPathElement>('.graph-link'));
-    const draw=()=>{list.forEach((p,i)=>nodeEls[i]?.setAttribute('transform','translate('+p.x+','+p.y+')'));
-      edges.forEach((edge,i)=>{const a=edge.source,b=edge.target;let path='M'+a.x+','+a.y;
-        if(edge.curve){const dx=b.x-a.x,dy=b.y-a.y,dist=Math.hypot(dx,dy)||1;path+=' Q'+((a.x+b.x)/2-edge.curve*dy/dist)+','+((a.y+b.y)/2+edge.curve*dx/dist)+' '+b.x+','+b.y;}
-        else path+=' L'+b.x+','+b.y;edgeEls[i]?.setAttribute('d',path);});};
-    if(!simulation.current) simulation.current=d3.forceSimulation<Point,Edge>().stop();
-    const sim=simulation.current;sim.stop().force('link',null).nodes(list).alphaDecay(.12).velocityDecay(.53)
-      .force('link',d3.forceLink<Point,Edge>(edges).distance(96).strength(.065))
-      .force('charge',d3.forceManyBody<Point>().strength(-150).distanceMax(220))
-      .force('x',d3.forceX<Point>(p=>anchor(p.faction)[0]).strength(.10))
-      .force('y',d3.forceY<Point>(p=>anchor(p.faction)[1]).strength(.10))
-      .force('collision',d3.forceCollide<Point>(p=>p.size+8).iterations(2));
-    sim.alpha(didFit.current ? .18 : 1).tick(didFit.current?5:38);draw();
-    if(!didFit.current&&list.length){fit();didFit.current=true;}
+    live.current = list;
+    const pairs = new Map<string, number>();
+    const edges: Edge[] = links.map((e) => {
+      const key = [e.source, e.target].sort().join('|'),
+        i = pairs.get(key) ?? 0;
+      pairs.set(key, i + 1);
+      return {
+        source: cache.get(e.source)!,
+        target: cache.get(e.target)!,
+        curve: i % 2 === 1 ? 18 * Math.ceil(i / 2) : -18 * Math.ceil(i / 2),
+      };
+    });
+    const nodeEls = Array.from(
+      el.querySelectorAll<SVGGElement>('[data-node-id]'),
+    );
+    const edgeEls = Array.from(
+      el.querySelectorAll<SVGPathElement>('.graph-link'),
+    );
+    const draw = () => {
+      list.forEach((p, i) =>
+        nodeEls[i]?.setAttribute(
+          'transform',
+          'translate(' + p.x + ',' + p.y + ')',
+        ),
+      );
+      edges.forEach((edge, i) => {
+        const a = edge.source,
+          b = edge.target;
+        let path = 'M' + a.x + ',' + a.y;
+        if (edge.curve) {
+          const dx = b.x - a.x,
+            dy = b.y - a.y,
+            dist = Math.hypot(dx, dy) || 1;
+          path +=
+            ' Q' +
+            ((a.x + b.x) / 2 - (edge.curve * dy) / dist) +
+            ',' +
+            ((a.y + b.y) / 2 + (edge.curve * dx) / dist) +
+            ' ' +
+            b.x +
+            ',' +
+            b.y;
+        } else path += ' L' + b.x + ',' + b.y;
+        edgeEls[i]?.setAttribute('d', path);
+      });
+    };
+    if (!simulation.current)
+      simulation.current = d3.forceSimulation<Point, Edge>().stop();
+    const sim = simulation.current;
+    sim
+      .stop()
+      .force('link', null)
+      .nodes(list)
+      .alphaDecay(0.12)
+      .velocityDecay(0.53)
+      .force(
+        'link',
+        d3.forceLink<Point, Edge>(edges).distance(96).strength(0.065),
+      )
+      .force(
+        'charge',
+        d3.forceManyBody<Point>().strength(-150).distanceMax(220),
+      )
+      .force('x', d3.forceX<Point>((p) => anchor(p.faction)[0]).strength(0.1))
+      .force('y', d3.forceY<Point>((p) => anchor(p.faction)[1]).strength(0.1))
+      .force(
+        'collision',
+        d3.forceCollide<Point>((p) => p.size + 8).iterations(2),
+      );
+    const profile = getGraphPerformanceProfile({
+      nodeCount: list.length,
+      linkCount: edges.length,
+    });
+    sim
+      .alpha(didFit.current ? 0.18 : 1)
+      .tick(didFit.current ? profile.updateTicks : profile.initialTicks);
+    draw();
+    if (!didFit.current && list.length) {
+      const { w, h } = size.current,
+        p = cache.get('luffy');
+      if (w < 600 && p)
+        transform(
+          d3.zoomIdentity
+            .translate(w / 2, h / 2)
+            .scale(0.99)
+            .translate(-p.x, -p.y),
+        );
+      else fit();
+      didFit.current = true;
+    }
     refreshPortraits();
-    const drag=d3.drag<SVGGElement,unknown>().container(()=>layer.current!).on('start',function(){const p=cache.get(this.dataset.nodeId!)!;p.fx=p.x;p.fy=p.y;sim.alphaTarget(.12).restart();})
-      .on('drag',function(event){const p=cache.get(this.dataset.nodeId!)!;p.fx=event.x;p.fy=event.y;})
-      .on('end',function(){const p=cache.get(this.dataset.nodeId!)!;p.fx=null;p.fy=null;sim.alphaTarget(0);});
+    const drag = d3
+      .drag<SVGGElement, unknown>()
+      .container(() => layer.current!)
+      .on('start', function () {
+        const p = cache.get(this.dataset.nodeId!)!;
+        p.fx = p.x;
+        p.fy = p.y;
+        sim.alphaTarget(0.12).restart();
+      })
+      .on('drag', function (event) {
+        const p = cache.get(this.dataset.nodeId!)!;
+        p.fx = event.x;
+        p.fy = event.y;
+      })
+      .on('end', function () {
+        const p = cache.get(this.dataset.nodeId!)!;
+        p.fx = null;
+        p.fy = null;
+        sim.alphaTarget(0);
+      });
     d3.selectAll(nodeEls).call(drag);
-    sim.on('tick',draw).on('end',refreshPortraits).restart();
-    return ()=>{sim.stop();d3.selectAll(nodeEls).on('.drag',null);};
-  },[nodes,links]);
-  useEffect(()=>{refreshPortraits();},[selected]);
-  return <svg ref={svg} className="network" aria-label="可缩放的人物关系海图">
-    <defs><clipPath id="portrait-mask" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>
-    <g ref={layer}><g fill="none" aria-hidden="true">{links.map(e=><path className="graph-link" key={[e.source,e.target,e.type].join(':')} stroke={relationshipStyles[e.type].color} strokeWidth={focused&&(e.source===focused||e.target===focused)?2.4:1.15} opacity={focused?(e.source===focused||e.target===focused ? .86 : .07):.28}/>)}</g>
-    <g>{nodes.map((n,index)=>{const r=radius(n), active=n.id===focused, near=neighbours.has(n.id),color=FACTION_COLORS[n.factions.at(-1)??'']??'#9baeb3';
-      const label=active||near||nodes.length<=32||(portraits.has(n.id)&&(n.importance>=9||detailLevel.current));
-      return <g key={n.id} data-node-id={n.id} className="graph-node" role="button" tabIndex={n.id===(selected??nodes[0]?.id)?0:-1} aria-label={'查看'+n.name} opacity={focused && !near ? .42 : 1}
-        onMouseEnter={()=>setHover(n.id)} onMouseLeave={()=>setHover(null)} onClick={e=>{if(!e.defaultPrevented){e.stopPropagation();onSelect(n.id);}}}
-        onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();onSelect(n.id);}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const next=(index+(e.key==='ArrowRight'?1:-1)+nodes.length)%nodes.length;svg.current?.querySelector<SVGGElement>('[data-node-id="'+nodes[next].id+'"]')?.focus();}}}>
-        <title>{n.name}</title><circle r={r+4} fill="transparent"/><circle r={r} fill="#233d49" stroke={active?'#f3c77d':color} strokeWidth={active?3:1.7}/>
-        {!historical&&portraits.has(n.id)?<image href={n.avatar} x={2-r} y={2-r} width={r*2-4} height={r*2-4} clipPath="url(#portrait-mask)" preserveAspectRatio="xMidYMin slice"/>:<circle r={Math.max(3,r*.47)} fill={color} opacity=".82"/>}
-        {label&&<text className="node-label" y={r+13} textAnchor="middle">{n.name.split('·').at(-1)}</text>}
-      </g>;})}</g></g></svg>;
+    sim.on('tick', draw).on('end', refreshPortraits).restart();
+    return () => {
+      sim.stop();
+      d3.selectAll(nodeEls).on('.drag', null);
+    };
+  }, [nodes, links]);
+  useEffect(() => {
+    refreshPortraits();
+  }, [selected]);
+  useEffect(() => {
+    const el = svg.current;
+    if (!el) return;
+    const target = selected ?? nodes[0]?.id;
+    if (!target) return;
+    const entry = el.querySelector<SVGGElement>(
+      '[data-node-id="' + CSS.escape(target) + '"]',
+    );
+    entry?.setAttribute('tabindex', '0');
+    return () => entry?.setAttribute('tabindex', '-1');
+  }, [selected, nodes]);
+  useLayoutEffect(() => {
+    const el = svg.current;
+    if (!el || !active) return;
+    const marked = el.querySelectorAll('.near-' + CSS.escape(active));
+    marked.forEach((mark) => mark.classList.add('in-focus'));
+    const center = el.querySelector(
+      '[data-node-id="' + CSS.escape(active) + '"]',
+    );
+    center?.classList.add('current-person');
+    return () => {
+      marked.forEach((mark) => mark.classList.remove('in-focus'));
+      center?.classList.remove('current-person');
+    };
+  }, [active, nodes, links]);
+  return (
+    <svg
+      ref={svg}
+      className={
+        'network' + (selected ? ' selected' : active ? ' hovering' : '')
+      }
+      data-selected={selected ?? undefined}
+      aria-label="可缩放的人物关系海图"
+    >
+      <defs>
+        <clipPath id="portrait-mask" clipPathUnits="objectBoundingBox">
+          <circle cx=".5" cy=".5" r=".5" />
+        </clipPath>
+      </defs>
+      <g ref={layer}>
+        <GraphMarks
+          nodes={nodes}
+          links={links}
+          historical={historical}
+          choose={choose}
+          hover={setHover}
+        />
+      </g>
+    </svg>
+  );
 });
 export default NetworkGraph;
